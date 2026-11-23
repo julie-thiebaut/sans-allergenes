@@ -99,6 +99,9 @@ export const fr = {
     vegan: "Plats végétaliens",
     meat: "Plats carnés",
     allergenInfoOnly: "Informations allergènes disponibles uniquement",
+    hideBigChains: "Masquer les grandes chaînes",
+    hideBigChainsRule:
+      "Enseignes d’au moins 50 restaurants en France ou de 100 restaurants dans le monde",
     excludeTraces: "Exclure les traces possibles",
     reset: "Réinitialiser les filtres",
     allergensToAvoid: "Allergènes à éviter",

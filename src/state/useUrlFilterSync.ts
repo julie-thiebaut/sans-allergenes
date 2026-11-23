@@ -11,6 +11,7 @@ const PARAM_KEYS = {
   veganOnly: "vegan",
   meatOnly: "meat",
   allergenInfoAvailableOnly: "hasAllergenInfo",
+  hideBigChains: "noBigChains",
   allergensToAvoid: "avoid",
   excludeTraces: "noTraces",
 } as const;
@@ -29,6 +30,7 @@ function parseFilterStateFromParams(params: URLSearchParams): FilterState {
     // Coché par défaut : seul « 0 » le décoche. Une URL qui ne le nomme pas, ou un ancien lien
     // partagé en « 1 », garde la case cochée.
     allergenInfoAvailableOnly: params.get(PARAM_KEYS.allergenInfoAvailableOnly) !== "0",
+    hideBigChains: params.get(PARAM_KEYS.hideBigChains) === "1",
     allergensToAvoid,
     excludeTraces: params.get(PARAM_KEYS.excludeTraces) === "1",
   };
@@ -46,6 +48,7 @@ function filterStateToParams(filters: FilterState): URLSearchParams {
   if (filters.veganOnly) params.set(PARAM_KEYS.veganOnly, "1");
   if (filters.meatOnly) params.set(PARAM_KEYS.meatOnly, "1");
   if (!filters.allergenInfoAvailableOnly) params.set(PARAM_KEYS.allergenInfoAvailableOnly, "0");
+  if (filters.hideBigChains) params.set(PARAM_KEYS.hideBigChains, "1");
   if (filters.allergensToAvoid.length > 0) {
     params.set(PARAM_KEYS.allergensToAvoid, filters.allergensToAvoid.join(","));
   }

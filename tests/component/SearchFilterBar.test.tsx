@@ -85,6 +85,27 @@ describe("SearchFilterBar", () => {
     expect(screen.getByTestId("state")).toHaveTextContent('"excludeTraces":false');
   });
 
+  it("toggles the big-chain filter, which states its rule", async () => {
+    const user = userEvent.setup();
+    render(
+      <FilterStateProvider>
+        <SearchFilterBar />
+        <FilterStateSpy />
+      </FilterStateProvider>,
+    );
+
+    const box = screen.getByRole("checkbox", { name: /masquer les grandes chaînes/i });
+    expect(box).not.toBeChecked();
+    expect(box.closest("label")).toHaveAttribute(
+      "title",
+      expect.stringMatching(/50 restaurants en France ou de 100 restaurants dans le monde/),
+    );
+    await user.click(box);
+    expect(screen.getByTestId("state")).toHaveTextContent('"hideBigChains":true');
+    await user.click(screen.getByRole("button", { name: /réinitialiser/i }));
+    expect(screen.getByTestId("state")).toHaveTextContent('"hideBigChains":false');
+  });
+
   it("no longer offers a cuisine-type filter (removed in favor of free-text search)", () => {
     render(
       <FilterStateProvider>

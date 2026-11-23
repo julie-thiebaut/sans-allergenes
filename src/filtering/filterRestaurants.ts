@@ -7,6 +7,8 @@ export interface FilterState {
   veganOnly: boolean;
   meatOnly: boolean;
   allergenInfoAvailableOnly: boolean;
+  /** Hide the restaurants of big chains (`bigChain` in the data). */
+  hideBigChains: boolean;
   allergensToAvoid: AllergenId[];
   /** Set aside the dishes declaring traces of an avoided allergen, as well as those declaring it. */
   excludeTraces: boolean;
@@ -20,6 +22,8 @@ export const DEFAULT_FILTER_STATE: FilterState = {
   // Coché par défaut : la carte montre d'abord où manger. Les restaurants sans allergènes publiés
   // n'apparaissent qu'à qui décoche, et leur fiche invite à leur demander de les publier.
   allergenInfoAvailableOnly: true,
+  // Décoché par défaut : les grandes chaînes font près de la moitié des fiches à allergènes.
+  hideBigChains: false,
   allergensToAvoid: [],
   excludeTraces: false,
 };
@@ -31,6 +35,7 @@ export function isFilterStateDefault(filters: FilterState): boolean {
     !filters.veganOnly &&
     !filters.meatOnly &&
     filters.allergenInfoAvailableOnly === DEFAULT_FILTER_STATE.allergenInfoAvailableOnly &&
+    !filters.hideBigChains &&
     filters.allergensToAvoid.length === 0 &&
     !filters.excludeTraces
   );
@@ -64,6 +69,7 @@ export function filterRestaurants(
     if (filters.veganOnly && !restaurant.veganOptions) return false;
     if (filters.meatOnly && !restaurant.meatOptions) return false;
     if (filters.allergenInfoAvailableOnly && !restaurant.allergenInformationAvailable) return false;
+    if (filters.hideBigChains && restaurant.bigChain) return false;
 
     if (filters.allergensToAvoid.length > 0) {
       const { dishes, drinks } = countDishesDeclaringAvoided(

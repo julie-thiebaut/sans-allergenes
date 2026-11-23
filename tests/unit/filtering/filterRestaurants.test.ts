@@ -164,6 +164,16 @@ describe("filterRestaurants", () => {
     expect(result).toContainEqual(restaurantWithUnknownInfo);
   });
 
+  it("shows big chains by default and hides them once asked to", () => {
+    const bigChain: RestaurantWithMenu = { ...restaurantWithFullInfo, id: "chain", bigChain: true };
+    const restaurants = [bigChain, restaurantWithFullInfo];
+    expect(DEFAULT_FILTER_STATE.hideBigChains).toBe(false);
+    expect(filterRestaurants(restaurants, DEFAULT_FILTER_STATE)).toEqual(restaurants);
+    expect(
+      filterRestaurants(restaurants, { ...DEFAULT_FILTER_STATE, hideBigChains: true }),
+    ).toEqual([restaurantWithFullInfo]);
+  });
+
   it("keeps a restaurant with no menu data at all when avoiding an allergen", () => {
     const result = filterRestaurants(allFixtureRestaurants, {
       ...DEFAULT_FILTER_STATE,

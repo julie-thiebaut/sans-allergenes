@@ -126,6 +126,12 @@ export const RestaurantSchema = z.object({
   meatOptions: z.boolean(),
   imageUrl: z.string().optional(),
   allergenInformationAvailable: z.boolean(),
+  /**
+   * Enseigne d'au moins 50 restaurants en France ou de 100 dans le monde (règle de Julie,
+   * 23 novembre 2026 ; chiffres relevés par le pipeline d'import). La case « Masquer les grandes
+   * chaînes » retire ces fiches. Absent = pas une grande chaîne.
+   */
+  bigChain: z.literal(true).optional(),
   lastVerifiedAt: z.string().datetime().optional(),
   source: RestaurantSourceSchema.optional(),
   menuId: z.string().optional(),

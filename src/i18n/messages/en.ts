@@ -97,6 +97,8 @@ export const en: Messages = {
     vegan: "Vegan dishes",
     meat: "Meat dishes",
     allergenInfoOnly: "Only restaurants with allergen information",
+    hideBigChains: "Hide big chains",
+    hideBigChainsRule: "Brands with at least 50 restaurants in France or 100 worldwide",
     excludeTraces: "Exclude possible traces",
     reset: "Reset filters",
     allergensToAvoid: "Allergens to avoid",
