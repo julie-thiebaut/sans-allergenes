@@ -6,6 +6,28 @@
       "category": "Viennoiseries et brioches",
       "dishes": [
         {
+          "id": "kayser-401664",
+          "name": "Croissant aux Amandes",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Succombez à la gourmandise et laissez-vous emporter par un croissant au délicat feuilletage au levain, garni d'une onctueuse crème d'amandes et parsemé d'amandes effilées."
+        },
+        {
           "id": "kayser-401833",
           "name": "Pain au Chocolat",
           "price": 2,
@@ -48,6 +70,50 @@
             "mollusques": "not_declared"
           },
           "description": "Emblème du petit-déjeuner à la française, notre croissant doit son délicat feuilletage à l'expertise de nos touriers et à notre levain."
+        },
+        {
+          "id": "kayser-428503",
+          "name": "Crookie",
+          "price": 7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "L'union d'un croissant croustillant et d'une pâte de cookie fondante."
+        },
+        {
+          "id": "kayser-401826",
+          "name": "Pain Chocolat Amandes",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Succombez à la gourmandise et laissez-vous séduire par un pain au chocolat au délicat feuilletage au levain, garni d'une onctueuse crème d'amandes et parsemé d'amandes effilées."
         }
       ]
     },
@@ -150,12 +216,100 @@
             "mollusques": "not_declared"
           },
           "description": "La traditionnelle tarte à l'onctueuse crème au citron sur une pâte sablée aux amandes vous fera fondre."
+        },
+        {
+          "id": "kayser-401972",
+          "name": "Tarte Abricot Pistache - Individuelle",
+          "price": 5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un classique de la Maison Kayser, ici, l'abricot rôti acidulé se mêle au fondant de la crème d'amande-pistache dans cette tarte à base de pâte sablée aux amandes."
         }
       ]
     },
     {
       "category": "Gâteaux de voyage",
       "dishes": [
+        {
+          "id": "kayser-401697",
+          "name": "Financier Pistache",
+          "price": 4,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le moelleux de notre financier pistache fait craquer les gourmands."
+        },
+        {
+          "id": "kayser-401623",
+          "name": "Cannelé",
+          "price": 3.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Savourez le cannelé Maison Kayser."
+        },
+        {
+          "id": "kayser-401653",
+          "name": "Cookie Chocolat Noir",
+          "price": 3.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Craquez pour le fondant de notre cookie au chocolat et noix de pécan. Laissez-vous tenter par cet en-cas ultra gourmand."
+        },
         {
           "id": "kayser-401576",
           "name": "Brownie",
