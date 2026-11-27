@@ -1,0 +1,584 @@
+{
+  "menuId": "menu-wild-the-moon-saint-honore",
+  "restaurantId": "wild-the-moon-saint-honore",
+  "categories": [
+    {
+      "category": "Salades & Savory",
+      "dishes": [
+        {
+          "id": "wild-falafel-salad-bowl",
+          "name": "Falafel Salad Bowl",
+          "description": "Quinoa, falafels, légumes du soleil, pois chiche, olives kalamata, laitue, sauce à l’ail",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-autumn-protein-bowl",
+          "name": "Autumn Protein Bowl",
+          "description": "Mélange quinoa et pois chiche, carotte, céleri rave, houmous betterave, topping granola salé",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-lentil-bowl",
+          "name": "Lentil Bowl",
+          "description": "Lentille verte au balsamique, potimarron, carotte, oignon et sauce aux câpres, crème au paprika fumé, épinard et cranberry",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Toasted",
+      "dishes": [
+        {
+          "id": "wild-grilled-cheezy-pain-avec-gluten",
+          "name": "Grilled Cheezy (pain avec gluten)",
+          "description": "Pain aux graines, vegan cheddar, salade, sauce wild",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-grilled-cheezy-pain-sans-gluten",
+          "name": "Grilled Cheezy (pain sans gluten)",
+          "description": "Pain aux graines, vegan cheddar, salade, sauce wild",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-pastrami-pain-avec-gluten",
+          "name": "Pastrami (pain avec gluten)",
+          "description": "Pain aux graines, pastrami, tomate, salade, pickles, sauce wild",
+          "price": 12,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-pastrami-pain-sans-gluten",
+          "name": "Pastrami (pain sans gluten)",
+          "description": "Pain aux graines, pastrami, tomate, salade, pickles, sauce wild",
+          "price": 12,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-nuggets",
+          "name": "Nuggets",
+          "description": "6 nuggets végétaux, sauce wild",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Hot Dishes",
+      "dishes": [
+        {
+          "id": "wild-jack-s-bowl",
+          "name": "Jack’s Bowl",
+          "description": "Riz de konjac, beans n’tomatoes, coriandre, vegan meat, cacahuètes",
+          "price": 14.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-chicken-burger-pain-avec-gluten",
+          "name": "Chicken Burger (pain avec gluten)",
+          "description": "Chickmeat, bun brioché gluten, salade, tomate, pickles oignon rouge, sauce wild",
+          "price": 12,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-chicken-burger-pain-sans-gluten",
+          "name": "Chicken Burger (pain sans gluten)",
+          "description": "Chickmeat, bun sans gluten, salade, tomate, pickles oignon rouge, sauce wild",
+          "price": 12,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Sweet Bowls",
+      "dishes": [
+        {
+          "id": "wild-granola-bowl",
+          "name": "Granola Bowl",
+          "description": "Yaourt coco, wild granola, fruits frais",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Healthy Desserts",
+      "dishes": [
+        {
+          "id": "wild-banana-cake",
+          "name": "Banana Cake",
+          "description": "Banane, farine de riz, noisette, flocon de sarrasin, noix de coco râpée, farine de riz blanc, muscade, cannelle",
+          "price": 7,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-blueberry-scone",
+          "name": "Blueberry Scone",
+          "description": "Poudre d’amande, myrtille, vanille, lait de coco",
+          "price": 7,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-smashed-cookie",
+          "name": "Smashed Cookie",
+          "description": "Farine de riz et d’amandes, cacao cru, beurre d’amandes, lait d’avoine, sucre de coco, cacahuètes",
+          "price": 7,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Smoothies",
+      "dishes": [
+        {
+          "id": "wild-drive-me-mango-lait-d-amande",
+          "name": "Drive Me Mango (lait d'amande)",
+          "description": "Mangue, graines de chia, citron vert, cardamome, datte, lait d’amande",
+          "price": 11.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-drive-me-mango-lait-d-avoine",
+          "name": "Drive Me Mango (lait d'avoine)",
+          "description": "Mangue, graines de chia, citron vert, cardamome, datte, lait d’amande. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 11.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Jus Cold-Pressed",
+      "dishes": [
+        {
+          "id": "wild-keep-it-clean",
+          "name": "Keep it Clean",
+          "description": "Céleri, concombre, gingembre, citron, persil",
+          "price": 8.2,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-better-than-botox",
+          "name": "Better than Botox",
+          "description": "Pomme, concombre, betterave, grenade, aloe vera. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-tummy-buddy",
+          "name": "Tummy Buddy",
+          "description": "Poire, vinaigre de cidre, pomme, citron vert, gingembre. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Mylks",
+      "dishes": [
+        {
+          "id": "wild-collagen-matcha-mylk",
+          "name": "Collagen Matcha Mylk",
+          "description": "Lait d’amande, matcha, collagène vegan, spiruline",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Superhero Shots",
+      "dishes": [
+        {
+          "id": "wild-bam-shot",
+          "name": "Bam Shot",
+          "description": "Citron, curcuma, gingembre, huile de lin, poivre noir. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Eaux & Boissons",
+      "dishes": [
+        {
+          "id": "wild-eau-petillante",
+          "name": "Eau Pétillante",
+          "description": "Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-black-lemonade",
+          "name": "Black lemonade",
+          "description": "Charbon actif, vinaigre de cidre, érable, eau filtrée. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 6.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        }
+      ]
+    }
+  ]
+}
