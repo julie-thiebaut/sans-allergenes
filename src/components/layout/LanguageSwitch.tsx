@@ -12,10 +12,15 @@ export function LanguageSwitch({ className = "" }: { className?: string }) {
   const locale = useLocale();
   const t = useMessages();
   const target = locale === "fr" ? "en" : "fr";
+  // The prerender flag is the build's, not a filter: kept, it would ship in every prerendered
+  // page's link to the other language, and search engines would crawl that address.
+  const query = new URLSearchParams(location.search);
+  query.delete("__prerender");
+  const search = query.size > 0 ? `?${query.toString()}` : "";
 
   return (
     <Link
-      to={{ pathname: equivalentPath(location.pathname, target), search: location.search }}
+      to={{ pathname: equivalentPath(location.pathname, target), search }}
       hrefLang={t.languageSwitch.hreflang}
       lang={t.languageSwitch.hreflang}
       aria-label={t.languageSwitch.ariaLabel}

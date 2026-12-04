@@ -100,6 +100,15 @@ describe("English restaurant page", () => {
     );
     expect(fetchSpy).not.toHaveBeenCalled();
   });
+
+  it("keeps the query string in the language link, but never the prerender flag", () => {
+    vi.stubGlobal("fetch", vi.fn());
+    renderAt("/restaurant/le-restaurant-complet?hasAllergenInfo=0&__prerender=1");
+    expect(screen.getByRole("link", { name: "Read this page in English" })).toHaveAttribute(
+      "href",
+      "/en/restaurant/le-restaurant-complet/?hasAllergenInfo=0",
+    );
+  });
 });
 
 describe("English landing page", () => {
