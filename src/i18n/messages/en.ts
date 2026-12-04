@@ -272,9 +272,9 @@ export const en: Messages = {
 
   seo: {
     shareImageAlt: "Sans Allergènes: the allergens declared by restaurants, dish by dish.",
-    homeTitle: "Sans Allergènes · Find a restaurant that suits your allergies",
+    homeTitle: "Sans Allergènes · Restaurant menus and their allergens",
     homeDescription:
-      "The 14 regulated allergens as declared by restaurants, dish by dish. Filter the map by the ones you avoid.",
+      "The menus of hundreds of restaurants, with the allergens declared for each dish. Hide the dishes with what you avoid: gluten, milk, eggs…",
     mapTitle: "Restaurant map · Sans Allergènes",
     mapDescription:
       "Browse the map of restaurants and read the information available on the allergens in their dishes.",
@@ -287,11 +287,12 @@ export const en: Messages = {
     noteDateLabel: "8 October 2026",
     noteDescription:
       "What the law requires of restaurants on allergens, what French consumer-protection inspections find, and what can be found on more than 7,200 Paris restaurant websites.",
-    restaurantTopicWith: "menu allergens",
+    restaurantTopicWith: "menu and allergens",
     restaurantTopicWithout: "allergens not published",
-    restaurantDescriptionWith: (name, cuisines, city) =>
-      `Allergen information for ${name}, ${cuisines} in ${city}.`,
-    restaurantDescriptionWithout: (name) =>
-      `${name} does not publish the allergens in its dishes online. Ask them to publish their list.`,
+    restaurantDescriptionWith: (name, address, district) =>
+      `${name}, ${address} (${district}): the menu and the allergens declared for each dish.`,
+    restaurantDescriptionInvitation: "Filter the dishes by your allergies.",
+    restaurantDescriptionWithout: (name, address, district) =>
+      `${name}, ${address} (${district}), does not publish the allergens in its dishes online. Ask them to publish their list.`,
   },
 };

@@ -8,7 +8,6 @@ import { useDataContext } from "../data/DataProvider";
 import { Seo } from "../seo/Seo";
 import { buildRestaurantMeta } from "../seo/seoData";
 import { useMapPageMemory, wasOpenedFromMapPage } from "../state/MapPageMemoryContext";
-import { useContentTranslationTable } from "../i18n/ContentTranslations";
 import { pagePath } from "../i18n/locale";
 import { useLocale, useMessages } from "../i18n/useLocale";
 
@@ -17,7 +16,6 @@ export function RestaurantDetailPage() {
   const data = useDataContext();
   const locale = useLocale();
   const t = useMessages();
-  const translations = useContentTranslationTable();
 
   if (data.status === "loading") {
     return <LoadingState />;
@@ -43,7 +41,6 @@ export function RestaurantDetailPage() {
     typeof window !== "undefined" ? window.location.origin : "",
     data.restaurants,
     locale,
-    translations,
   );
 
   return (

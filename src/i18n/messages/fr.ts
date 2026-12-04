@@ -288,9 +288,9 @@ export const fr = {
   /** Search and share metadata. No city named in a title: the coverage area is meant to grow. */
   seo: {
     shareImageAlt: "Sans Allergènes : les allergènes déclarés par les restaurants, plat par plat.",
-    homeTitle: "Sans Allergènes · Trouvez un restaurant selon vos allergies",
+    homeTitle: "Sans Allergènes · Menus et allergènes des restaurants",
     homeDescription:
-      "Les 14 allergènes réglementaires déclarés par les restaurants, plat par plat. Filtrez la carte selon ceux que vous évitez.",
+      "Le menu de centaines de restaurants et les allergènes déclarés pour chaque plat. Masquez ceux qui contiennent ce que vous évitez : gluten, lait, œufs…",
     mapTitle: "La carte des restaurants · Sans Allergènes",
     mapDescription:
       "Parcourez la carte des restaurants et consultez les informations disponibles sur les allergènes de leurs plats.",
@@ -305,12 +305,13 @@ export const fr = {
     noteDateLabel: "8 octobre 2026",
     noteDescription:
       "Ce que la loi impose aux restaurants sur les allergènes, ce que constatent les contrôles de la DGCCRF, et ce que l’on trouve sur plus de 7 200 sites de restaurants parisiens.",
-    restaurantTopicWith: "allergènes de la carte",
+    restaurantTopicWith: "menu et allergènes",
     restaurantTopicWithout: "allergènes non publiés",
-    restaurantDescriptionWith: (name: string, cuisines: string, city: string) =>
-      `Informations sur les allergènes pour ${name}, ${cuisines} à ${city}.`,
-    restaurantDescriptionWithout: (name: string) =>
-      `${name} ne publie pas les allergènes de ses plats en ligne. Demandez-lui de publier sa liste.`,
+    restaurantDescriptionWith: (name: string, address: string, district: string) =>
+      `${name}, ${address} (${district}) : le menu et les allergènes déclarés pour chaque plat.`,
+    restaurantDescriptionInvitation: "Filtrez les plats selon vos allergies.",
+    restaurantDescriptionWithout: (name: string, address: string, district: string) =>
+      `${name}, ${address} (${district}), ne publie pas les allergènes de ses plats en ligne. Demandez-lui de publier sa liste.`,
   },
 };
 

@@ -4,7 +4,6 @@ import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { RestaurantListSchema } from "../src/data/schemas";
-import { ContentTranslationFileSchema } from "../src/i18n/contentTranslation";
 import { LOCALES, pagePath, restaurantPath, type Locale, type PageKey } from "../src/i18n/locale";
 import { alternateLinks } from "../src/seo/Seo";
 import {
@@ -156,10 +155,6 @@ async function main(): Promise<void> {
   const restaurantsRaw = await readFile(path.join(DIST_DIR, "data", "restaurants.json"), "utf-8");
   const restaurants = RestaurantListSchema.parse(JSON.parse(restaurantsRaw));
 
-  const translations = ContentTranslationFileSchema.parse(
-    JSON.parse(await readFile(path.join(DIST_DIR, "data", "translations", "en.json"), "utf-8")),
-  );
-
   const pageMetaBuilders: Record<PageKey, (siteUrl: string, locale: Locale) => PageMeta> = {
     home: buildHomeMeta,
     map: buildMapMeta,
@@ -181,7 +176,7 @@ async function main(): Promise<void> {
     ...restaurants.map((restaurant): RouteToRender => ({
       urlPath: restaurantPath(restaurant.slug, locale),
       outFile: outFileFor(restaurantPath(restaurant.slug, locale)),
-      meta: buildRestaurantMeta(restaurant, SITE_URL, restaurants, locale, translations),
+      meta: buildRestaurantMeta(restaurant, SITE_URL, restaurants, locale),
     })),
   ]);
 
