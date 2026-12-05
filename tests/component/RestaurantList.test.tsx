@@ -3,7 +3,7 @@ import type { ReactNode } from "react";
 import { MemoryRouter } from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 import { RestaurantList } from "../../src/components/restaurant-list/RestaurantList";
-import type { RestaurantWithMenu } from "../../src/data/types";
+import type { CatalogRestaurant } from "../../src/data/types";
 import { FilterStateProvider } from "../../src/state/FilterStateContext";
 import { SelectionProvider, useSelectionActions } from "../../src/state/SelectionContext";
 import { fullAddress } from "../../src/utils/fullAddress";
@@ -23,7 +23,7 @@ vi.mock("../../src/seo/prerendering", () => ({
 }));
 
 function renderList(
-  restaurants: RestaurantWithMenu[] = allFixtureRestaurants,
+  restaurants: CatalogRestaurant[] = allFixtureRestaurants,
   { initialScrollTop, extra }: { initialScrollTop?: number; extra?: ReactNode } = {},
 ) {
   return render(
@@ -38,7 +38,7 @@ function renderList(
   );
 }
 
-function manyRestaurants(count: number): RestaurantWithMenu[] {
+function manyRestaurants(count: number): CatalogRestaurant[] {
   return Array.from({ length: count }, (_, i) => ({
     ...restaurantWithFullInfo,
     id: `rest-${i}`,

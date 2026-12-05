@@ -1,5 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import { filterRestaurants } from "../../filtering/filterRestaurants";
 import { PARIS_CENTER } from "../../maps/MapsAdapter";
 import { useFilterState } from "../../state/FilterStateContext";
@@ -22,7 +22,7 @@ import { MobileViewToggle, type MobileViewMode } from "./MobileViewToggle";
 const DESKTOP_MEDIA_QUERY = "(min-width: 768px)";
 
 // ISO dates compare correctly as plain text.
-function latestUpdate(restaurants: RestaurantWithMenu[]): string | undefined {
+function latestUpdate(restaurants: CatalogRestaurant[]): string | undefined {
   return restaurants.reduce<string | undefined>(
     (latest, { lastVerifiedAt }) =>
       lastVerifiedAt && (!latest || lastVerifiedAt > latest) ? lastVerifiedAt : latest,
@@ -30,7 +30,7 @@ function latestUpdate(restaurants: RestaurantWithMenu[]): string | undefined {
   );
 }
 
-export function SplitView({ allRestaurants }: { allRestaurants: RestaurantWithMenu[] }) {
+export function SplitView({ allRestaurants }: { allRestaurants: CatalogRestaurant[] }) {
   const filters = useFilterState();
   const locale = useLocale();
   const t = useMessages();

@@ -1,9 +1,9 @@
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import { isPointWithinBounds, type MapBoundsLiteral } from "../../maps/MapsAdapter";
 
 export function mapBoundsToRestaurantIds(
   bounds: MapBoundsLiteral,
-  restaurants: RestaurantWithMenu[],
+  restaurants: CatalogRestaurant[],
 ): Set<string> {
   return new Set(
     restaurants

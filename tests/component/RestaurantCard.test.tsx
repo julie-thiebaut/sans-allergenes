@@ -3,7 +3,8 @@ import { useEffect } from "react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { RestaurantCard } from "../../src/components/restaurant-list/RestaurantCard";
-import type { AllergenId, RestaurantWithMenu } from "../../src/data/types";
+import type { AllergenId, CatalogRestaurant } from "../../src/data/types";
+import { menuAllergenProfile } from "../../src/filtering/allergenLogic";
 import { FilterStateProvider, useFilterDispatch } from "../../src/state/FilterStateContext";
 import { SelectionProvider } from "../../src/state/SelectionContext";
 import { menuWithDrinks } from "../fixtures/menu.fixture";
@@ -13,7 +14,7 @@ import {
   restaurantWithUnknownInfo,
 } from "../fixtures/restaurants.fixture";
 
-function renderCard(restaurant: RestaurantWithMenu = restaurantWithFullInfo) {
+function renderCard(restaurant: CatalogRestaurant = restaurantWithFullInfo) {
   return render(
     <MemoryRouter>
       <FilterStateProvider>
@@ -78,7 +79,7 @@ describe("RestaurantCard", () => {
 
 describe("RestaurantCard with an avoided allergen selected", () => {
   function renderWithAvoidance(
-    restaurant: RestaurantWithMenu,
+    restaurant: CatalogRestaurant,
     avoid: AllergenId[] = ["gluten"],
     excludeTraces = false,
   ) {
@@ -113,7 +114,10 @@ describe("RestaurantCard with an avoided allergen selected", () => {
 
   it("leaves the drinks out of the count", () => {
     // menuWithDrinks: the same 2 dishes, plus a beer that declares gluten and a water.
-    renderWithAvoidance({ ...restaurantWithFullInfo, menu: menuWithDrinks });
+    renderWithAvoidance({
+      ...restaurantWithFullInfo,
+      allergenProfile: menuAllergenProfile(menuWithDrinks),
+    });
     expect(
       screen.getByText("1 plat sur 2 ne déclare pas l’allergène à éviter"),
     ).toBeInTheDocument();

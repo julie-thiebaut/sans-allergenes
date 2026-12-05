@@ -6,18 +6,21 @@ import { DataContext } from "../../src/data/DataProvider";
 import { RestaurantDetailPage } from "../../src/routes/RestaurantDetailPage";
 import { FilterStateProvider } from "../../src/state/FilterStateContext";
 import { allFixtureRestaurants } from "../fixtures/restaurants.fixture";
+import { StaticMenus } from "../fixtures/menuStore";
 
 function renderDetailPage(initialPath: string) {
   return render(
     <DataContext.Provider value={{ status: "ready", restaurants: allFixtureRestaurants }}>
-      <FilterStateProvider>
-        <MemoryRouter initialEntries={[initialPath]}>
-          <Routes>
-            <Route path="/carte" element={<div>La carte</div>} />
-            <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
-          </Routes>
-        </MemoryRouter>
-      </FilterStateProvider>
+      <StaticMenus>
+        <FilterStateProvider>
+          <MemoryRouter initialEntries={[initialPath]}>
+            <Routes>
+              <Route path="/carte" element={<div>La carte</div>} />
+              <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
+            </Routes>
+          </MemoryRouter>
+        </FilterStateProvider>
+      </StaticMenus>
     </DataContext.Provider>,
   );
 }

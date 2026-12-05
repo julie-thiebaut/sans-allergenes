@@ -5,6 +5,7 @@ import { ErrorState } from "../components/common/ErrorState";
 import { LoadingState } from "../components/common/LoadingState";
 import { RestaurantDetailView } from "../components/restaurant-detail/RestaurantDetailView";
 import { useDataContext } from "../data/DataProvider";
+import { useMenu } from "../data/MenuStore";
 import { Seo } from "../seo/Seo";
 import { buildRestaurantMeta } from "../seo/seoData";
 import { useMapPageMemory, wasOpenedFromMapPage } from "../state/MapPageMemoryContext";
@@ -16,6 +17,10 @@ export function RestaurantDetailPage() {
   const data = useDataContext();
   const locale = useLocale();
   const t = useMessages();
+  const restaurant =
+    data.status === "ready" ? data.restaurants.find((r) => r.slug === slug) : undefined;
+  // Only a restaurant that publishes its allergens has its menu shown.
+  const menu = useMenu(restaurant?.allergenInformationAvailable ? restaurant.menuId : undefined);
 
   if (data.status === "loading") {
     return <LoadingState />;
@@ -24,7 +29,6 @@ export function RestaurantDetailPage() {
     return <ErrorState message={data.message} />;
   }
 
-  const restaurant = data.restaurants.find((r) => r.slug === slug);
   if (!restaurant) {
     return (
       <div className="overflow-y-auto p-6">
@@ -56,7 +60,7 @@ export function RestaurantDetailPage() {
         <BackToMapPageLink />
         <LanguageSwitch className="-mr-2" />
       </div>
-      <RestaurantDetailView restaurant={restaurant} />
+      <RestaurantDetailView restaurant={restaurant} menu={menu} />
     </div>
   );
 }

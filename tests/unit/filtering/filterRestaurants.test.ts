@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
+import { menuAllergenProfile } from "../../../src/filtering/allergenLogic";
 import { DEFAULT_FILTER_STATE, filterRestaurants } from "../../../src/filtering/filterRestaurants";
-import type { RestaurantWithMenu } from "../../../src/data/types";
+import type { CatalogRestaurant } from "../../../src/data/types";
 import { fullInfoMenu, makeAllergenMap, menuWithDrinks } from "../../fixtures/menu.fixture";
 import {
   allFixtureRestaurants,
@@ -56,11 +57,11 @@ describe("filterRestaurants", () => {
   });
 
   it("excludes a restaurant only when every dish declares the avoided allergen", () => {
-    const allGluten: RestaurantWithMenu = {
+    const allGluten: CatalogRestaurant = {
       ...restaurantWithFullInfo,
       id: "rest-all-gluten",
       slug: "rest-all-gluten",
-      menu: {
+      allergenProfile: menuAllergenProfile({
         ...fullInfoMenu,
         categories: [
           {
@@ -71,7 +72,7 @@ describe("filterRestaurants", () => {
             })),
           },
         ],
-      },
+      }),
     };
 
     const result = filterRestaurants([allGluten], {
@@ -83,11 +84,11 @@ describe("filterRestaurants", () => {
 
   it("excludes a restaurant whose every dish declares the allergen, even if a drink doesn't", () => {
     // The coffee-shop case: every pastry declares gluten, only the coffee is left.
-    const allGlutenButWater: RestaurantWithMenu = {
+    const allGlutenButWater: CatalogRestaurant = {
       ...restaurantWithFullInfo,
       id: "rest-all-gluten-but-water",
       slug: "rest-all-gluten-but-water",
-      menu: {
+      allergenProfile: menuAllergenProfile({
         ...menuWithDrinks,
         categories: menuWithDrinks.categories.map((category) =>
           category.category === "Plats"
@@ -100,7 +101,7 @@ describe("filterRestaurants", () => {
               }
             : category,
         ),
-      },
+      }),
     };
 
     const result = filterRestaurants([allGlutenButWater], {
@@ -112,11 +113,11 @@ describe("filterRestaurants", () => {
 
   it("excludes a restaurant whose dishes all declare the allergen or traces, once traces are excluded", () => {
     // fullInfoMenu with milk: "Plat au blé" declares traces, "Salade simple" nothing.
-    const tracesOrMilk: RestaurantWithMenu = {
+    const tracesOrMilk: CatalogRestaurant = {
       ...restaurantWithFullInfo,
       id: "rest-traces-or-milk",
       slug: "rest-traces-or-milk",
-      menu: {
+      allergenProfile: menuAllergenProfile({
         ...fullInfoMenu,
         categories: [
           {
@@ -130,7 +131,7 @@ describe("filterRestaurants", () => {
             ],
           },
         ],
-      },
+      }),
     };
     const avoidMilk = { ...DEFAULT_FILTER_STATE, allergensToAvoid: ["lait" as const] };
 
@@ -139,14 +140,14 @@ describe("filterRestaurants", () => {
   });
 
   it("judges a menu made only of drinks on its drinks", () => {
-    const drinksOnly: RestaurantWithMenu = {
+    const drinksOnly: CatalogRestaurant = {
       ...restaurantWithFullInfo,
       id: "rest-drinks-only",
       slug: "rest-drinks-only",
-      menu: {
+      allergenProfile: menuAllergenProfile({
         ...menuWithDrinks,
         categories: menuWithDrinks.categories.filter((category) => category.category === "Bières"),
-      },
+      }),
     };
 
     const result = filterRestaurants([drinksOnly], {
@@ -165,7 +166,7 @@ describe("filterRestaurants", () => {
   });
 
   it("shows big chains by default and hides them once asked to", () => {
-    const bigChain: RestaurantWithMenu = { ...restaurantWithFullInfo, id: "chain", bigChain: true };
+    const bigChain: CatalogRestaurant = { ...restaurantWithFullInfo, id: "chain", bigChain: true };
     const restaurants = [bigChain, restaurantWithFullInfo];
     expect(DEFAULT_FILTER_STATE.hideBigChains).toBe(false);
     expect(filterRestaurants(restaurants, DEFAULT_FILTER_STATE)).toEqual(restaurants);

@@ -1,5 +1,5 @@
 import { trackEvent } from "../../analytics/googleAnalytics";
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import { useLocale, useMessages } from "../../i18n/useLocale";
 import {
   REPORT_EMAIL,
@@ -20,7 +20,7 @@ const BUTTON_CLASS =
  * Un restaurant qui ne publie aucun allergène reçoit une autre demande, celle de publier sa liste :
  * c'est la seule raison pour laquelle sa fiche existe, d'où un message prêt à partir.
  */
-export function ContactRestaurantCallout({ restaurant }: { restaurant: RestaurantWithMenu }) {
+export function ContactRestaurantCallout({ restaurant }: { restaurant: CatalogRestaurant }) {
   const t = useMessages();
   const { contact } = restaurant;
   if (!contact) return null;
@@ -71,7 +71,7 @@ export function ContactRestaurantCallout({ restaurant }: { restaurant: Restauran
 }
 
 /** Le signalement part à l'éditrice, jamais au restaurant. */
-export function ReportProblemLink({ restaurant }: { restaurant: RestaurantWithMenu }) {
+export function ReportProblemLink({ restaurant }: { restaurant: CatalogRestaurant }) {
   const locale = useLocale();
   const words = useMessages().restaurant.contact;
   return (

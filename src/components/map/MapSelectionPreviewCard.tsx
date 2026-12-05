@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { trackEvent } from "../../analytics/googleAnalytics";
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import { OPENED_FROM_MAP_PAGE } from "../../state/MapPageMemoryContext";
 import { cuisineLabels } from "../../utils/cuisineLine";
 import { fullAddress } from "../../utils/fullAddress";
@@ -28,7 +28,7 @@ export function MapSelectionPreviewCard({
   restaurant,
   onDismiss,
 }: {
-  restaurant: RestaurantWithMenu;
+  restaurant: CatalogRestaurant;
   onDismiss: () => void;
 }) {
   const locale = useLocale();

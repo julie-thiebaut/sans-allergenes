@@ -149,6 +149,8 @@ interface RouteToRender {
   urlPath: string;
   outFile: string;
   meta: PageMeta;
+  /** A restaurant page that shows its menu, which the page loads after the rest of its data. */
+  showsMenu?: boolean;
 }
 
 async function main(): Promise<void> {
@@ -177,6 +179,7 @@ async function main(): Promise<void> {
       urlPath: restaurantPath(restaurant.slug, locale),
       outFile: outFileFor(restaurantPath(restaurant.slug, locale)),
       meta: buildRestaurantMeta(restaurant, SITE_URL, restaurants, locale),
+      showsMenu: restaurant.allergenInformationAvailable && Boolean(restaurant.menuId),
     })),
   ]);
 
@@ -201,8 +204,21 @@ async function main(): Promise<void> {
       // __prerender=1 forces MapsProvider straight to "disabled" — this build step must never
       // fetch config.json or touch the real Google Maps script.
       const url = `${SERVER_ORIGIN}${joinUrlPath(BASE_PATH, route.urlPath)}?__prerender=1`;
-      await page.goto(url, { waitUntil: "networkidle" });
+      // No "networkidle": it waits half a second of silence on every page, the better part of
+      // the time each one took. The page says itself when it is complete: its data and
+      // translations (data-ssr-ready), then on a restaurant page its menu (data-menu-status).
+      await page.goto(url, { waitUntil: "load" });
       await page.waitForSelector('body[data-ssr-ready="true"]', { timeout: 15_000 });
+      if (route.showsMenu) {
+        const article = await page.waitForSelector(
+          'article[data-menu-status="ready"], article[data-menu-status="missing"]',
+          { timeout: 15_000 },
+        );
+        // A page without the menu it should show would go out reading "not transcribed here".
+        if ((await article.getAttribute("data-menu-status")) !== "ready") {
+          throw new Error(`Le menu de ${route.urlPath} n'a pas pu être chargé.`);
+        }
+      }
 
       const html = await page.content();
       const finalHtml = injectHeadTags(html, route.meta);

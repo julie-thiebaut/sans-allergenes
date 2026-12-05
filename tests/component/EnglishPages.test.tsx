@@ -8,6 +8,7 @@ import { LandingPage } from "../../src/routes/LandingPage";
 import { RestaurantDetailPage } from "../../src/routes/RestaurantDetailPage";
 import { FilterStateProvider } from "../../src/state/FilterStateContext";
 import { allFixtureRestaurants, restaurantWithFullInfo } from "../fixtures/restaurants.fixture";
+import { StaticMenus } from "../fixtures/menuStore";
 
 const NOTICE_FR =
   "Les informations allergènes publiées par Test ne couvrent pas l'élément suivant : le dessert. Il n'est donc pas repris sur ce site.";
@@ -29,17 +30,19 @@ afterEach(() => {
 function renderAt(path: string, restaurants = allFixtureRestaurants) {
   return render(
     <DataContext.Provider value={{ status: "ready", restaurants }}>
-      <FilterStateProvider>
-        <MemoryRouter initialEntries={[path]}>
-          <ContentTranslationsProvider>
-            <Routes>
-              <Route path="/en/" element={<LandingPage />} />
-              <Route path="/en/restaurant/:slug" element={<RestaurantDetailPage />} />
-              <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
-            </Routes>
-          </ContentTranslationsProvider>
-        </MemoryRouter>
-      </FilterStateProvider>
+      <StaticMenus>
+        <FilterStateProvider>
+          <MemoryRouter initialEntries={[path]}>
+            <ContentTranslationsProvider>
+              <Routes>
+                <Route path="/en/" element={<LandingPage />} />
+                <Route path="/en/restaurant/:slug" element={<RestaurantDetailPage />} />
+                <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
+              </Routes>
+            </ContentTranslationsProvider>
+          </MemoryRouter>
+        </FilterStateProvider>
+      </StaticMenus>
     </DataContext.Provider>,
   );
 }

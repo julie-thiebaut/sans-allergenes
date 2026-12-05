@@ -59,26 +59,49 @@ export interface DeclaringCount {
 }
 
 /**
+ * All that the list and the map need from a menu: each dish's allergen statuses, with the drinks
+ * apart (see `isDrinkCategory`), since a soda is not a dish. Names, prices and sections are left
+ * to the restaurant's page, which loads the menu itself; the list gets these profiles for every
+ * restaurant from one summary file (see src/data/allergenSummary.ts), built from this function.
+ */
+export interface MenuAllergenProfile {
+  dishes: AllergenMap[];
+  drinks: AllergenMap[];
+}
+
+export function menuAllergenProfile(menu: Menu): MenuAllergenProfile {
+  const profile: MenuAllergenProfile = { dishes: [], drinks: [] };
+  for (const category of menu.categories) {
+    const target = isDrinkCategory(menu.menuId, category.category)
+      ? profile.drinks
+      : profile.dishes;
+    for (const dish of category.dishes) target.push(dish.allergens);
+  }
+  return profile;
+}
+
+/**
  * What a menu's dishes declare for the avoided allergens, dish by dish — with the drinks counted
- * apart (see `isDrinkCategory`), since a soda is not a dish. `declaring` is what decides whether
- * a RESTAURANT is worth listing: one offending dish out of ten shouldn't remove an establishment
- * where nine dishes are still on the table. Returns zero totals when there is no menu, so callers
- * can tell "nothing declared" apart from "nothing left".
+ * apart. `declaring` is what decides whether a RESTAURANT is worth listing: one offending dish out
+ * of ten shouldn't remove an establishment where nine dishes are still on the table. Returns zero
+ * totals when there is no menu, so callers can tell "nothing declared" apart from "nothing left".
  */
 export function countDishesDeclaringAvoided(
-  menu: Menu | undefined,
+  profile: MenuAllergenProfile | undefined,
   avoid: AllergenId[],
   options: AvoidanceOptions = {},
 ): { dishes: DeclaringCount; drinks: DeclaringCount } {
   const dishes = { declaring: 0, traces: 0, unknown: 0, total: 0 };
   const drinks = { declaring: 0, traces: 0, unknown: 0, total: 0 };
-  if (!menu || avoid.length === 0) return { dishes, drinks };
+  if (!profile || avoid.length === 0) return { dishes, drinks };
 
-  for (const category of menu.categories) {
-    const count = isDrinkCategory(menu.menuId, category.category) ? drinks : dishes;
-    for (const dish of category.dishes) {
+  for (const [allergenMaps, count] of [
+    [profile.dishes, dishes],
+    [profile.drinks, drinks],
+  ] as const) {
+    for (const allergens of allergenMaps) {
       count.total += 1;
-      const assessment = assessDishAgainstAvoidance(dish.allergens, avoid);
+      const assessment = assessDishAgainstAvoidance(allergens, avoid);
       if (isSetAside(assessment, options)) count.declaring += 1;
       else if (assessment === "may_contain_avoided") count.traces += 1;
       else if (assessment === "incomplete_info_for_avoided") count.unknown += 1;

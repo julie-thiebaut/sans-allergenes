@@ -10,9 +10,11 @@ import { useMediaQuery } from "../../utils/useMediaQuery";
 import { AllergensToAvoidFilter } from "../filters/AllergensToAvoidFilter";
 import { ExcludeTracesFilter } from "../filters/ExcludeTracesFilter";
 import { MobileFilterSheet } from "../filters/MobileFilterSheet";
-import type { RestaurantWithMenu } from "../../data/types";
+import type { MenuEntry } from "../../data/MenuStore";
+import type { CatalogRestaurant } from "../../data/types";
 import { AllergenAvailabilityBadge } from "../common/AllergenAvailabilityBadge";
 import { AllergenWarningIcon } from "../common/AllergenWarningIcon";
+import { LoadingState } from "../common/LoadingState";
 import { DemoDataBadge } from "../common/DemoDataBadge";
 import { ImageWithPlaceholder } from "../common/ImageWithPlaceholder";
 import { PriceLevelIndicator } from "../common/PriceLevelIndicator";
@@ -20,7 +22,14 @@ import { AllergenSafetyDisclaimer } from "./AllergenSafetyDisclaimer";
 import { MenuSection } from "./MenuSection";
 import { ContactRestaurantCallout, ReportProblemLink } from "./RestaurantContact";
 
-export function RestaurantDetailView({ restaurant }: { restaurant: RestaurantWithMenu }) {
+export function RestaurantDetailView({
+  restaurant,
+  menu: menuEntry,
+}: {
+  restaurant: CatalogRestaurant;
+  /** The restaurant's full menu, as loaded by its page; undefined when it has none to show. */
+  menu: MenuEntry | undefined;
+}) {
   const { allergensToAvoid, excludeTraces } = useFilterState();
   const locale = useLocale();
   const t = useMessages();
@@ -35,8 +44,8 @@ export function RestaurantDetailView({ restaurant }: { restaurant: RestaurantWit
   // for the same allergen in the accessibility tree.
   const isDesktop = useMediaQuery("(min-width: 768px)");
   const menu =
-    restaurant.allergenInformationAvailable && restaurant.menu
-      ? filterMenuAgainstAvoidance(restaurant.menu, allergensToAvoid, { excludeTraces })
+    restaurant.allergenInformationAvailable && menuEntry?.status === "ready"
+      ? filterMenuAgainstAvoidance(menuEntry.menu, allergensToAvoid, { excludeTraces })
       : null;
   const menuFilter = (
     <div className="space-y-3">
@@ -48,7 +57,8 @@ export function RestaurantDetailView({ restaurant }: { restaurant: RestaurantWit
   );
 
   return (
-    <article>
+    // data-menu-status tells scripts/prerender.ts when the menu is in the page.
+    <article data-menu-status={menuEntry?.status ?? "none"}>
       {/* Sur mobile, 1 rem entre l'en-tête et la description, comme autour du bouton de filtre
           plus bas : les deux marges se confondent, elles changent donc ensemble. */}
       <header className={isDesktop ? "mb-6" : "mb-4"}>
@@ -98,7 +108,11 @@ export function RestaurantDetailView({ restaurant }: { restaurant: RestaurantWit
           </p>
         )}
 
-        {menu ? (
+        {menuEntry?.status === "loading" ? (
+          // Never the "published elsewhere" text below while the menu is on its way: it would
+          // say, for a moment, that the menu is not here.
+          <LoadingState />
+        ) : menu ? (
           // Sur mobile, le bouton de filtre n'a qu'1 rem au-dessus et au-dessous, au lieu des 2 rem
           // qui séparent les blocs de la fiche : c'est une ligne presque vide, qui repoussait les
           // plats vers le bas de l'écran. D'où ce bloc commun au filtre et à la carte, et le `!`

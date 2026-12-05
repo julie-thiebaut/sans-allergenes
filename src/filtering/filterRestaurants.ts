@@ -1,4 +1,4 @@
-import type { AllergenId, RestaurantWithMenu } from "../data/types";
+import type { AllergenId, CatalogRestaurant } from "../data/types";
 import { countDishesDeclaringAvoided } from "./allergenLogic";
 
 export interface FilterState {
@@ -54,9 +54,9 @@ export function isFilterStateDefault(filters: FilterState): boolean {
  * information stay listed and labelled, and the card says how many dishes are concerned.
  */
 export function filterRestaurants(
-  restaurants: RestaurantWithMenu[],
+  restaurants: CatalogRestaurant[],
   filters: FilterState,
-): RestaurantWithMenu[] {
+): CatalogRestaurant[] {
   return restaurants.filter((restaurant) => {
     if (
       filters.cuisineTypes.length > 0 &&
@@ -73,7 +73,7 @@ export function filterRestaurants(
 
     if (filters.allergensToAvoid.length > 0) {
       const { dishes, drinks } = countDishesDeclaringAvoided(
-        restaurant.menu,
+        restaurant.allergenProfile,
         filters.allergensToAvoid,
         { excludeTraces: filters.excludeTraces },
       );

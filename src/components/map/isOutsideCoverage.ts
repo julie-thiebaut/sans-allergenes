@@ -1,4 +1,4 @@
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import { isPointWithinBounds, type MapBoundsLiteral } from "../../maps/MapsAdapter";
 import { distanceScore, mapBoundsCenter } from "./sortRestaurantsByDistance";
 
@@ -16,7 +16,7 @@ const COVERAGE_SCORE = Math.sin(COVERAGE_RADIUS_KM / (2 * EARTH_RADIUS_KM)) ** 2
  */
 export function isOutsideCoverage(
   bounds: MapBoundsLiteral,
-  restaurants: RestaurantWithMenu[],
+  restaurants: CatalogRestaurant[],
 ): boolean {
   const center = mapBoundsCenter(bounds);
   return restaurants.every((restaurant) => {

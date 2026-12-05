@@ -1,5 +1,7 @@
 import type { Page } from "@playwright/test";
-import type { Menu, RestaurantWithMenu } from "../../src/data/types";
+import { buildAllergenSummary } from "../../src/data/allergenSummary";
+import type { Menu, CatalogRestaurant } from "../../src/data/types";
+import { menuAllergenProfile } from "../../src/filtering/allergenLogic";
 import { fullInfoMenu, makeAllergenMap } from "../fixtures/menu.fixture";
 import {
   restaurantWithFullInfo,
@@ -29,19 +31,20 @@ const journeyMenu: Menu = {
   ],
 };
 
-export const restaurantWithJourneyMenu: RestaurantWithMenu = {
+export const restaurantWithJourneyMenu: CatalogRestaurant = {
   ...restaurantWithFullInfo,
-  menu: journeyMenu,
+  menuId: journeyMenu.menuId,
+  allergenProfile: menuAllergenProfile(journeyMenu),
 };
 
 // Publishes an allergen sheet, but with no dish-by-dish transcription here.
-export const restaurantPublishingElsewhere: RestaurantWithMenu = {
+export const restaurantPublishingElsewhere: CatalogRestaurant = {
   ...restaurantWithFullInfo,
   id: "rest-published-elsewhere",
   name: "La Table Renvoyée",
   slug: "la-table-renvoyee",
   menuId: undefined,
-  menu: undefined,
+  allergenProfile: undefined,
 };
 
 export { restaurantWithoutAllergenInfo };
@@ -51,6 +54,7 @@ const CATALOG = [
   restaurantPublishingElsewhere,
   restaurantWithoutAllergenInfo,
 ];
+const MENUS = [journeyMenu];
 
 /**
  * This app ships with public/config.json { googleMapsEnabled: true }, and a developer running
@@ -77,12 +81,19 @@ export async function stubCatalog(page: Page): Promise<void> {
   await page.route("**/data/restaurants.json", async (route) => {
     await route.fulfill({
       contentType: "application/json",
-      // On disk a menu is a file of its own: `menu` is what DataProvider joins on after loading.
-      body: JSON.stringify(CATALOG.map((restaurant) => ({ ...restaurant, menu: undefined }))),
+      // On disk the profiles are in the allergen summary: DataProvider joins them on after loading.
+      body: JSON.stringify(
+        CATALOG.map((restaurant) => ({ ...restaurant, allergenProfile: undefined })),
+      ),
     });
   });
-  for (const { menu } of CATALOG) {
-    if (!menu) continue;
+  await page.route("**/data/allergen-summary.json", async (route) => {
+    await route.fulfill({
+      contentType: "application/json",
+      body: JSON.stringify(buildAllergenSummary(MENUS)),
+    });
+  });
+  for (const menu of MENUS) {
     await page.route(`**/data/menus/${menu.menuId}.json`, async (route) => {
       await route.fulfill({ contentType: "application/json", body: JSON.stringify(menu) });
     });

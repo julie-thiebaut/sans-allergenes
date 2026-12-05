@@ -8,6 +8,7 @@ import { RestaurantDetailPage } from "../../src/routes/RestaurantDetailPage";
 import { FilterStateProvider } from "../../src/state/FilterStateContext";
 import { SelectionProvider } from "../../src/state/SelectionContext";
 import { allFixtureRestaurants, restaurantWithFullInfo } from "../fixtures/restaurants.fixture";
+import { StaticMenus } from "../fixtures/menuStore";
 
 vi.mock("../../src/analytics/googleAnalytics", async (importOriginal) => ({
   ...(await importOriginal<typeof import("../../src/analytics/googleAnalytics")>()),
@@ -20,13 +21,15 @@ const preventNavigation = (event: Event) => event.preventDefault();
 function renderDetailPage(slug: string, restaurants = allFixtureRestaurants) {
   return render(
     <DataContext.Provider value={{ status: "ready", restaurants }}>
-      <FilterStateProvider>
-        <MemoryRouter initialEntries={[`/restaurant/${slug}`]}>
-          <Routes>
-            <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
-          </Routes>
-        </MemoryRouter>
-      </FilterStateProvider>
+      <StaticMenus>
+        <FilterStateProvider>
+          <MemoryRouter initialEntries={[`/restaurant/${slug}`]}>
+            <Routes>
+              <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
+            </Routes>
+          </MemoryRouter>
+        </FilterStateProvider>
+      </StaticMenus>
     </DataContext.Provider>,
   );
 }

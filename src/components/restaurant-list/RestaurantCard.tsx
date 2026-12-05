@@ -2,7 +2,7 @@ import { memo } from "react";
 import { Link } from "react-router-dom";
 import { trackEvent } from "../../analytics/googleAnalytics";
 import { countDishesDeclaringAvoided } from "../../filtering/allergenLogic";
-import type { AllergenId, Menu, RestaurantWithMenu } from "../../data/types";
+import type { AllergenId, CatalogRestaurant, MenuAllergenProfile } from "../../data/types";
 import { useFilterState } from "../../state/FilterStateContext";
 import { OPENED_FROM_MAP_PAGE } from "../../state/MapPageMemoryContext";
 import { useSelectionActions } from "../../state/SelectionContext";
@@ -32,7 +32,7 @@ interface AvoidanceLine {
  * compte dès qu'il en déclare un : « 10 plats sur 99 ne déclarent aucun des allergènes à éviter ».
  */
 function describeAvoidance(
-  menu: Menu | undefined,
+  profile: MenuAllergenProfile | undefined,
   avoid: AllergenId[],
   excludeTraces: boolean,
   locale: Locale,
@@ -41,9 +41,9 @@ function describeAvoidance(
   const words = MESSAGES[locale].list.avoidance;
   const several = avoid.length > 1;
   const incomplete: AvoidanceLine = { text: words.incomplete(several), tone: "neutral" };
-  if (!menu) return [incomplete];
+  if (!profile) return [incomplete];
 
-  const { dishes, drinks } = countDishesDeclaringAvoided(menu, avoid, { excludeTraces });
+  const { dishes, drinks } = countDishesDeclaringAvoided(profile, avoid, { excludeTraces });
   const isDrinks = dishes.total === 0;
   const count = isDrinks ? drinks : dishes;
   const clear = count.total - count.declaring;
@@ -64,7 +64,7 @@ export const RestaurantCard = memo(function RestaurantCard({
   restaurant,
   isHighlighted = false,
 }: {
-  restaurant: RestaurantWithMenu;
+  restaurant: CatalogRestaurant;
   isHighlighted?: boolean;
 }) {
   const { setHoveredId, setSelectedId } = useSelectionActions();
@@ -76,7 +76,7 @@ export const RestaurantCard = memo(function RestaurantCard({
   // may still have some offending dishes — the count says how many are left, rather than
   // leaving the user to discover it after opening the menu.
   const avoidanceLines = describeAvoidance(
-    restaurant.menu,
+    restaurant.allergenProfile,
     filters.allergensToAvoid,
     filters.excludeTraces,
     locale,

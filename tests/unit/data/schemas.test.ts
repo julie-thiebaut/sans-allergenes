@@ -10,7 +10,7 @@ import { fullInfoMenu, makeAllergenMap } from "../../fixtures/menu.fixture";
 import { restaurantWithFullInfo } from "../../fixtures/restaurants.fixture";
 
 // z.object() strips unrecognized keys rather than rejecting them, so passing the fixture's
-// `menu` field (not part of RestaurantSchema) straight through is fine here.
+// `allergenProfile` field (not part of RestaurantSchema) straight through is fine here.
 function rawRestaurant() {
   return restaurantWithFullInfo;
 }

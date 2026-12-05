@@ -7,9 +7,10 @@
     "node": ">=26"
   },
   "scripts": {
-    "dev": "vite",
-    "build": "vite build && tsx scripts/prerender.ts && tsx scripts/generate-seo-files.ts",
+    "dev": "npm run allergen-summary && vite",
+    "build": "npm run allergen-summary && vite build && tsx scripts/prerender.ts && tsx scripts/generate-seo-files.ts",
     "preview": "vite preview",
+    "allergen-summary": "tsx scripts/generate-allergen-summary.ts",
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",

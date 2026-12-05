@@ -2,7 +2,7 @@ import { render, screen } from "@testing-library/react";
 import { MemoryRouter } from "react-router-dom";
 import { describe, expect, it } from "vitest";
 import { SplitView } from "../../src/components/layout/SplitView";
-import type { RestaurantWithMenu } from "../../src/data/types";
+import type { CatalogRestaurant } from "../../src/data/types";
 import { MockMapsAdapter } from "../../src/maps/MockMapsAdapter";
 import { MapsContext } from "../../src/maps/useMapsContext";
 import { FilterStateProvider } from "../../src/state/FilterStateContext";
@@ -11,7 +11,7 @@ import { MapBoundsProvider } from "../../src/state/mapBoundsContext";
 import { SelectionProvider } from "../../src/state/SelectionContext";
 import { restaurantWithFullInfo, restaurantWithUnknownInfo } from "../fixtures/restaurants.fixture";
 
-function renderSplitView(allRestaurants: RestaurantWithMenu[]) {
+function renderSplitView(allRestaurants: CatalogRestaurant[]) {
   render(
     <MemoryRouter>
       <MapsContext.Provider

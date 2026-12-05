@@ -3,6 +3,7 @@ import {
   assessDishAgainstAvoidance,
   countDishesDeclaringAvoided,
   filterMenuAgainstAvoidance,
+  menuAllergenProfile,
 } from "../../../src/filtering/allergenLogic";
 import {
   fullInfoMenu,
@@ -53,7 +54,7 @@ describe("assessDishAgainstAvoidance", () => {
 
 describe("countDishesDeclaringAvoided", () => {
   it("counts the drinks apart from the dishes", () => {
-    expect(countDishesDeclaringAvoided(menuWithDrinks, ["gluten"])).toEqual({
+    expect(countDishesDeclaringAvoided(menuAllergenProfile(menuWithDrinks), ["gluten"])).toEqual({
       dishes: { declaring: 1, traces: 0, unknown: 0, total: 2 },
       drinks: { declaring: 1, traces: 0, unknown: 0, total: 2 },
     });
@@ -61,13 +62,17 @@ describe("countDishesDeclaringAvoided", () => {
 
   it("counts traces and uncovered dishes apart from the declaring ones", () => {
     // fullInfoMenu: "Plat au blé" declares traces of milk; unknownInfoMenu covers nothing.
-    expect(countDishesDeclaringAvoided(fullInfoMenu, ["lait"]).dishes).toEqual({
-      declaring: 0,
-      traces: 1,
-      unknown: 0,
-      total: 2,
-    });
-    expect(countDishesDeclaringAvoided(unknownInfoMenu, ["gluten"]).dishes).toEqual({
+    expect(countDishesDeclaringAvoided(menuAllergenProfile(fullInfoMenu), ["lait"]).dishes).toEqual(
+      {
+        declaring: 0,
+        traces: 1,
+        unknown: 0,
+        total: 2,
+      },
+    );
+    expect(
+      countDishesDeclaringAvoided(menuAllergenProfile(unknownInfoMenu), ["gluten"]).dishes,
+    ).toEqual({
       declaring: 0,
       traces: 0,
       unknown: 1,
@@ -77,7 +82,9 @@ describe("countDishesDeclaringAvoided", () => {
 
   it("counts traces as declaring when the visitor excludes them", () => {
     expect(
-      countDishesDeclaringAvoided(fullInfoMenu, ["lait"], { excludeTraces: true }).dishes,
+      countDishesDeclaringAvoided(menuAllergenProfile(fullInfoMenu), ["lait"], {
+        excludeTraces: true,
+      }).dishes,
     ).toEqual({ declaring: 1, traces: 0, unknown: 0, total: 2 });
   });
 

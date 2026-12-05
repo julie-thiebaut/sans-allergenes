@@ -1,7 +1,11 @@
-import type { RestaurantWithMenu } from "../../src/data/types";
+import type { CatalogRestaurant } from "../../src/data/types";
+import { menuAllergenProfile } from "../../src/filtering/allergenLogic";
 import { fullInfoMenu, unknownInfoMenu } from "./menu.fixture";
 
-export const restaurantWithFullInfo: RestaurantWithMenu = {
+/** The full menus of the restaurants below, for the pages that load them (see menuStore.ts). */
+export const fixtureMenus = [fullInfoMenu, unknownInfoMenu];
+
+export const restaurantWithFullInfo: CatalogRestaurant = {
   id: "rest-full-info",
   name: "Le Restaurant Complet",
   slug: "le-restaurant-complet",
@@ -22,11 +26,11 @@ export const restaurantWithFullInfo: RestaurantWithMenu = {
     kind: "published",
   },
   menuId: "menu-full-info",
-  menu: fullInfoMenu,
+  allergenProfile: menuAllergenProfile(fullInfoMenu),
   contact: { email: "service.client@example.com", scope: "enseigne" },
 };
 
-export const restaurantWithoutAllergenInfo: RestaurantWithMenu = {
+export const restaurantWithoutAllergenInfo: CatalogRestaurant = {
   id: "rest-no-info",
   name: "Le Bistrot Sans Info",
   slug: "le-bistrot-sans-info",
@@ -44,7 +48,7 @@ export const restaurantWithoutAllergenInfo: RestaurantWithMenu = {
   contact: { email: "bonjour@example.com", scope: "restaurant" },
 };
 
-export const restaurantWithUnknownInfo: RestaurantWithMenu = {
+export const restaurantWithUnknownInfo: CatalogRestaurant = {
   id: "rest-unknown-info",
   name: "Le Mystère",
   slug: "le-mystere",
@@ -60,10 +64,10 @@ export const restaurantWithUnknownInfo: RestaurantWithMenu = {
   allergenInformationAvailable: true,
   isDemoData: true,
   menuId: "menu-unknown-info",
-  menu: unknownInfoMenu,
+  allergenProfile: menuAllergenProfile(unknownInfoMenu),
 };
 
-export const allFixtureRestaurants: RestaurantWithMenu[] = [
+export const allFixtureRestaurants: CatalogRestaurant[] = [
   restaurantWithFullInfo,
   restaurantWithoutAllergenInfo,
   restaurantWithUnknownInfo,

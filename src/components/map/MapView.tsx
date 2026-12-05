@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from "react";
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import {
   ADDRESS_SEARCH_ZOOM,
   PARIS_CENTER,
@@ -18,7 +18,7 @@ import { MapFallback } from "./MapFallback";
 import { MapSelectionPreviewCard } from "./MapSelectionPreviewCard";
 
 interface MapViewProps {
-  restaurants: RestaurantWithMenu[];
+  restaurants: CatalogRestaurant[];
   /** Show the marker-selection preview card. Only needed where the synced restaurant list
    * isn't visible alongside the map (mobile) — on desktop the list already highlights and
    * scrolls to the selected restaurant, so the overlay would be redundant. Defaults to true

@@ -1,5 +1,5 @@
 import { startTransition, useEffect, useRef, useState } from "react";
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import { useMessages } from "../../i18n/useLocale";
 import { IS_PRERENDERING } from "../../seo/prerendering";
 import { useSelectionContext } from "../../state/SelectionContext";
@@ -17,7 +17,7 @@ export function RestaurantList({
   restaurants,
   initialScrollTop = 0,
 }: {
-  restaurants: RestaurantWithMenu[];
+  restaurants: CatalogRestaurant[];
   /** Where SplitView scrolls the list back to as it mounts: the cards down to there must exist. */
   initialScrollTop?: number;
 }) {

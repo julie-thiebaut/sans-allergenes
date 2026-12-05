@@ -10,6 +10,7 @@ import { RestaurantDetailPage } from "../../src/routes/RestaurantDetailPage";
 import { FilterStateProvider } from "../../src/state/FilterStateContext";
 import { MapPageMemoryProvider } from "../../src/state/MapPageMemoryContext";
 import { restaurantWithFullInfo, restaurantWithUnknownInfo } from "../fixtures/restaurants.fixture";
+import { StaticMenus } from "../fixtures/menuStore";
 
 /** A POP onto /carte right after the restaurant means "Retour" stepped back in history; a PUSH
  * would mean a new /carte entry stacked on top of the restaurant. */
@@ -37,17 +38,19 @@ function renderSite(initialPath: string) {
           restaurants: [restaurantWithFullInfo, restaurantWithUnknownInfo],
         }}
       >
-        <MapsContext.Provider value={{ configState: "enabled", createAdapter }}>
-          <FilterStateProvider>
-            <MapPageMemoryProvider>
-              <Routes>
-                <Route path="/carte" element={<MapPage />} />
-                <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
-              </Routes>
-              <LocationSpy />
-            </MapPageMemoryProvider>
-          </FilterStateProvider>
-        </MapsContext.Provider>
+        <StaticMenus>
+          <MapsContext.Provider value={{ configState: "enabled", createAdapter }}>
+            <FilterStateProvider>
+              <MapPageMemoryProvider>
+                <Routes>
+                  <Route path="/carte" element={<MapPage />} />
+                  <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
+                </Routes>
+                <LocationSpy />
+              </MapPageMemoryProvider>
+            </FilterStateProvider>
+          </MapsContext.Provider>
+        </StaticMenus>
       </DataContext.Provider>
     </MemoryRouter>,
   );

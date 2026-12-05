@@ -1,6 +1,8 @@
 node_modules/
 dist/
 dist-ssr/
+# Generated from public/data/menus by `npm run allergen-summary`, before every dev and build.
+public/data/allergen-summary.json
 # Every .env variant except the committed template. The broad pattern is deliberate: a
 # narrow list let a .env.backup-prod-key holding a real key show up as untracked.
 .env*

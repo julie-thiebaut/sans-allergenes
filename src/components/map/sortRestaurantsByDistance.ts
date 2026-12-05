@@ -1,4 +1,4 @@
-import type { RestaurantWithMenu } from "../../data/types";
+import type { CatalogRestaurant } from "../../data/types";
 import type { LatLngLiteral, MapBoundsLiteral } from "../../maps/MapsAdapter";
 
 const DEGREES_TO_RADIANS = Math.PI / 180;
@@ -34,9 +34,9 @@ export function distanceScore(from: LatLngLiteral, to: LatLngLiteral): number {
 }
 
 export function sortRestaurantsByDistance(
-  restaurants: RestaurantWithMenu[],
+  restaurants: CatalogRestaurant[],
   center: LatLngLiteral,
-): RestaurantWithMenu[] {
+): CatalogRestaurant[] {
   return restaurants
     .map((restaurant, originalIndex) => ({
       restaurant,
