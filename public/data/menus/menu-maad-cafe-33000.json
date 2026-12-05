@@ -1,0 +1,85 @@
+{
+  "menuId": "menu-maad-cafe-33000",
+  "restaurantId": "maad-cafe-33000",
+  "categories": [
+    {
+      "category": "Carte salée",
+      "dishes": [
+        {
+          "id": "maad-carte-salee-club-sandwich-poulet",
+          "name": "Club sandwich poulet",
+          "description": "Poulet, salade, mayonnaise saine, œuf et pain au levain légèrement toasté, accompagné d'une salade fraîche, vinaigrette maison.",
+          "price": 18.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Carte sucrée",
+      "dishes": [
+        {
+          "id": "maad-carte-sucree-energy-balls",
+          "name": "Energy balls",
+          "description": "Matcha et/ou cacao amandes et/ou coco cacahuètes. Les 3.",
+          "price": 6,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "maad-carte-sucree-brownie",
+          "name": "Brownie",
+          "description": "Brownie sans culpabilité, naturellement protéiné, fort en chocolat et vegan.",
+          "price": 8,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        }
+      ]
+    }
+  ]
+}

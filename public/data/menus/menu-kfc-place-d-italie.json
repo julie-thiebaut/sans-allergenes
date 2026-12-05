@@ -50,50 +50,6 @@
           "description": "Une tortilla garnie d'un filet de poulet Original mariné et pané, de deux hashbrowns, de deux tranches de raclette, d'une tranche de bacon, d'oignons caramélisés et de sauce raclette."
         },
         {
-          "id": "kfc-saucy-burger",
-          "name": "Saucy Burger",
-          "price": 9.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un burger composé d'un filet de poulet Original mariné, pané puis entièrement enrobé de sauce barbecue, accompagné d'oignons frits, de salade, de deux tranches de cheddar, d'une tranche de bacon, de sauce mayonnaise allégée* et de sauce barbecue, le tout dans un bun moelleux. *42% de matières grasses en moins par rapport à une mayonnaise standard avec 70% de matières grasses"
-        },
-        {
-          "id": "kfc-saucy-boxmaster",
-          "name": "Saucy Boxmaster",
-          "price": 9.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un Boxmaster composé d'un filet de poulet Original mariné, pané puis entièrement enrobé de sauce barbecue, accompagné d'un rösti (galette de pomme de terre), d’une tranche de cheddar, de deux tranches de tomates, de salade, d'oignons frits, de sauce mayonnaise allégée* et de sauce barbecue, le tout enveloppé dans une tortilla. *42% de matières grasses en moins par rapport à une mayonnaise standard avec 70% de matières grasses."
-        },
-        {
           "id": "kfc-double-kentucky-burger",
           "name": "Double Kentucky Burger®",
           "price": 11.95,
@@ -180,9 +136,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain moelleux, rösti (galette de pomme de terre), bacon végétal La Vie, cheddar, sauce moutarde et ketchup.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-kentucky-bbq-bacon",
@@ -227,9 +181,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain brioché, bacon végétal La Vie, cheddar, oignons croustillants et sauce barbecue.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-colonel-original",
@@ -296,9 +248,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain moelleux, cheddar, salade, bacon végétal La Vie, sauce burger et sauce Original.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-colonel-original-fish",
@@ -343,9 +293,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain moelleux, cheddar, salade, sauce burger et sauce Original.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-5-tenders",
@@ -610,9 +558,7 @@
             "mollusques": "not_declared"
           },
           "description": "Une galette de blé toastée garnie d'un pané végétarien, rösti (galette de pomme de terre), cheddar, salade, tomates et mayonnaise poivrée.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-kentucky-fries",

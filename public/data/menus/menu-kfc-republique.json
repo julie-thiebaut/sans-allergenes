@@ -114,9 +114,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain moelleux, rösti (galette de pomme de terre), bacon végétal La Vie, cheddar, sauce moutarde et ketchup.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-kentucky-bbq-bacon",
@@ -161,9 +159,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain brioché, bacon végétal La Vie, cheddar, oignons croustillants et sauce barbecue.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-double-kentucky-burger",
@@ -252,9 +248,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain moelleux, cheddar, salade, bacon végétal La Vie, sauce burger et sauce Original.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-colonel-original-fish",
@@ -299,9 +293,7 @@
             "mollusques": "not_declared"
           },
           "description": "Un burger composé d'un pané végétarien, pain aux graines de sésame, cheddar, salade, sauce burger et sauce Original",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         },
         {
           "id": "kfc-5-tenders",
@@ -566,9 +558,7 @@
             "mollusques": "not_declared"
           },
           "description": "Une galette de blé toastée garnie d'un pané végétarien, rösti (galette de pomme de terre), cheddar, salade, tomates et mayonnaise poivrée.",
-          "tags": [
-            "vegetarien"
-          ]
+          "tags": ["vegetarien"]
         }
       ]
     },
@@ -998,6 +988,28 @@
     {
       "category": "Sauces",
       "dishes": [
+        {
+          "id": "kfc-doom-sauce-dip-xl",
+          "name": "DOOM SAUCE DIP XL",
+          "price": 0.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Green Smoky Dip : Sauce au goût fumé, relevée à la moutarde de Dijon. ​Green Smoky Dip = Sauce verte au goût fumé.​ ©2026 Marvel​"
+        },
         {
           "id": "kfc-sauce-original-recipe",
           "name": "Sauce Original Recipe",
