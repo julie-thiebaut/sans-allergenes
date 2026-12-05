@@ -86,7 +86,7 @@ function BackToMapPageLink() {
         event.preventDefault();
         navigate(-1);
       }}
-      className="inline-flex items-center gap-0.5 text-sm text-brand-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500"
+      className="inline-flex items-center gap-0.5 text-sm text-brand-500 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-brand-500"
     >
       <ChevronIcon direction="left" />
       <span className="underline">

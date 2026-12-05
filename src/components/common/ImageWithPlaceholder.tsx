@@ -14,7 +14,7 @@ export function ImageWithPlaceholder({ src, alt, className = "" }: ImageWithPlac
   if (!src || failedSrc === src) {
     return (
       <div
-        className={`flex items-center justify-center bg-gradient-to-br from-brand-100 to-brand-300 text-brand-700 ${className}`}
+        className={`flex items-center justify-center bg-linear-to-br from-brand-100 to-brand-300 text-brand-700 ${className}`}
         role="img"
         aria-label={alt}
       >

@@ -24,7 +24,7 @@ export function LanguageSwitch({ className = "" }: { className?: string }) {
       hrefLang={t.languageSwitch.hreflang}
       lang={t.languageSwitch.hreflang}
       aria-label={t.languageSwitch.ariaLabel}
-      className={`shrink-0 rounded-md px-2 py-1 text-sm font-medium text-neutral-700 underline-offset-2 hover:text-neutral-900 hover:underline focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500 ${className}`}
+      className={`shrink-0 rounded-md px-2 py-1 text-sm font-medium text-neutral-700 underline-offset-2 hover:text-neutral-900 hover:underline focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-brand-500 ${className}`}
     >
       <span className="sm:hidden" aria-hidden="true">
         {target.toUpperCase()}

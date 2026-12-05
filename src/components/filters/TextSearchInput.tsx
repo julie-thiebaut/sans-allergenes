@@ -109,7 +109,7 @@ export function TextSearchInput() {
         onKeyDown={handleKeyDown}
         onBlur={() => setIsOpen(false)}
         placeholder={t.addressSearch.placeholder}
-        className="w-full rounded-full border border-neutral-300 py-2 pl-4 pr-10 text-sm focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500"
+        className="w-full rounded-full border border-neutral-300 py-2 pl-4 pr-10 text-sm focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-brand-500"
       />
       <button
         type="submit"

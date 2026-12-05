@@ -14,8 +14,8 @@ interface MobileViewToggleProps {
  * for actions (the filter button sits right beside this), and the control reads as one object
  * instead of two competing buttons.
  */
-const SEGMENT_BASE = "rounded px-3 py-1.5 text-sm font-medium transition-colors";
-const SEGMENT_SELECTED = "bg-white text-neutral-900 shadow-sm";
+const SEGMENT_BASE = "rounded-sm px-3 py-1.5 text-sm font-medium transition-colors";
+const SEGMENT_SELECTED = "bg-white text-neutral-900 shadow-xs";
 // neutral-600 rather than a lighter grey: on the neutral-100 track anything lighter drops
 // under the 4.5:1 contrast floor for 14px text.
 const SEGMENT_IDLE = "text-neutral-600 hover:text-neutral-900";
