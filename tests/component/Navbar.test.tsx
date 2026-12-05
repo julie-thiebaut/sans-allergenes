@@ -17,9 +17,10 @@ describe("Navbar", () => {
     );
 
     // Title is split across two <span>s ("sans" in mustard, "Allergènes" plain) for
-    // two-tone styling — no space between them visually, but the accessible-name algorithm
-    // joins separate elements' text with a space, hence "sans Allergènes" here.
-    const titleLink = screen.getByRole("link", { name: "sans Allergènes" });
+    // two-tone styling, with no space between them. The accessible-name algorithm adds a space
+    // only around block elements, not inline <span>s, so the name is "sansAllergènes", as in
+    // Chrome. (jsdom up to 26 wrongly added one: "sans Allergènes".)
+    const titleLink = screen.getByRole("link", { name: "sansAllergènes" });
     expect(titleLink).toHaveAttribute("href", "/");
     expect(container.querySelector("header")?.textContent).toContain("sansAllergènes");
 
