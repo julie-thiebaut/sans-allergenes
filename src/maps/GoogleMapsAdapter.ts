@@ -54,7 +54,7 @@ function markerIcon(highlighted: boolean): google.maps.Symbol {
   // so it stays legible for color-blind users and in high-contrast mode.
   return {
     path: "M12 0C7 0 3 4 3 9c0 6.5 9 15 9 15s9-8.5 9-15c0-5-4-9-9-9z",
-    // Kept in sync by hand with brand-500 in tailwind.config.ts: the Maps SDK builds this
+    // Kept in sync by hand with --color-brand-500 in src/styles/index.css: the Maps SDK builds this
     // symbol in JS, so it cannot read a Tailwind class.
     fillColor: "#f1b104",
     fillOpacity: 1,

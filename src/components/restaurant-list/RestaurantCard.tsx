@@ -113,7 +113,7 @@ export const RestaurantCard = memo(function RestaurantCard({
               <Link
                 to={restaurantPath(restaurant.slug, locale)}
                 state={OPENED_FROM_MAP_PAGE}
-                className="after:absolute after:inset-0 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
+                className="after:absolute after:inset-0 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-500"
                 onFocus={() => setHoveredId(restaurant.id)}
                 onBlur={() => setHoveredId(null)}
                 // Opened from the list, nothing stays selected: back on the list, no card is

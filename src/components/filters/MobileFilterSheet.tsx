@@ -30,7 +30,7 @@ export function MobileFilterSheet({ children, title }: { children: ReactNode; ti
       <button
         type="button"
         onClick={() => setOpen(true)}
-        className="rounded-md bg-brand-500 px-3 py-2 text-sm font-semibold text-neutral-900 hover:bg-brand-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900"
+        className="rounded-md bg-brand-500 px-3 py-2 text-sm font-semibold text-neutral-900 hover:bg-brand-400 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900"
         aria-haspopup="dialog"
       >
         {heading}
@@ -54,7 +54,7 @@ export function MobileFilterSheet({ children, title }: { children: ReactNode; ti
                 ref={closeButtonRef}
                 type="button"
                 onClick={() => setOpen(false)}
-                className="rounded-md p-2 text-neutral-600 hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500"
+                className="rounded-md p-2 text-neutral-600 hover:bg-neutral-100 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-brand-500"
                 aria-label={t.filters.closeSheet}
               >
                 ✕

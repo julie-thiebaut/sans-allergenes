@@ -60,7 +60,7 @@ export function MapSelectionPreviewCard({
             type="button"
             onClick={onDismiss}
             aria-label={t.map.closePreview}
-            className="shrink-0 rounded p-1 text-neutral-500 hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500"
+            className="shrink-0 rounded-sm p-1 text-neutral-500 hover:bg-neutral-100 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-brand-500"
           >
             ✕
           </button>
@@ -80,7 +80,7 @@ export function MapSelectionPreviewCard({
         <Link
           to={restaurantPath(restaurant.slug, locale)}
           state={OPENED_FROM_MAP_PAGE}
-          className="mt-2 inline-flex items-center gap-0.5 text-sm font-medium text-brand-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-brand-500"
+          className="mt-2 inline-flex items-center gap-0.5 text-sm font-medium text-brand-500 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-brand-500"
           onClick={() => trackEvent("open_restaurant_from_map")}
         >
           {/* Underline on the text only, so it isn't dragged through the chevron. */}

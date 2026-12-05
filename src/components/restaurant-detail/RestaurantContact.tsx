@@ -9,7 +9,7 @@ import {
 } from "../../utils/contactLinks";
 
 const BUTTON_CLASS =
-  "mt-3 inline-flex items-center rounded-md bg-brand-500 px-3 py-2 text-sm font-semibold text-neutral-900 hover:bg-brand-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900";
+  "mt-3 inline-flex items-center rounded-md bg-brand-500 px-3 py-2 text-sm font-semibold text-neutral-900 hover:bg-brand-400 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900";
 
 /**
  * Placé après la carte, et après le bandeau de ce qu'elle ne couvre pas : c'est là que naît

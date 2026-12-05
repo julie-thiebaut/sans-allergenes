@@ -34,7 +34,7 @@ export function AnalyticsConsentBanner({
   if (!open) return null;
 
   const buttonClass =
-    "min-h-11 flex-1 rounded-md border border-neutral-900 px-4 py-2.5 text-sm font-semibold text-neutral-900 hover:bg-neutral-100 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 sm:flex-none";
+    "min-h-11 flex-1 rounded-md border border-neutral-900 px-4 py-2.5 text-sm font-semibold text-neutral-900 hover:bg-neutral-100 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 sm:flex-none";
 
   return (
     <aside
@@ -60,7 +60,7 @@ export function AnalyticsConsentBanner({
         {hasExistingChoice && (
           <button
             aria-label={t.consent.close}
-            className="-mr-2 -mt-2 rounded-md p-2 text-xl leading-none text-neutral-500 hover:bg-neutral-100 hover:text-neutral-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-neutral-900"
+            className="-mr-2 -mt-2 rounded-md p-2 text-xl leading-none text-neutral-500 hover:bg-neutral-100 hover:text-neutral-900 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-neutral-900"
             onClick={onClose}
             type="button"
           >

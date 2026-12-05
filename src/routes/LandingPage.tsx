@@ -21,7 +21,7 @@ function CtaButton({ children, className = "" }: { children: ReactNode; classNam
   return (
     <Link
       to={pagePath("map", locale)}
-      className={`inline-block rounded-lg bg-brand-500 px-6 py-3 text-base font-semibold text-neutral-900 shadow-sm transition-colors hover:bg-brand-400 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 ${className}`}
+      className={`inline-block rounded-lg bg-brand-500 px-6 py-3 text-base font-semibold text-neutral-900 shadow-xs transition-colors hover:bg-brand-400 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900 ${className}`}
     >
       {children}
     </Link>
@@ -39,7 +39,7 @@ export function LandingPage() {
 
       <div className="overflow-y-auto">
         {/* Hero — tinted band so the page opens on something other than a wall of white */}
-        <section className="border-b border-brand-200 bg-gradient-to-b from-brand-50 to-white">
+        <section className="border-b border-brand-200 bg-linear-to-b from-brand-50 to-white">
           <div className="mx-auto grid max-w-5xl items-center gap-10 px-4 py-14 md:grid-cols-2 md:py-20">
             <div>
               {/* Mirrors the site name. It is the one deliberately promotional line on the
@@ -47,7 +47,7 @@ export function LandingPage() {
                   further down states that this reflects declarations, not the current state
                   of a kitchen. Do not let this phrasing spread into dish or restaurant copy,
                   where it would read as a safety claim about a specific plate. */}
-              <h1 className="text-4xl font-bold leading-[1.1] text-neutral-900 sm:text-5xl">
+              <h1 className="text-4xl font-bold leading-[1.1] text-neutral-900 sm:text-5xl sm:leading-none">
                 {page.titleBefore}{" "}
                 <span className="bg-brand-500 box-decoration-clone px-2 leading-snug">
                   {page.titleHighlight}
@@ -73,7 +73,7 @@ export function LandingPage() {
             {page.steps.map((step, index) => (
               <li
                 key={step.title}
-                className="rounded-xl border border-neutral-200 bg-white p-6 shadow-sm"
+                className="rounded-xl border border-neutral-200 bg-white p-6 shadow-xs"
               >
                 <span className="flex h-9 w-9 items-center justify-center rounded-full bg-brand-500 font-bold text-neutral-900">
                   {index + 1}
@@ -96,7 +96,7 @@ export function LandingPage() {
               {ALLERGENS_SORTED[locale].map((id) => (
                 <li
                   key={id}
-                  className="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm text-neutral-800 shadow-sm"
+                  className="inline-flex items-center gap-2 rounded-full border border-neutral-200 bg-white px-4 py-2 text-sm text-neutral-800 shadow-xs"
                 >
                   <span aria-hidden="true" className="text-base">
                     {ALLERGEN_ICONS[id]}
@@ -115,7 +115,7 @@ export function LandingPage() {
         <section className="mx-auto max-w-5xl px-4 pt-14 md:pt-20">
           <h2 className="text-2xl font-bold text-neutral-900 sm:text-3xl">{page.whoTitle}</h2>
           <p className="mt-3 leading-relaxed text-neutral-600">{page.whoBody}</p>
-          <div className="mt-8 rounded-xl border border-neutral-200 bg-white p-6 shadow-sm md:p-8">
+          <div className="mt-8 rounded-xl border border-neutral-200 bg-white p-6 shadow-xs md:p-8">
             <p className="text-sm font-semibold uppercase tracking-wide text-brand-700">
               {page.noteKicker} ·{" "}
               <time dateTime={ALLERGENS_ONLINE_NOTE_DATE}>{t.seo.noteDateLabel}</time>
@@ -127,7 +127,7 @@ export function LandingPage() {
             <p className="mt-3 leading-relaxed text-neutral-600">{page.noteBody2}</p>
             <Link
               to={pagePath("allergensOnlineNote", locale)}
-              className="mt-4 inline-block font-semibold text-neutral-900 underline decoration-brand-500 decoration-2 underline-offset-4 hover:decoration-neutral-900 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900"
+              className="mt-4 inline-block font-semibold text-neutral-900 underline decoration-brand-500 decoration-2 underline-offset-4 hover:decoration-neutral-900 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-neutral-900"
             >
               {page.readNote}
             </Link>
