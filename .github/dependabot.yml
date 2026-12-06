@@ -1,0 +1,36 @@
+# Dependabot opens a pull request when a dependency or a GitHub Action has a new version; the CI
+# then tests it like any other pull request.
+#
+# Minor and patch updates come together in one pull request a week; each major update comes on
+# its own, since it may need code changes. A major update whose peers do not accept it yet
+# (ESLint 10 before eslint-plugin-jsx-a11y supports it, TypeScript 7 before typescript-eslint
+# does) gets no pull request: npm cannot resolve it, and Dependabot only logs the failure.
+version: 2
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "07:00"
+      timezone: Europe/Paris
+    open-pull-requests-limit: 5
+    groups:
+      minor-and-patch:
+        update-types: [minor, patch]
+    ignore:
+      # @types/node follows the Node version CI runs (NODE_VERSION in ci-deploy.yml): move it
+      # by hand with Node, to the next LTS, not to each new Node release.
+      - dependency-name: "@types/node"
+        update-types: ["version-update:semver-major"]
+
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+      day: monday
+      time: "07:00"
+      timezone: Europe/Paris
+    groups:
+      actions:
+        patterns: ["*"]
