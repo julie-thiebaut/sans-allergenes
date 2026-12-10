@@ -3,18 +3,152 @@
   "restaurantId": "chikin-bang-korean-street-food-part-dieu-69003",
   "categories": [
     {
+      "category": "Gamme - Raclette",
+      "dishes": [
+        {
+          "id": "chikinbang-gamme-raclette-dakgalbang-raclette",
+          "name": "Dakgalbang Raclette",
+          "description": "Attention pimenté ! Poulet tendre sauce maison Spicy avec fromage à raclette fondant ultra cheesy et kimchi. Dressé sur plaque chauffante, se mange comme une fondue. Servi avec 2 bols de riz.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-gamme-raclette-chikin-bbq-cheese-raclette",
+          "name": "Chikin BBQ Cheese Raclette",
+          "description": "Wings de poulet enrobés d'une sauce BBQ coréenne maison légèrement pimentée, déposés sur de la mozzarella et du fromage à raclette fondant ultra cheesy. Dressé sur plaque chauffante, se mange comme une fondue. Servi avec 2 bols de riz.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-gamme-raclette-burger-raclette-lovers",
+          "name": "Burger Raclette Lovers",
+          "description": "Un pané raclette bien coulant, du kimchi, une sauce BBQ et une sauce Kreamy, avec des oignons frits pour le croquant. Un burger 100 % raclette qui va te faire fondre !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-gamme-raclette-burger-korean-raclette-chikin",
+          "name": "Burger Korean Raclette Chikin",
+          "description": "La raclette version Séoul : un pané raclette fondant, du chikin croustillant, du kimchi, une sauce BBQ, une sauce Kreamy et des oignons frits. Le choc des cultures le plus gourmand de l'hiver !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-gamme-raclette-burger-korean-raclette-veggie",
+          "name": "Burger Korean Raclette Veggie",
+          "description": "La raclette version Séoul : un pané raclette fondant, des tenders veggie HappyVore, du kimchi, une sauce BBQ, une sauce Kreamy et des oignons frits. Le choc des cultures le plus gourmand de l'hiver !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "chikinbang-gamme-raclette-corn-dog-raclette",
+          "name": "Corn Dog Raclette",
+          "description": "Hot-dog coréen à la raclette cheesy et à la saucisse de volaille. Sucre, sauce Honey Mustard et ketchup.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
       "category": "Chicken Wings",
       "dishes": [
         {
           "id": "chikinbang-chicken-wings-poulet-frit-sauce-nature",
           "name": "Poulet Frit - Sauce Nature",
-          "description": "La version nature du poulet frit coréen : sans sauce, sésame blanc, cébette. Pur croustillant.",
+          "description": "La version nature du poulet frit coréen : sans sauce, sésame blanc, cébette. Pur croustillant. En 6, 9, 12 ou 20 pièces.",
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
+            "crustaces": "present",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
@@ -29,13 +163,13 @@
         {
           "id": "chikinbang-chicken-wings-poulet-frit-sauce-spicy-gochu-bang",
           "name": "Poulet Frit - Sauce Spicy Gochu-Bang",
-          "description": "Ailes de poulet frit coréen nappées de sauce gochujang pimentée, sésame blanc, cébette.",
+          "description": "Ailes de poulet frit coréen nappées de sauce gochujang pimentée, sésame blanc, cébette. En 6, 9, 12 ou 20 pièces.",
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
+            "crustaces": "present",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
@@ -50,18 +184,18 @@
         {
           "id": "chikinbang-chicken-wings-poulet-frit-sauce-honey-mustard",
           "name": "Poulet Frit - Sauce Honey Mustard",
-          "description": "Wings croustillantes au poulet coréen, nappées d'une sauce miel-moutarde, sésame blanc, cébette.",
+          "description": "Wings croustillantes au poulet coréen, nappées d'une sauce miel-moutarde, sésame blanc, cébette. En 6, 9, 12 ou 20 pièces.",
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
+            "crustaces": "present",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "present",
+            "moutarde": "not_declared",
             "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
@@ -71,13 +205,79 @@
         {
           "id": "chikinbang-chicken-wings-poulet-frit-sauce-soy-garlic",
           "name": "Poulet Frit - Sauce Soy Garlic",
-          "description": "Sauce coréenne soja-ail sur wings croustillantes, avec cébette et sésame blanc. Doux et savoureux.",
+          "description": "Sauce coréenne soja-ail sur wings croustillantes, avec cébette et sésame blanc. Doux et savoureux. En 6, 9, 12 ou 20 pièces.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-chicken-wings-korean-veggie-chikin",
+          "name": "Korean Veggie Chikin",
+          "description": "Tenders HappyVore veggie (sauce au choix), sésame blanc et cébette. En 5 ou 8 pièces.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
-            "arachides": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "chikinbang-chicken-wings-chikin-boneless",
+          "name": "Chikin Boneless",
+          "description": "Cuisses de poulet désossées, marinées à la coréenne (sauce au choix), sésame blanc et cébette. En 6, 9, 12 ou 20 pièces – sauces : Spicy Gochu-Bang, Honey Mustard, Soy Garlic ou Nature.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-chicken-wings-chikin-bangers",
+          "name": "Chikin Bangers",
+          "description": "Ailes de poulet sans panure, enrobées Soy Garlic et servies avec un pot de sauce Kreamy, sésame blanc et cébette. En 6, 9, 12 ou 20 pièces – sauce : Soy Garlic + pot de sauce Kreamy.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
@@ -105,11 +305,11 @@
             "poisson": "present",
             "arachides": "not_declared",
             "soja": "present",
-            "lait": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "present",
-            "sesame": "not_declared",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -125,8 +325,8 @@
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
+            "soja": "present",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "present",
@@ -137,41 +337,17 @@
           }
         },
         {
-          "id": "chikinbang-burger-et-guabao-burger-veggie",
-          "name": "Burger Veggie",
-          "description": "Supreme crispy HappyVore, Laitue, Oignon Rouge, carottes marinées, sauce Soy Garlic (soja ail), Sauce Kreamy.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
           "id": "chikinbang-burger-et-guabao-guabao-chikin",
           "name": "Guabao Chikin",
           "description": "Brioche vapeur, poulet frit coréen, laitue, carottes marinées, oignons rouges, mayonnaise pimentée, sésame blanc, cébette. Burger asiatique.",
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
+            "crustaces": "present",
             "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
             "soja": "present",
-            "lait": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "present",
@@ -190,9 +366,9 @@
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "not_declared",
-            "lait": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "present",
@@ -201,30 +377,6 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
-        },
-        {
-          "id": "chikinbang-burger-et-guabao-guabao-veggie",
-          "name": "Guabao Veggie",
-          "description": "Brioche vapeur, Supreme crispy HappyVore, carottes marinées, mayonnaise, sauce Soy Garlic, sésame blanc, cébette. 100% végétarien.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
         }
       ]
     },
@@ -237,9 +389,9 @@
           "description": "Corn Dog coréen classique : beignet frit, fromage fondant, 1/2 saucisse de volaille, sucre, sauce ketchup/moutarde.",
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
+            "crustaces": "may_contain",
             "oeufs": "present",
-            "poisson": "not_declared",
+            "poisson": "may_contain",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
@@ -258,9 +410,9 @@
           "description": "Corn Dog frit garni de fromage Mozzarella fondant, panure, sauce moutarde et miel, ketchup.",
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
+            "crustaces": "may_contain",
             "oeufs": "present",
-            "poisson": "not_declared",
+            "poisson": "may_contain",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
@@ -276,10 +428,10 @@
       ]
     },
     {
-      "category": "Bowls coréens & bibimbap",
+      "category": "Bowls coréens & Crousty",
       "dishes": [
         {
-          "id": "chikinbang-bowls-coreens-bibimbap-chikin-bap",
+          "id": "chikinbang-bowls-coreens-crousty-chikin-bap",
           "name": "Chikin Bap",
           "description": "Riz, chikin boneless, mayonnaise, carotte marinée, concombre, oignon rouge, maïs, soja, sauce spicy gochu bang.",
           "allergens": {
@@ -300,7 +452,7 @@
           }
         },
         {
-          "id": "chikinbang-bowls-coreens-bibimbap-bulgogi-bap",
+          "id": "chikinbang-bowls-coreens-crousty-bulgogi-bap",
           "name": "Bulgogi Bap",
           "description": "Riz, bœuf marinade coréenne Bulgogi, sauce pimentée au ssamjang coréen, soja, carottes marinées, concombre, kimchi, cébette, sésame, huile de sésame. Bowl complet et savoureux.",
           "allergens": {
@@ -321,115 +473,70 @@
           }
         },
         {
-          "id": "chikinbang-bowls-coreens-bibimbap-chikin-salad",
-          "name": "Chikin Salad",
-          "description": "Salade, chikin boneless, carotte marinée, concombre, oignon rouge, maïs, soja, tomates cerises, sauce salade.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "chikinbang-bowls-coreens-bibimbap-veggie-bap",
-          "name": "Veggie Bap",
-          "description": "Riz, sauce soy garlic, Supreme crispy HappyVore, carotte marinée, concombre, oignon rouge, maïs, soja, sauce veggie.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "chikinbang-bowls-coreens-bibimbap-veggie-salad",
-          "name": "Veggie Salad",
-          "description": "Salade, Supreme crispy HappyVore, carotte marinée, concombre, oignon rouge, maïs, soja, tomates cerises, sauce salade.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "chikinbang-bowls-coreens-bibimbap-crousty-bang",
+          "id": "chikinbang-bowls-coreens-crousty-crousty-bang",
           "name": "Crousty-Bang",
           "description": "Riz, Chikin boneless marinée à la coréenne, sauce Kreamy onctueuse, sauce soy garlic, cébette, oignon frit, sésame blanc.",
           "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
             "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
+            "soja": "present",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
         },
         {
-          "id": "chikinbang-bowls-coreens-bibimbap-crousty-bang-spicy",
+          "id": "chikinbang-bowls-coreens-crousty-crousty-bang-spicy",
           "name": "Crousty-Bang Spicy",
           "description": "Riz, Chikin boneless marinée à la coréenne, sauce spicy gochu-bang 🌶️, cébette, oignon frit, jalapenos, sésame blanc.",
           "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
             "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
+            "soja": "present",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "chikinbang-bowls-coreens-crousty-crousty-bang-veggie",
+          "name": "Crousty-Bang Veggie",
+          "description": "Riz, Supreme crispy HappyVore, sauce BBQ, sauce Kreamy onctueuse, oignon frit, sésame blanc, cébette.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
         }
       ]
     },
@@ -465,17 +572,17 @@
           "name": "Mandu Poulet",
           "description": "Mandu coréens frits au poulet. Raviolis croustillants, servis à l’unité ou à partager.",
           "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
+            "gluten": "present",
+            "crustaces": "may_contain",
             "oeufs": "present",
-            "poisson": "not_declared",
+            "poisson": "may_contain",
             "arachides": "not_declared",
             "soja": "present",
-            "lait": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -486,9 +593,9 @@
           "name": "Tteokbokki Rosé",
           "description": "Pâte de riz, mozzarella fondu, sauce piquante coréenne.",
           "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "not_declared",
             "poisson": "present",
             "arachides": "not_declared",
             "soja": "present",
@@ -505,17 +612,85 @@
       ]
     },
     {
+      "category": "À partager à deux",
+      "dishes": [
+        {
+          "id": "chikinbang-a-partager-a-deux-bulgogi-bbq",
+          "name": "Bulgogi BBQ",
+          "description": "Boeuf mariné avec sa sauce BBQ, soja, oignons rouge, maïs, mozzarella, cheddar, sauce Kreamy Dressé sur plaque chauffante pour une cuisson à table. Servi avec 2 bols de riz. L’expérience barbecue coréen, comme à Séoul.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-a-partager-a-deux-dakgalbang",
+          "name": "Dakgalbang",
+          "description": "Poulet tendre sauce maison SPICY avec fromage fondant ultra cheesy. Dressé sur plaque chauffante. Se mange comme une fondue française. Servi avec 2 bols de riz.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chikinbang-a-partager-a-deux-chikin-bbq-cheese",
+          "name": "Chikin BBQ Cheese",
+          "description": "Wings de poulet enrobés d'une sauce BBQ maison légèrement pimentée déposés sur de la mozzarella et du cheddar fondant ultra cheesy. Dressé sur plaque chauffante. Se mange comme une fondue française. Servi avec 2 bols de riz.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
       "category": "Accompagnements",
       "dishes": [
         {
-          "id": "chikinbang-accompagnements-frites-au-cheddar",
-          "name": "Frites au cheddar",
-          "description": "Frites cheddar fondant, street snack à l’américaine twisté à la sauce coréenne.",
+          "id": "chikinbang-accompagnements-frites",
+          "name": "Frites",
+          "description": "Frites croustillantes à déguster seules ou en accompagnement de wings ou guabao.",
           "allergens": {
             "gluten": "not_declared",
-            "crustaces": "not_declared",
+            "crustaces": "may_contain",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "poisson": "may_contain",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
@@ -529,17 +704,17 @@
           }
         },
         {
-          "id": "chikinbang-accompagnements-frites",
-          "name": "Frites",
-          "description": "Frites croustillantes à déguster seules ou en accompagnement de wings ou guabao.",
+          "id": "chikinbang-accompagnements-frites-au-cheddar",
+          "name": "Frites au cheddar",
+          "description": "Frites cheddar fondant, street snack à l’américaine twisté à la sauce coréenne.",
           "allergens": {
             "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "crustaces": "may_contain",
+            "oeufs": "present",
+            "poisson": "may_contain",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -555,16 +730,16 @@
           "description": "Riz blanc vapeur, base neutre pour bowls ou en side léger.",
           "allergens": {
             "gluten": "not_declared",
-            "crustaces": "not_declared",
+            "crustaces": "may_contain",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "poisson": "may_contain",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "present",
+            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -577,14 +752,14 @@
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "not_declared",
+            "moutarde": "present",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
@@ -710,27 +885,6 @@
       "category": "Desserts",
       "dishes": [
         {
-          "id": "chikinbang-desserts-guabao-banane-nutella",
-          "name": "Guabao Banane Nutella",
-          "description": "Guabao sucré frit au Nutella avec rondelles de banane. Fusion dessert coréen & comfort food.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "chikinbang-desserts-corn-dog-banane-nutella",
           "name": "Corn Dog Banane Nutella",
           "description": "Corn Dog sucré coréen à la banane, enrobé d’un beignet frit et nappé de Nutella. Ultra gourmand.",
@@ -752,74 +906,11 @@
           }
         },
         {
-          "id": "chikinbang-desserts-bingsu-oreo",
-          "name": "Bingsu Oreo",
-          "description": "Dessert glacé coréen à l’Oreo : glace pilée au lait, brisures de biscuits, nappage chocolat.",
+          "id": "chikinbang-desserts-mandu-pomme-cannelle",
+          "name": "Mandu Pomme Cannelle",
+          "description": "Mandu frit fourré à la pomme, enrobé de sucre et cannelle. Attention ultra gourmand !",
           "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "chikinbang-desserts-bingsu-speculoos",
-          "name": "Bingsu spéculoos",
-          "description": "Dessert glacé coréen au spéculoos : glace pilée au lait, éclats de biscuits, nappage spéculoos.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "chikinbang-desserts-bingsu-m-m-s",
-          "name": "Bingsu M&M's",
-          "description": "Glace coréenne pilée au lait, M&M’s, chocolat, chantilly. Gourmand et croustillant.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "chikinbang-desserts-bingsu-mangue",
-          "name": "Bingsu mangue",
-          "description": "Dessert glacé coréen à la mangue : glace pilée au lait, morceaux de mangue, coulis mangue.",
-          "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
