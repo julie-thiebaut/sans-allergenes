@@ -6,9 +6,30 @@
       "category": "Pad Thaï",
       "dishes": [
         {
+          "id": "pitaya-pad-thai-bangkok-market",
+          "name": "PAD THAÏ BANGKOK MARKET",
+          "description": "Nouilles de riz sautées, poulet, crevettes, brouillade d'oeuf, pousses de haricot mungo sautées au wok avec la sauce Bangkok, éclats de cacahuètes croquantes, citron vert et ciboulette.",
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        },
+        {
           "id": "pitaya-pad-thai-pitaya-poulet",
           "name": "PAD THAÏ PITAYA POULET",
-          "description": "Nouilles de riz plates, poulet, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
+          "description": "Nouilles de riz plates, poulet, brouillade d'oeuf, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
           "allergens": {
             "gluten": "present",
             "crustaces": "present",
@@ -29,7 +50,7 @@
         {
           "id": "pitaya-pad-thai-pitaya-crevettes",
           "name": "PAD THAÏ PITAYA CREVETTES",
-          "description": "Nouilles de riz plates, crevettes, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
+          "description": "Nouilles de riz plates, crevettes, brouillade d'oeuf, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
           "allergens": {
             "gluten": "present",
             "crustaces": "present",
@@ -50,7 +71,7 @@
         {
           "id": "pitaya-pad-thai-pitaya-boeuf",
           "name": "PAD THAÏ PITAYA BOEUF",
-          "description": "Nouilles de riz plates, boeuf, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
+          "description": "Nouilles de riz plates, boeuf, brouillade d'oeuf, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
           "allergens": {
             "gluten": "present",
             "crustaces": "present",
@@ -71,7 +92,7 @@
         {
           "id": "pitaya-pad-thai-pitaya-crousty-veggie",
           "name": "PAD THAÏ PITAYA CROUSTY VEGGIE",
-          "description": "Nouilles de riz plates, pané végétal croustillant, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
+          "description": "Nouilles de riz plates, pané végétal croustillant, brouillade d'oeuf, pousses de haricot mungo sautées au wok avec la sauce Pitaya, éclats de cacahuètes croquantes, citron vert et ciboulette.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -88,33 +109,54 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
-        },
-        {
-          "id": "pitaya-pad-thai-bangkok-market",
-          "name": "PAD THAÏ BANGKOK MARKET",
-          "description": "Nouilles de riz sautées, poulet, crevettes, pousses de haricot mungo sautées au wok avec la sauce Bangkok, éclats de cacahuètes croquantes, citron vert et ciboulette.",
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "present",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
         }
       ]
     },
     {
       "category": "Signature Noodles",
       "dishes": [
+        {
+          "id": "pitaya-topokkis-cheesy",
+          "name": "TOPOKKIS CHEESY",
+          "description": "Le plat pour les cheese addicts : des Topokkis fondants, une sauce Sweet Black ultra gourmande, du fromage fondant & des oignons frits croustillants.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "may_contain",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        },
+        {
+          "id": "pitaya-topokkis-curry-massaman",
+          "name": "TOPOKKIS CURRY MASSAMAN",
+          "description": "La douceur thaï par excellence des Topokkis fondants, du poulet & une sauce Massaman crémeuse au lait de coco et aux épices, relevés par des cacahuètes croquantes.",
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "may_contain",
+            "lait": "not_declared",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "pitaya-udon-sie-yai-boeuf",
           "name": "UDON SIE YAI BOEUF",
@@ -990,6 +1032,27 @@
     {
       "category": "Desserts",
       "dishes": [
+        {
+          "id": "pitaya-cookie-cacahuetes-choco-piment",
+          "name": "COOKIE CACAHUÈTES CHOCO PIMENT",
+          "description": "Un cookie spécialement conçu par LA FABRIQUE À COOKIES ultra gourmand aux cacahuètes, chocolat blanc et une pointe de piment.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "pitaya-creme-glacee-cacahuete",
           "name": "CRÈME GLACÉE CACAHUÈTE",

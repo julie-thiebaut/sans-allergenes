@@ -163,30 +163,9 @@
       "category": "Pâtisseries",
       "dishes": [
         {
-          "id": "nomilk-patisseries-cookie-chocolat-caramel",
-          "name": "Cookie chocolat, caramel",
+          "id": "nomilk-patisseries-cookie-cake-aux-pepites-de-chocolat",
+          "name": "Cookie cake aux pépites de chocolat",
           "price": 3.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "nomilk-patisseries-millionnaire-chocolat-griottes",
-          "name": "Millionnaire chocolat, griottes",
-          "price": 5,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -208,8 +187,32 @@
           ]
         },
         {
-          "id": "nomilk-patisseries-gateau-pommes-cannelle",
-          "name": "Gâteau pommes, cannelle",
+          "id": "nomilk-patisseries-pumpkin-crumble-cake",
+          "name": "Pumpkin crumble cake",
+          "price": 5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "id": "nomilk-patisseries-banana-bread",
+          "name": "Banana bread",
           "price": 5,
           "allergens": {
             "gluten": "not_declared",
@@ -218,7 +221,7 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
