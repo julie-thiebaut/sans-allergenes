@@ -1,6 +1,8 @@
+import { CITY_LIST } from "../../../src/data/cities";
 import { describe, expect, it } from "vitest";
 import {
   buildHomeMeta,
+  buildCityMapMeta,
   buildMapMeta,
   buildRestaurantMeta,
   districtLabel,
@@ -144,6 +146,21 @@ describe("buildHomeMeta", () => {
       expect(title.length).toBeLessThanOrEqual(65);
       expect(title).not.toContain("Paris");
       expect(description.length).toBeLessThanOrEqual(160);
+    }
+  });
+});
+
+describe("buildCityMapMeta", () => {
+  it("names the city, within what a search result shows", () => {
+    for (const city of CITY_LIST) {
+      for (const locale of ["fr", "en"] as const) {
+        const { title, description, canonical } = buildCityMapMeta(city, SITE_URL, locale);
+        expect(title).toContain(city.name);
+        expect(title.length).toBeLessThanOrEqual(65);
+        expect(description).toContain(city.name);
+        expect(description.length).toBeLessThanOrEqual(160);
+        expect(canonical).toMatch(new RegExp(`/${city.name.toLowerCase()}/$`));
+      }
     }
   });
 });

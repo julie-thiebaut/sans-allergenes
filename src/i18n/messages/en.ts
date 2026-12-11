@@ -82,6 +82,7 @@ export const en: Messages = {
 
   mapPage: {
     heading: "The map of restaurants and the allergens in their dishes",
+    cityHeading: (city) => `Restaurants in ${city} and the allergens in their dishes`,
     loadingRestaurants: "Loading restaurants…",
     filterByAllergens: "Filter by allergens",
     lastUpdate: (monthYear) => `Updated: ${monthYear}`,
@@ -278,6 +279,9 @@ export const en: Messages = {
     mapTitle: "Restaurant map · Sans Allergènes",
     mapDescription:
       "Browse the map of restaurants and read the information available on the allergens in their dishes.",
+    cityMapTitle: (city) => `Restaurants in ${city}: menus and allergens · Sans Allergènes`,
+    cityMapDescription: (city) =>
+      `The map of restaurants in ${city} that publish their allergens. Read the menus and hide the dishes that declare gluten, milk, eggs…`,
     legalTitle: "Legal notice and terms of use · Sans Allergènes",
     legalDescription: "Legal notice, hosting and terms of use of the Sans Allergènes service.",
     privacyTitle: "Privacy and cookies · Sans Allergènes",

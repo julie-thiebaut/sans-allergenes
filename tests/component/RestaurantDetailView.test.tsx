@@ -15,7 +15,7 @@ function renderDetailPage(initialPath: string) {
         <FilterStateProvider>
           <MemoryRouter initialEntries={[initialPath]}>
             <Routes>
-              <Route path="/carte" element={<div>La carte</div>} />
+              <Route path="/carte/paris" element={<div>La carte</div>} />
               <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
             </Routes>
           </MemoryRouter>

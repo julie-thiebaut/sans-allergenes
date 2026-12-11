@@ -1,3 +1,4 @@
+import type { City } from "../data/cities";
 import type { Restaurant } from "../data/types";
 import { LOCALES, pagePath, restaurantPath, type Locale, type PageKey } from "../i18n/locale";
 import { MESSAGES } from "../i18n/messages";
@@ -71,6 +72,17 @@ export function buildMapMeta(siteUrl: string, locale: Locale = "fr"): PageMeta {
     title: seo.mapTitle,
     description: seo.mapDescription,
     ...pageVersions(siteUrl, "map", locale),
+  };
+}
+
+/** The map of one city: the same page as the map, which its title and its list make the city's. */
+export function buildCityMapMeta(city: City, siteUrl: string, locale: Locale = "fr"): PageMeta {
+  const seo = MESSAGES[locale].seo;
+  return {
+    ...shareImage(siteUrl, locale),
+    title: seo.cityMapTitle(city.name),
+    description: seo.cityMapDescription(city.name),
+    ...pageVersions(siteUrl, city.page, locale),
   };
 }
 

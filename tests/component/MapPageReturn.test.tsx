@@ -1,7 +1,15 @@
 import { act, fireEvent, render, screen, waitFor } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
-import { MemoryRouter, Route, Routes, useLocation, useNavigationType } from "react-router-dom";
+import {
+  Link,
+  MemoryRouter,
+  Route,
+  Routes,
+  useLocation,
+  useNavigationType,
+} from "react-router-dom";
 import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
+import { CITIES } from "../../src/data/cities";
 import { DataContext } from "../../src/data/DataProvider";
 import { MockMapsAdapter } from "../../src/maps/MockMapsAdapter";
 import { MapsContext } from "../../src/maps/useMapsContext";
@@ -44,8 +52,11 @@ function renderSite(initialPath: string) {
               <MapPageMemoryProvider>
                 <Routes>
                   <Route path="/carte" element={<MapPage />} />
+                  <Route path="/carte/lyon" element={<MapPage city={CITIES.mapLyon} />} />
+                  <Route path="/carte/paris" element={<MapPage city={CITIES.mapParis} />} />
                   <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
                 </Routes>
+                <Link to="/carte/lyon">Vers Lyon</Link>
                 <LocationSpy />
               </MapPageMemoryProvider>
             </FilterStateProvider>
@@ -169,15 +180,53 @@ describe("Retour from a restaurant to /carte", () => {
     expect(listScrollContainer().scrollTop).toBe(0);
   });
 
-  it("is a plain link to /carte when the restaurant was opened from outside the site", async () => {
+  it("is a plain link to the map of its city when the restaurant was opened from outside the site", async () => {
     const user = userEvent.setup();
     renderSite(`/restaurant/${restaurantWithFullInfo.slug}`);
 
     const back = screen.getByRole("link", { name: "Retour à la carte" });
-    expect(back).toHaveAttribute("href", "/carte/");
+    expect(back).toHaveAttribute("href", "/carte/paris/");
     await user.click(back);
 
-    expect(seenLocations.at(-1)?.pathname).toBe("/carte/");
+    expect(seenLocations.at(-1)?.pathname).toBe("/carte/paris/");
     expect(screen.getByRole("button", { name: "Carte" })).toHaveAttribute("aria-pressed", "true");
+  });
+});
+
+describe("The map of a city", () => {
+  it("opens on the city, even after another map was left elsewhere", async () => {
+    const user = userEvent.setup();
+    const { adapters } = renderSite("/carte/paris");
+    const parisMap = await mountedMap(adapters, 0);
+    expect(parisMap.getCenter()).toEqual(CITIES.mapParis.center);
+    act(() =>
+      parisMap.simulateBoundsChanged({ north: 48.87, south: 48.85, east: 2.36, west: 2.33 }),
+    );
+
+    await user.click(screen.getByRole("link", { name: "Vers Lyon" }));
+    const lyonMap = await mountedMap(adapters, 1);
+    expect(lyonMap.getCenter()).toEqual(CITIES.mapLyon.center);
+  });
+
+  it("is found as it was left when coming back from a restaurant", async () => {
+    const user = userEvent.setup();
+    const { adapters } = renderSite("/carte/lyon");
+    const map = await mountedMap(adapters, 0);
+    const zoomedIn = { center: { lat: 45.75, lng: 4.85 }, zoom: 16 };
+    act(() => {
+      map.setCenter(zoomedIn.center, zoomedIn.zoom);
+      map.simulateBoundsChanged({ north: 48.87, south: 45.7, east: 4.9, west: 2.33 });
+      map.simulateMarkerClick(restaurantWithFullInfo.id);
+    });
+    await user.click(await screen.findByRole("link", { name: "Voir la fiche" }));
+    await user.click(screen.getByRole("link", { name: "Retour à la carte" }));
+    expect((await mountedMap(adapters, 1)).getCamera()).toEqual(zoomedIn);
+  });
+
+  it("lists only its restaurants until the map has bounds, as the prerendered page does", async () => {
+    const user = userEvent.setup();
+    renderSite("/carte/lyon");
+    await user.click(screen.getByRole("button", { name: "Liste" }));
+    expect(screen.queryByRole("link", { name: restaurantWithFullInfo.name })).toBeNull();
   });
 });

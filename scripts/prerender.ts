@@ -3,11 +3,13 @@ import { spawn, type ChildProcess } from "node:child_process";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { CITIES } from "../src/data/cities";
 import { RestaurantListSchema } from "../src/data/schemas";
 import { LOCALES, pagePath, restaurantPath, type Locale, type PageKey } from "../src/i18n/locale";
 import { alternateLinks } from "../src/seo/Seo";
 import {
   buildAllergensOnlineNoteMeta,
+  buildCityMapMeta,
   buildHomeMeta,
   buildLegalMeta,
   buildMapMeta,
@@ -160,6 +162,9 @@ async function main(): Promise<void> {
   const pageMetaBuilders: Record<PageKey, (siteUrl: string, locale: Locale) => PageMeta> = {
     home: buildHomeMeta,
     map: buildMapMeta,
+    mapParis: (siteUrl, locale) => buildCityMapMeta(CITIES.mapParis, siteUrl, locale),
+    mapLyon: (siteUrl, locale) => buildCityMapMeta(CITIES.mapLyon, siteUrl, locale),
+    mapBordeaux: (siteUrl, locale) => buildCityMapMeta(CITIES.mapBordeaux, siteUrl, locale),
     legal: buildLegalMeta,
     privacy: buildPrivacyMeta,
     allergensOnlineNote: buildAllergensOnlineNoteMeta,

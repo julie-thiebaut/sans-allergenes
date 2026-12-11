@@ -1,6 +1,7 @@
 import { readFile, writeFile } from "node:fs/promises";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { CITY_LIST } from "../src/data/cities";
 import { RestaurantListSchema } from "../src/data/schemas";
 import { LOCALES, PAGE_PATHS, restaurantPath, type Locale } from "../src/i18n/locale";
 import { ALLERGENS_ONLINE_NOTE_DATE } from "../src/seo/seoData";
@@ -31,6 +32,7 @@ async function main(): Promise<void> {
   const pageGroups: Array<{ paths: Record<Locale, string>; lastmod?: string }> = [
     { paths: PAGE_PATHS.home },
     { paths: PAGE_PATHS.map },
+    ...CITY_LIST.map((city) => ({ paths: PAGE_PATHS[city.page] })),
     { paths: PAGE_PATHS.legal },
     { paths: PAGE_PATHS.privacy },
     { paths: PAGE_PATHS.allergensOnlineNote, lastmod: ALLERGENS_ONLINE_NOTE_DATE },

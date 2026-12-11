@@ -1,6 +1,7 @@
 import { BrowserRouter, Route, Routes } from "react-router-dom";
 import { AnalyticsConsentProvider } from "./analytics/AnalyticsConsent";
 import { Footer } from "./components/layout/Footer";
+import { CITY_LIST } from "./data/cities";
 import { DataProvider } from "./data/DataProvider";
 import { MenuProvider } from "./data/MenuStore";
 import { MapsProvider } from "./maps/MapsProvider";
@@ -15,7 +16,7 @@ import { PrivacyPage } from "./routes/PrivacyPage";
 import { AllergensOnlineNotePage } from "./routes/AllergensOnlineNotePage";
 import { PrerenderReadyMarker } from "./seo/PrerenderReadyMarker";
 import { ContentTranslationsProvider } from "./i18n/ContentTranslations";
-import { PAGE_PATHS } from "./i18n/locale";
+import { LOCALES, PAGE_PATHS, pagePath } from "./i18n/locale";
 import { AllergensOnlineNotePageEn } from "./routes/en/AllergensOnlineNotePageEn";
 import { LegalNoticePageEn } from "./routes/en/LegalNoticePageEn";
 import { PrivacyPageEn } from "./routes/en/PrivacyPageEn";
@@ -47,6 +48,15 @@ export function App() {
                         <Routes>
                           <Route path={PAGE_PATHS.home.fr} element={<LandingPage />} />
                           <Route path={PAGE_PATHS.map.fr} element={<MapPage />} />
+                          {LOCALES.flatMap((locale) =>
+                            CITY_LIST.map((city) => (
+                              <Route
+                                key={`${locale}-${city.page}`}
+                                path={pagePath(city.page, locale)}
+                                element={<MapPage city={city} />}
+                              />
+                            )),
+                          )}
                           <Route path="/restaurant/:slug" element={<RestaurantDetailPage />} />
                           <Route path={PAGE_PATHS.legal.fr} element={<LegalNoticePage />} />
                           <Route path={PAGE_PATHS.privacy.fr} element={<PrivacyPage />} />

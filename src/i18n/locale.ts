@@ -12,6 +12,9 @@ export const LOCALES: readonly Locale[] = ["fr", "en"];
 export const PAGE_PATHS = {
   home: { fr: "/", en: "/en/" },
   map: { fr: "/carte/", en: "/en/map/" },
+  mapParis: { fr: "/carte/paris/", en: "/en/map/paris/" },
+  mapLyon: { fr: "/carte/lyon/", en: "/en/map/lyon/" },
+  mapBordeaux: { fr: "/carte/bordeaux/", en: "/en/map/bordeaux/" },
   legal: { fr: "/mentions-legales/", en: "/en/legal-notice/" },
   privacy: { fr: "/confidentialite/", en: "/en/privacy/" },
   allergensOnlineNote: { fr: "/notes/allergenes-en-ligne/", en: "/en/notes/allergens-online/" },

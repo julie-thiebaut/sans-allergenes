@@ -60,7 +60,7 @@ describe("English restaurant page", () => {
     expect(screen.getByText("Plat au blé")).toHaveAttribute("lang", "fr");
     expect(screen.getByRole("link", { name: /back to the map/i })).toHaveAttribute(
       "href",
-      "/en/map/",
+      "/en/map/paris/",
     );
     expect(screen.getByRole("link", { name: "Lire cette page en français" })).toHaveAttribute(
       "href",

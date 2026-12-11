@@ -4,8 +4,10 @@ import { LanguageSwitch } from "../components/layout/LanguageSwitch";
 import { ErrorState } from "../components/common/ErrorState";
 import { LoadingState } from "../components/common/LoadingState";
 import { RestaurantDetailView } from "../components/restaurant-detail/RestaurantDetailView";
+import { mapPathFor } from "../data/cities";
 import { useDataContext } from "../data/DataProvider";
 import { useMenu } from "../data/MenuStore";
+import type { CatalogRestaurant } from "../data/types";
 import { Seo } from "../seo/Seo";
 import { buildRestaurantMeta } from "../seo/seoData";
 import { useMapPageMemory, wasOpenedFromMapPage } from "../state/MapPageMemoryContext";
@@ -57,7 +59,7 @@ export function RestaurantDetailPage() {
       {/* The page has no header: the language link sits on the back link's line. Restaurant pages
           are where search engines land, so a visitor who does not read French must find it here. */}
       <div className="mb-4 flex items-center justify-between gap-4">
-        <BackToMapPageLink />
+        <BackToMapPageLink restaurant={restaurant} />
         <LanguageSwitch className="-mr-2" />
       </div>
       <RestaurantDetailView restaurant={restaurant} menu={menu} />
@@ -70,9 +72,10 @@ export function RestaurantDetailPage() {
  * that entry (and its filter URL) instead of stacking a new /carte on top of the restaurant, so
  * the browser's own back button doesn't then lead back here. The page itself comes back as it
  * was left through MapPageMemory. Opened any other way (a search engine, a shared link), there
- * is nothing to step back to inside the site, and the plain link to /carte does the job.
+ * is nothing to step back to inside the site: the link opens the map of the restaurant's city. It is
+ * also how search engines find the city maps, which nothing else links to.
  */
-function BackToMapPageLink() {
+function BackToMapPageLink({ restaurant }: { restaurant: CatalogRestaurant }) {
   const location = useLocation();
   const navigate = useNavigate();
   const memory = useMapPageMemory();
@@ -81,7 +84,7 @@ function BackToMapPageLink() {
 
   return (
     <Link
-      to={pagePath("map", locale)}
+      to={mapPathFor(restaurant, locale)}
       onClick={(event) => {
         if (!wasOpenedFromMapPage(location.state)) return;
         // Leave a ctrl/cmd/middle click to the browser: it opens /carte in a new tab.

@@ -4,6 +4,7 @@ import {
   ADDRESS_SEARCH_ZOOM,
   PARIS_CENTER,
   PARIS_DEFAULT_ZOOM,
+  type LatLngLiteral,
   type MapMarkerHandle,
   type MapsAdapter,
 } from "../../maps/MapsAdapter";
@@ -24,9 +25,15 @@ interface MapViewProps {
    * scrolls to the selected restaurant, so the overlay would be redundant. Defaults to true
    * so standalone/test usage still shows it. */
   showSelectionPreview?: boolean;
+  /** Where the map opens when it has not been left anywhere yet. Must be a stable object. */
+  initialCenter?: LatLngLiteral;
 }
 
-export function MapView({ restaurants, showSelectionPreview = true }: MapViewProps) {
+export function MapView({
+  restaurants,
+  showSelectionPreview = true,
+  initialCenter = PARIS_CENTER,
+}: MapViewProps) {
   const { configState, createAdapter } = useMapsContext();
   const { setBounds } = useMapBoundsContext();
   const { hoveredId, selectedId, setSelectedId } = useSelectionContext();
@@ -53,7 +60,7 @@ export function MapView({ restaurants, showSelectionPreview = true }: MapViewPro
         // both unmount this map.
         await adapter.mount(
           containerRef.current,
-          memory?.camera ?? { center: PARIS_CENTER, zoom: PARIS_DEFAULT_ZOOM },
+          memory?.camera ?? { center: initialCenter, zoom: PARIS_DEFAULT_ZOOM },
         );
         if (cancelled) {
           adapter.unmount();
@@ -72,7 +79,7 @@ export function MapView({ restaurants, showSelectionPreview = true }: MapViewPro
       adapterRef.current?.unmount();
       adapterRef.current = null;
     };
-  }, [configState, createAdapter, memory]);
+  }, [configState, createAdapter, memory, initialCenter]);
 
   // Markers + bounds listener, once the map has actually mounted.
   useEffect(() => {

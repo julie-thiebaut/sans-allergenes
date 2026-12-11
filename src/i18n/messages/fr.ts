@@ -84,6 +84,7 @@ export const fr = {
 
   mapPage: {
     heading: "La carte des restaurants et des allergènes de leurs plats",
+    cityHeading: (city: string) => `Les restaurants à ${city} et les allergènes de leurs plats`,
     loadingRestaurants: "Chargement des restaurants…",
     filterByAllergens: "Filtrer par allergènes",
     lastUpdate: (monthYear: string) => `Mise à jour : ${monthYear}`,
@@ -294,6 +295,9 @@ export const fr = {
     mapTitle: "La carte des restaurants · Sans Allergènes",
     mapDescription:
       "Parcourez la carte des restaurants et consultez les informations disponibles sur les allergènes de leurs plats.",
+    cityMapTitle: (city: string) => `Restaurants à ${city} : menus et allergènes · Sans Allergènes`,
+    cityMapDescription: (city: string) =>
+      `La carte des restaurants à ${city} qui publient leurs allergènes. Consultez les menus et masquez les plats qui déclarent du gluten, du lait, des œufs…`,
     legalTitle: "Mentions légales et conditions d’utilisation · Sans Allergènes",
     legalDescription:
       "Mentions légales, hébergement et conditions d’utilisation du service Sans Allergènes.",

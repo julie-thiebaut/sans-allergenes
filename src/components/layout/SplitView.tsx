@@ -1,4 +1,5 @@
 import { useEffect, useLayoutEffect, useMemo, useRef, useState } from "react";
+import type { City } from "../../data/cities";
 import type { CatalogRestaurant } from "../../data/types";
 import { filterRestaurants } from "../../filtering/filterRestaurants";
 import { PARIS_CENTER } from "../../maps/MapsAdapter";
@@ -30,7 +31,14 @@ function latestUpdate(restaurants: CatalogRestaurant[]): string | undefined {
   );
 }
 
-export function SplitView({ allRestaurants }: { allRestaurants: CatalogRestaurant[] }) {
+export function SplitView({
+  allRestaurants,
+  city,
+}: {
+  allRestaurants: CatalogRestaurant[];
+  /** On a city's own map: where it opens, and what the list holds until the map has bounds. */
+  city?: City;
+}) {
   const filters = useFilterState();
   const locale = useLocale();
   const t = useMessages();
@@ -72,11 +80,15 @@ export function SplitView({ allRestaurants }: { allRestaurants: CatalogRestauran
       visibleRestaurants = filteredRestaurants.filter((restaurant) =>
         visibleIds.has(restaurant.id),
       );
+    } else if (city) {
+      visibleRestaurants = filteredRestaurants.filter(
+        (restaurant) => restaurant.city === city.name,
+      );
     }
 
-    const center = bounds ? mapBoundsCenter(bounds) : PARIS_CENTER;
+    const center = bounds ? mapBoundsCenter(bounds) : (city?.center ?? PARIS_CENTER);
     return sortRestaurantsByDistance(visibleRestaurants, center);
-  }, [filteredRestaurants, bounds]);
+  }, [filteredRestaurants, bounds, city]);
 
   // From the whole catalog, not the filtered list: filters must not change when the site was updated.
   const lastUpdate = useMemo(() => latestUpdate(allRestaurants), [allRestaurants]);
@@ -136,7 +148,11 @@ export function SplitView({ allRestaurants }: { allRestaurants: CatalogRestauran
         )}
         {(isDesktop || mobileView === "map") && (
           <div className="min-h-0">
-            <MapView restaurants={filteredRestaurants} showSelectionPreview={!isDesktop} />
+            <MapView
+              restaurants={filteredRestaurants}
+              showSelectionPreview={!isDesktop}
+              initialCenter={city?.center}
+            />
           </div>
         )}
       </div>
