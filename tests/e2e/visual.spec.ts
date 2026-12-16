@@ -8,13 +8,18 @@ import { MAP_PATH, disableGoogleMaps, restaurantWithJourneyMenu, stubCatalog } f
  * this file. Neither the typecheck nor the other tests see a layout that breaks (a dependency
  * update once made icons huge and shifted spacing with every text still in place); these do.
  *
- * After an intended design change, regenerate the references with
- *   npx playwright test visual --update-snapshots
- * and look at the new images before committing them. Font rendering differs between systems,
- * so the references are per platform (the file name ends in -win32).
+ * After an intended design change, regenerate the references and look at the new images before
+ * committing them. Font rendering differs between systems, so there is a set per platform, named
+ * after it (-linux is the CI's, on GitHub's Ubuntu machines; -win32 is for Windows):
+ * - on your machine: npx playwright test visual --update-snapshots
+ * - for the CI: delete the outdated -linux images, push, run the E2E workflow on the branch, and
+ *   take the images it wrote from its playwright-report artifact (the "actual" ones).
  */
 
 async function preparePage(page: Page): Promise<void> {
+  // The landing illustration is animated: with reduced motion the page shows its still copy, so
+  // the capture does not depend on the moment it is taken.
+  await page.emulateMedia({ reducedMotion: "reduce" });
   // The footer prints the current year: a fixed clock keeps the capture the same in January.
   await page.clock.setFixedTime(new Date("2026-06-15T12:00:00+02:00"));
   // The consent banner shows only when analytics is configured, which depends on who builds:
