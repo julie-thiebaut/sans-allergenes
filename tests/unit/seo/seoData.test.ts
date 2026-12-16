@@ -148,6 +148,15 @@ describe("buildHomeMeta", () => {
       expect(description.length).toBeLessThanOrEqual(160);
     }
   });
+
+  it("gives Google the site's name, on the root page only", () => {
+    expect(buildHomeMeta(SITE_URL, "fr").jsonLd).toMatchObject({
+      "@type": "WebSite",
+      name: "Sans Allergènes",
+      url: "https://sans-allergenes.fr/",
+    });
+    expect(buildHomeMeta(SITE_URL, "en").jsonLd).toBeUndefined();
+  });
 });
 
 describe("buildCityMapMeta", () => {

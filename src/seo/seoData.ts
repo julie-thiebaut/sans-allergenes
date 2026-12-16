@@ -62,6 +62,17 @@ export function buildHomeMeta(siteUrl: string, locale: Locale = "fr"): PageMeta 
     title: seo.homeTitle,
     description: seo.homeDescription,
     ...pageVersions(siteUrl, "home", locale),
+    // The name Google shows above our results, instead of the bare domain. It reads it only from
+    // the root of the domain, so `/en/` does not carry it.
+    ...(locale === "fr" && {
+      jsonLd: {
+        "@context": "https://schema.org",
+        "@type": "WebSite",
+        name: MESSAGES.fr.siteName,
+        alternateName: "sans-allergenes.fr",
+        url: `${siteRoot(siteUrl)}/`,
+      },
+    }),
   };
 }
 
