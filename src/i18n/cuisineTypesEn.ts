@@ -31,6 +31,7 @@ export const CUISINE_TYPES_EN: ReadonlyMap<string, string> = new Map([
   ["Chinoise", "Chinese"],
   ["Chocolatier", "Chocolatier"],
   ["Coffee shop", "Coffee shop"],
+  ["Crêperie", "Crêperie"],
   ["Cuisine régionale", "Regional cuisine"],
   ["Épicerie", "Grocery"],
   ["Épicerie asiatique", "Asian grocery"],

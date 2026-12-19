@@ -15,6 +15,7 @@ export const PAGE_PATHS = {
   mapParis: { fr: "/carte/paris/", en: "/en/map/paris/" },
   mapLyon: { fr: "/carte/lyon/", en: "/en/map/lyon/" },
   mapBordeaux: { fr: "/carte/bordeaux/", en: "/en/map/bordeaux/" },
+  mapLille: { fr: "/carte/lille/", en: "/en/map/lille/" },
   legal: { fr: "/mentions-legales/", en: "/en/legal-notice/" },
   privacy: { fr: "/confidentialite/", en: "/en/privacy/" },
   allergensOnlineNote: { fr: "/notes/allergenes-en-ligne/", en: "/en/notes/allergens-online/" },
