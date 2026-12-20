@@ -1,0 +1,485 @@
+{
+  "menuId": "menu-frog-rosbif-bordeaux",
+  "restaurantId": "the-frog-rosbif-33000",
+  "categories": [
+    {
+      "category": "À partager",
+      "dishes": [
+        {
+          "id": "frog-rosbif-bordeaux-le-frog-classic",
+          "name": "Le Frog Classic",
+          "description": "Gyozas aux légumes, bâtonnets de mozzarella assaisonnée faits maison, tenders de poulet croustillant, nachos avec salsa fraîche, guacamole, sauce cheddar et jalapeños.",
+          "price": 22.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "may_contain",
+            "sesame": "present",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-cauli-wings",
+          "name": "Cauli Wings",
+          "description": "Chou-fleur pané et croustillant, sauces BBQ et mayo au piment.",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "frog-rosbif-bordeaux-corn-nachos",
+          "name": "Corn Nachos",
+          "description": "Cuits sur place tous les jours, avec salsa fraîche, guacamole, sauce cheddar et jalapeños.",
+          "price": 6.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "frog-rosbif-bordeaux-fully-loaded-nachos",
+          "name": "Fully-Loaded Nachos",
+          "description": "Nachos, pulled pork, salsa fraîche, poitrine fumée, sauce au cheddar, oignons frits, herbes fraîches, guacamole, jalapeños, sauce BBQ.",
+          "price": 14.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-fully-loaded-fries",
+          "name": "Fully-Loaded Fries",
+          "description": "Frites fraîches, oignons frits, jalapeños, herbes, crème fraîche, sauces cheddar et BBQ. Pulled pork en supplément.",
+          "price": 6.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "frog-rosbif-bordeaux-onion-rings",
+          "name": "Onion Rings",
+          "description": "Beignets d'oignons, sauces BBQ et sriracha.",
+          "price": 6.45,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "frog-rosbif-bordeaux-mozza-sticks",
+          "name": "Mozza Sticks",
+          "description": "Bâtonnets frits de mozzarella, faits maison, sauce BBQ. Existe en XL.",
+          "price": 7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "frog-rosbif-bordeaux-crispy-chicken-tenders",
+          "name": "Crispy Chicken Tenders",
+          "description": "Poulet croustillant, sauces BBQ et mayonnaise au sésame.",
+          "price": 13.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Frog Favourites",
+      "dishes": [
+        {
+          "id": "frog-rosbif-bordeaux-beer-battered-fish-chips",
+          "name": "Beer-Battered Fish & Chips",
+          "description": "Beignet d'églefin issu de la pêche durable, sauce tartare, frites fraîches.",
+          "price": 16.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-pulled-pork-tacos",
+          "name": "Pulled Pork Tacos",
+          "description": "Effiloché d'épaule de porc, cheddar, iceberg, salsa fraîche, coleslaw, crème fraîche, jalapeños. Deux tacos, garniture au choix.",
+          "price": 16.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Burgers",
+      "dishes": [
+        {
+          "id": "frog-rosbif-bordeaux-korean-fried-chicken-burger",
+          "name": "Korean Fried Chicken Burger",
+          "description": "Poulet frit coréen, sauce maison aigre-douce, mayonnaise au wasabi, salade de chou asiatique.",
+          "price": 14.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-bbq-burger",
+          "name": "BBQ Burger",
+          "description": "100 % bœuf français, bacon, cheddar, iceberg, sauce BBQ.",
+          "price": 14.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-kimchi-burger",
+          "name": "Kimchi Burger",
+          "description": "Galette végétale au kimchi, avocat, iceberg, tomates, oignon blanc, mayonnaise au sésame et sriracha.",
+          "price": 13.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "frog-rosbif-bordeaux-frogtastic-burger",
+          "name": "Frogtastic Burger",
+          "description": "Double steak 100 % bœuf français, cheddar, poitrine fumée, pulled pork, œuf, oignons frits, iceberg, salsa fraîche, sauce BBQ.",
+          "price": 18.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-crunchy-chicken-burger",
+          "name": "Crunchy Chicken Burger",
+          "description": "Filet de poulet croustillant, cheddar affiné, iceberg, oignons rouges, salsa fraîche, mayonnaise, sauce BBQ.",
+          "price": 14.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-cheeseburger",
+          "name": "Cheeseburger",
+          "description": "100 % bœuf français, tomate, cheddar, iceberg, sauce burger.",
+          "price": 14.2,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Accompagnements",
+      "dishes": [
+        {
+          "id": "frog-rosbif-bordeaux-frites-fraiches",
+          "name": "Frites fraîches",
+          "description": "Accompagnement au choix des burgers et des tacos.",
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-frites-de-patate-douce",
+          "name": "Frites de patate douce",
+          "description": "Accompagnement des tacos ; en supplément avec les burgers.",
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "dishes": [
+        {
+          "id": "frog-rosbif-bordeaux-new-york-cheesecake",
+          "name": "New York Cheesecake",
+          "price": 6.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "frog-rosbif-bordeaux-chocolate-churros",
+          "name": "Chocolate Churros",
+          "price": 6.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "may_contain",
+            "mollusques": "may_contain"
+          }
+        }
+      ]
+    }
+  ]
+}
