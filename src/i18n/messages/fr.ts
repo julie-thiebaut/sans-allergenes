@@ -248,6 +248,7 @@ export const fr = {
     titleHighlight: "sans allergènes",
     intro:
       "En France, la loi impose aux restaurants de déclarer la présence de 14 allergènes. Consultez leurs déclarations et préparez votre sortie plus sereinement.",
+    cityMaps: "Cartes par ville",
     howItWorks: "Comment ça marche ?",
     steps: [
       {

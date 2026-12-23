@@ -1,6 +1,7 @@
-import { render, screen } from "@testing-library/react";
+import { render, screen, within } from "@testing-library/react";
 import { MemoryRouter, Route, Routes } from "react-router-dom";
 import { describe, expect, it } from "vitest";
+import { CITY_LIST } from "../../src/data/cities";
 import { LandingPage } from "../../src/routes/LandingPage";
 
 function renderLanding() {
@@ -26,6 +27,17 @@ describe("LandingPage", () => {
     const mapLinks = screen.getAllByRole("link", { name: /explorer la carte/i });
     expect(mapLinks.length).toBeGreaterThan(0);
     mapLinks.forEach((link) => expect(link).toHaveAttribute("href", "/carte/"));
+  });
+
+  it("links to the map of each city", () => {
+    renderLanding();
+    const links = within(screen.getByRole("navigation", { name: "Cartes par ville" }));
+    for (const { name } of CITY_LIST) {
+      expect(links.getByRole("link", { name })).toHaveAttribute(
+        "href",
+        `/carte/${name.toLowerCase()}/`,
+      );
+    }
   });
 
   it("renders without a map, so it must not require the maps providers", () => {
