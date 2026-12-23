@@ -3,7 +3,10 @@ import { PARIS_CENTER, type LatLngLiteral } from "../maps/MapsAdapter";
 import type { Restaurant } from "./types";
 
 /** The cities whose map has an address of its own (/carte/paris/), for searches naming the city. */
-export type CityPageKey = Extract<PageKey, "mapParis" | "mapLyon" | "mapBordeaux" | "mapLille">;
+export type CityPageKey = Extract<
+  PageKey,
+  "mapParis" | "mapLyon" | "mapBordeaux" | "mapLille" | "mapToulouse"
+>;
 
 export interface City {
   page: CityPageKey;
@@ -17,6 +20,7 @@ export const CITIES: Record<CityPageKey, City> = {
   mapLyon: { page: "mapLyon", name: "Lyon", center: { lat: 45.7605, lng: 4.84 } },
   mapBordeaux: { page: "mapBordeaux", name: "Bordeaux", center: { lat: 44.85, lng: -0.587 } },
   mapLille: { page: "mapLille", name: "Lille", center: { lat: 50.633, lng: 3.059 } },
+  mapToulouse: { page: "mapToulouse", name: "Toulouse", center: { lat: 43.603, lng: 1.444 } },
 };
 
 export const CITY_LIST: readonly City[] = Object.values(CITIES);

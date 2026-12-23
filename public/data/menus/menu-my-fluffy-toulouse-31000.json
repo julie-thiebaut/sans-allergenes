@@ -1,0 +1,436 @@
+{
+  "menuId": "menu-my-fluffy-toulouse-31000",
+  "restaurantId": "my-fluffy-toulouse-31000",
+  "categories": [
+    {
+      "category": "Fluffys salés",
+      "dishes": [
+        {
+          "id": "my-fluffy-toulouse-31000-fluffys-sales-eggs-bacon-fluffy",
+          "name": "Eggs & Bacon Fluffy",
+          "description": "Deux fluffy pancakes, bacon snacké, deux œufs au plat, beurre salé, ciboulette et sirop d'érable.",
+          "price": 11.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-fluffys-sales-salmon-fluffy",
+          "name": "Salmon Fluffy",
+          "description": "Deux fluffy pancakes, saumon fumé, crème cheese ciboulette et citron, pickles de chou rouge, œuf poché, ciboulette et sirop d'érable.",
+          "price": 11.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-fluffys-sales-fluffy-burratina",
+          "name": "Fluffy Burratina",
+          "description": "Burratina, pesto alla genovese, pesto alla siciliana aux tomates séchées et amandes, mâche et tomates cerises sur 2 pancakes fluffy.",
+          "price": 11.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Fluffys sucrés",
+      "dishes": [
+        {
+          "id": "my-fluffy-toulouse-31000-fluffys-sucres-fluffy-creme-brulee",
+          "name": "Fluffy Crème Brûlée",
+          "description": "2 pancakes fluffy, crème brûlée caramélisée minute, sauce caramel et fraise fraîche.",
+          "price": 9.45,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-fluffys-sucres-fluffy-tiramisu",
+          "name": "Fluffy Tiramisu",
+          "description": "2 pancakes fluffy, crème vanille maison, noix de pécan concassées, sauce chocolat noir, cacao et shot d'espresso.",
+          "price": 9.45,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Granola-pancake bowls",
+      "dishes": [
+        {
+          "id": "my-fluffy-toulouse-31000-granola-pancake-bowls-granola-pancake-bowl-fruits-rouges",
+          "name": "Granola-Pancake Bowl Fruits Rouges",
+          "description": "Mini pancakes, fromage blanc vanillé, granola coco, framboises, myrtilles et filet de miel.",
+          "price": 6.45,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-granola-pancake-bowls-granola-pancake-bowl-praline",
+          "name": "Granola-Pancake Bowl Praliné",
+          "description": "Mini pancakes, fromage blanc vanillé, granola choco-amande, banane, praliné et copeaux de chocolat.",
+          "price": 6.45,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-granola-pancake-bowls-granola-pancake-bowl-peanut-butter",
+          "name": "Granola-Pancake Bowl Peanut Butter",
+          "description": "Mini pancakes, fromage blanc vanillé, granola choco-amande, banane, peanut butter et amandes effilées.",
+          "price": 6.45,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Cafés, lattés et matchas",
+      "dishes": [
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-cappuccino",
+          "name": "Cappuccino",
+          "price": 4.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-chocolat-chaud",
+          "name": "Chocolat chaud",
+          "price": 4.45,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-latte-chaud-ou-glace",
+          "name": "Latte, chaud ou glacé",
+          "price": 5.45,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-vanilla-latte-chaud-ou-glace",
+          "name": "Vanilla Latte, chaud ou glacé",
+          "price": 5.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-white-chocolate-latte-chaud-ou-glace",
+          "name": "White Chocolate Latte, chaud ou glacé",
+          "price": 5.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-pistache-latte-chaud-ou-glace",
+          "name": "Pistache Latte, chaud ou glacé",
+          "description": "Lait parfumé à la pistache, cold foam vanille et coulis.",
+          "price": 6.45,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-cookie-latte-chaud-ou-glace",
+          "name": "Cookie Latte, chaud ou glacé",
+          "description": "Cold foam et coulis chocolat noir.",
+          "price": 6.45,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-tiramisu-latte-chaud-ou-glace",
+          "name": "Tiramisu Latte, chaud ou glacé",
+          "description": "Double espresso, sirop maison, mousse vanille, cacao et boudoir.",
+          "price": 6.45,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-ube-latte-chaud-ou-glace",
+          "name": "Ube Latte, chaud ou glacé",
+          "price": 5.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-matcha-latte-chaud-ou-glace",
+          "name": "Matcha Latte, chaud ou glacé",
+          "price": 5.45,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "my-fluffy-toulouse-31000-cafes-lattes-et-matchas-matcha-vanille-chaud-ou-glace",
+          "name": "Matcha Vanille, chaud ou glacé",
+          "price": 5.95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    }
+  ]
+}

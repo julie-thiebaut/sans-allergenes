@@ -179,15 +179,15 @@
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "may_contain",
             "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
             "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "may_contain",
             "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -214,6 +214,27 @@
             "mollusques": "not_declared"
           },
           "description": "Oeufs - Saumon - Aneth"
+        },
+        {
+          "id": "exki-petite-salade-quinoa-et-butternut",
+          "name": "Petite salade quinoa et butternut",
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "not_declared",
+            "fruits_a_coque": "may_contain",
+            "celeri": "present",
+            "moutarde": "may_contain",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Quinoa - butternut - raisins - cumin"
         },
         {
           "id": "exki-petite-salade-lentille",
@@ -1022,17 +1043,17 @@
           "id": "exki-mousse-au-chocolat",
           "name": "Mousse au chocolat",
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "may_contain",
             "crustaces": "not_declared",
             "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
+            "poisson": "may_contain",
+            "arachides": "may_contain",
             "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1146,17 +1167,17 @@
           "id": "exki-compote-pomme",
           "name": "Compote Pomme",
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "may_contain",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "may_contain",
+            "soja": "may_contain",
             "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1206,16 +1227,16 @@
           "description": "Brassé végétal à la mangue et lait de coco - Granola coco"
         },
         {
-          "id": "exki-tarte-prune",
-          "name": "Tarte prune",
+          "id": "exki-orange-pamplemousse",
+          "name": "Orange-pamplemousse",
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -1224,6 +1245,27 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "exki-crumble-pomme",
+          "name": "Crumble pomme",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Pomme - Amande - Noisette"
         },
         {
           "id": "exki-muffin-myrtille",
@@ -1396,46 +1438,6 @@
           }
         },
         {
-          "id": "exki-tao-energy",
-          "name": "Tao energy",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "exki-tao-vitality",
-          "name": "Tao vitality",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "exki-spa-reine-50cl",
           "name": "Spa Reine 50cl",
           "allergens": {
@@ -1458,46 +1460,6 @@
         {
           "id": "exki-spa-intense",
           "name": "Spa Intense",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "exki-coca-cola",
-          "name": "Coca Cola",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "exki-tao-hydration",
-          "name": "Tao hydration",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1641,27 +1603,6 @@
           "description": "Fruit du dragon - Banane"
         },
         {
-          "id": "exki-green-shot",
-          "name": "GREEN SHOT",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Shot Gingembre - Epinard - Menthe"
-        },
-        {
           "id": "exki-energy-shot",
           "name": "ENERGY SHOT",
           "allergens": {
@@ -1681,66 +1622,6 @@
             "mollusques": "not_declared"
           },
           "description": "Shot Gingembre - Citron"
-        },
-        {
-          "id": "exki-vitao-green-tea",
-          "name": "Vitao Green Tea",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "exki-vitao-white-tea",
-          "name": "Vitao White Tea",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "exki-spa-pomme-cerise",
-          "name": "Spa pomme cerise",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
         }
       ]
     }
