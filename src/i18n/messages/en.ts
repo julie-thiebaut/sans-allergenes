@@ -235,6 +235,7 @@ export const en: Messages = {
     titleHighlight: "with your allergies",
     intro:
       "In France, the law requires restaurants to declare the presence of 14 allergens. Read their declarations and plan your meal out with more peace of mind.",
+    cityMaps: "Maps by city",
     howItWorks: "How does it work?",
     steps: [
       {

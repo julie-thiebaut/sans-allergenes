@@ -1,6 +1,7 @@
 import type { ReactNode } from "react";
 import { Link } from "react-router-dom";
 import { ALLERGEN_ICONS, ALLERGENS_SORTED } from "../data/allergenLabels";
+import { CITY_LIST } from "../data/cities";
 import { pagePath } from "../i18n/locale";
 import { useLocale, useMessages } from "../i18n/useLocale";
 import { CafeIllustration } from "../components/common/CafeIllustration";
@@ -150,6 +151,22 @@ export function LandingPage() {
             <h2 className="text-2xl font-bold text-white sm:text-3xl">{page.closingTitle}</h2>
             <p className="mx-auto mt-3 max-w-xl text-neutral-300">{page.closingBody}</p>
             <CtaButton className="mt-8">{t.common.exploreMap}</CtaButton>
+            {/* Quiet on purpose, so the button stays the one thing to press. These are also the only
+                links from the home page to the city maps, which search engines follow. */}
+            <nav aria-label={page.cityMaps} className="mt-6">
+              <ul className="flex flex-wrap justify-center gap-x-4 text-sm">
+                {CITY_LIST.map((city) => (
+                  <li key={city.page}>
+                    <Link
+                      to={pagePath(city.page, locale)}
+                      className="inline-block py-1 text-neutral-400 underline decoration-neutral-600 underline-offset-4 hover:text-white hover:decoration-brand-500 focus-visible:outline-solid focus-visible:outline-2 focus-visible:outline-brand-500"
+                    >
+                      {city.name}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+            </nav>
           </div>
         </section>
       </div>
