@@ -36,6 +36,7 @@ describe("districtLabel", () => {
   it("falls back to the city where there is no arrondissement", () => {
     expect(districtLabel({ postalCode: "33000", city: "Bordeaux" }, "fr")).toBe("Bordeaux");
     expect(districtLabel({ postalCode: "59160", city: "Lille" }, "en")).toBe("Lille");
+    expect(districtLabel({ postalCode: "31000", city: "Toulouse" }, "fr")).toBe("Toulouse");
     expect(districtLabel({ postalCode: "69100", city: "Villeurbanne" }, "fr")).toBe("Villeurbanne");
   });
 });

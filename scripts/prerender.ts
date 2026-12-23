@@ -166,6 +166,7 @@ async function main(): Promise<void> {
     mapLyon: (siteUrl, locale) => buildCityMapMeta(CITIES.mapLyon, siteUrl, locale),
     mapBordeaux: (siteUrl, locale) => buildCityMapMeta(CITIES.mapBordeaux, siteUrl, locale),
     mapLille: (siteUrl, locale) => buildCityMapMeta(CITIES.mapLille, siteUrl, locale),
+    mapToulouse: (siteUrl, locale) => buildCityMapMeta(CITIES.mapToulouse, siteUrl, locale),
     legal: buildLegalMeta,
     privacy: buildPrivacyMeta,
     allergensOnlineNote: buildAllergensOnlineNoteMeta,
