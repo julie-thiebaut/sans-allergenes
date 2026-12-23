@@ -200,7 +200,8 @@ export function districtLabel(
  * que la page en dit. Il ne porte pas le nom du site : « 211 · Bar à Paris | Sans Allergènes » se
  * lit comme une promesse sur ce restaurant, même quand sa fiche n'a aucune information ; et seule
  * une fiche qui a la carte dit « menu ». Une enseigne présente deux fois dans le même
- * arrondissement se distingue par sa rue, sinon ces fiches auraient le même titre.
+ * arrondissement, ou dans une même ville sans arrondissements, se distingue par sa rue, sinon ces
+ * fiches auraient le même titre.
  */
 function restaurantTitle(
   restaurant: Restaurant,
@@ -212,7 +213,9 @@ function restaurantTitle(
   const namesakes = catalog.filter(
     (other) => other.id !== restaurant.id && other.name.trim().toLowerCase() === name,
   );
-  const sharesDistrict = namesakes.some((other) => other.postalCode === restaurant.postalCode);
+  // Le libellé et non le code postal : 33000 et 33300 se lisent tous deux « Bordeaux ».
+  const district = districtLabel(restaurant, locale);
+  const sharesDistrict = namesakes.some((other) => districtLabel(other, locale) === district);
   // « Orgasmeat Paris 15e » dit déjà où il est.
   const namesDistrict = name.includes(districtLabel(restaurant, "fr").toLowerCase());
   const topic = restaurant.allergenInformationAvailable
@@ -223,7 +226,7 @@ function restaurantTitle(
 
   if (sharesDistrict) return `${restaurant.name}, ${restaurant.address}${colon} ${topic}`;
   if (namesDistrict) return `${restaurant.name}${colon} ${topic}`;
-  const title = `${restaurant.name} (${districtLabel(restaurant, locale)})${colon} ${topic}`;
+  const title = `${restaurant.name} (${district})${colon} ${topic}`;
   // Un nom long perd son arrondissement plutôt que d'être coupé par Google, sauf s'il est le seul à
   // distinguer cette adresse d'une autre de l'enseigne.
   return title.length <= TITLE_MAX_LENGTH || namesakes.length > 0

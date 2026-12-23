@@ -103,6 +103,24 @@ describe("buildRestaurantMeta", () => {
     );
   });
 
+  it("tells two addresses of a chain in one city apart by their street, whatever their postal codes", () => {
+    const centre = {
+      ...restaurantWithFullInfo,
+      address: "46 rue du Test",
+      postalCode: "33000",
+      city: "Bordeaux",
+    };
+    const lac = { ...centre, id: "chain-lac", address: "1 avenue du Test", postalCode: "33300" };
+    const chain = [centre, lac];
+
+    expect(buildRestaurantMeta(centre, SITE_URL, chain).title).toBe(
+      "Le Restaurant Complet, 46 rue du Test : menu et allergènes",
+    );
+    expect(buildRestaurantMeta(lac, SITE_URL, chain).title).toBe(
+      "Le Restaurant Complet, 1 avenue du Test : menu et allergènes",
+    );
+  });
+
   it("tells two addresses of a chain in one arrondissement apart by their street", () => {
     const otherAddress = {
       ...restaurantWithFullInfo,
