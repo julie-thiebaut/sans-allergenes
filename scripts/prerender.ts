@@ -1,6 +1,7 @@
-import { chromium } from "@playwright/test";
+import { chromium, type Browser, type Page } from "@playwright/test";
 import { spawn, type ChildProcess } from "node:child_process";
 import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { availableParallelism } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { CITIES } from "../src/data/cities";
@@ -27,6 +28,11 @@ const PORT = 4173;
 const SERVER_ORIGIN = `http://localhost:${PORT}`;
 const SITE_URL = (process.env.SITE_URL ?? `${SERVER_ORIGIN}${BASE_PATH}`).replace(/\/?$/, "/");
 const READY_TIMEOUT_MS = 30_000;
+const PAGE_TIMEOUT_MS = 15_000;
+/** Browser pages working at once: one per core, and at least one per language. */
+const WORKERS = Math.min(Math.max(availableParallelism(), LOCALES.length), 8);
+/** What every photo hosted elsewhere is answered with during the crawl. */
+const BLANK_IMAGE = '<svg xmlns="http://www.w3.org/2000/svg" width="1" height="1"/>';
 
 function startPreviewServer(): ChildProcess {
   // shell: true is required for `spawn` to resolve the npx.cmd shim reliably on Windows
@@ -151,8 +157,110 @@ interface RouteToRender {
   urlPath: string;
   outFile: string;
   meta: PageMeta;
+  /** A restaurant page, reached from inside the app instead of by a full load. */
+  isRestaurant?: boolean;
   /** A restaurant page that shows its menu, which the page loads after the rest of its data. */
   showsMenu?: boolean;
+}
+
+// __prerender=1 forces MapsProvider straight to "disabled" — this build step must never
+// fetch config.json or touch the real Google Maps script.
+function prerenderPath(urlPath: string): string {
+  return `${joinUrlPath(BASE_PATH, urlPath)}?__prerender=1`;
+}
+
+async function openPage(browser: Browser): Promise<Page> {
+  const page = await browser.newPage();
+  page.setDefaultTimeout(PAGE_TIMEOUT_MS);
+  // tsx wraps every named function in a call to its own __name helper, including those sent to
+  // the page by showRestaurant, where the helper does not exist.
+  await page.addInitScript({ content: "globalThis.__name = (fn) => fn;" });
+  // Photos hosted by the restaurants are answered here rather than downloaded. Answered, not
+  // blocked: ImageWithPlaceholder replaces a photo that fails to load, and the page would go out
+  // without it.
+  await page.route(
+    (url) => url.origin !== SERVER_ORIGIN,
+    (route) =>
+      route.request().resourceType() === "image"
+        ? route.fulfill({ contentType: "image/svg+xml", body: BLANK_IMAGE })
+        : route.continue(),
+  );
+  return page;
+}
+
+/** Loads the whole app at this address, and waits for its data and translations. */
+async function loadApp(page: Page, urlPath: string): Promise<void> {
+  // No "networkidle": it waits half a second of silence on every page. The page says itself when
+  // it is complete (data-ssr-ready).
+  await page.goto(`${SERVER_ORIGIN}${prerenderPath(urlPath)}`, { waitUntil: "load" });
+  await page.waitForSelector('body[data-ssr-ready="true"]');
+}
+
+/**
+ * Shows a restaurant in an app already loaded, as a click on a link would, so the restaurant list
+ * is not downloaded, parsed and validated again for each of thousands of pages. Goes through an
+ * address without a page first, so the restaurant's page is built from nothing, as on a full
+ * load: updated in place, its elements could keep their attributes in another order.
+ */
+async function showRestaurant(page: Page, route: RouteToRender): Promise<string> {
+  const { html, menuStatus } = await page.evaluate(
+    async ({ emptyPath, targetPath, canonicalPath, timeoutMs }) => {
+      const goTo = (address: string) => {
+        window.history.replaceState(null, "", address);
+        window.dispatchEvent(new PopStateEvent("popstate", { state: null }));
+      };
+      const until = (isDone: () => boolean, what: string) =>
+        new Promise<void>((resolve, reject) => {
+          if (isDone()) {
+            resolve();
+            return;
+          }
+          const observer = new MutationObserver(() => {
+            if (!isDone()) return;
+            clearTimeout(timer);
+            observer.disconnect();
+            resolve();
+          });
+          const timer = setTimeout(() => {
+            observer.disconnect();
+            reject(new Error(`${what} : délai dépassé (${targetPath})`));
+          }, timeoutMs);
+          observer.observe(document, { subtree: true, childList: true, attributes: true });
+        });
+      const article = () => document.querySelector("article[data-menu-status]");
+
+      goTo(emptyPath);
+      await until(() => !article(), "Page précédente toujours affichée");
+      document.head.querySelector('link[rel="canonical"]')?.removeAttribute("href");
+
+      goTo(targetPath);
+      // <Seo> names the page it belongs to once that page is in the document.
+      const canonical = `${window.location.origin}${canonicalPath}`;
+      await until(
+        () =>
+          document.head.querySelector('link[rel="canonical"]')?.getAttribute("href") ===
+            canonical &&
+          Boolean(article()) &&
+          article()?.getAttribute("data-menu-status") !== "loading",
+        "Fiche incomplète",
+      );
+      return {
+        html: `<!DOCTYPE html>${document.documentElement.outerHTML}`,
+        menuStatus: article()?.getAttribute("data-menu-status"),
+      };
+    },
+    {
+      emptyPath: prerenderPath(`${pagePath("home", route.meta.locale)}__prerender-empty`),
+      targetPath: prerenderPath(route.urlPath),
+      canonicalPath: route.urlPath,
+      timeoutMs: PAGE_TIMEOUT_MS,
+    },
+  );
+  // A page without the menu it should show would go out reading "not transcribed here".
+  if (route.showsMenu && menuStatus !== "ready") {
+    throw new Error(`Le menu de ${route.urlPath} n'a pas pu être chargé.`);
+  }
+  return html;
 }
 
 async function main(): Promise<void> {
@@ -186,6 +294,7 @@ async function main(): Promise<void> {
       urlPath: restaurantPath(restaurant.slug, locale),
       outFile: outFileFor(restaurantPath(restaurant.slug, locale)),
       meta: buildRestaurantMeta(restaurant, SITE_URL, restaurants, locale),
+      isRestaurant: true,
       showsMenu: restaurant.allergenInformationAvailable && Boolean(restaurant.menuId),
     })),
   ]);
@@ -202,38 +311,41 @@ async function main(): Promise<void> {
   // (already meta-tagged) HTML as its starting document, stacking a second set of head tags on
   // top instead of a clean template.
   const renderedPages: Array<{ outFile: string; html: string }> = [];
+  const keep = (route: RouteToRender, html: string) => {
+    renderedPages.push({ outFile: route.outFile, html: injectHeadTags(html, route.meta) });
+    console.log(`Prérendu : ${route.urlPath}`);
+  };
 
   try {
     await waitForServerReady(`${SERVER_ORIGIN}${BASE_PATH}`, READY_TIMEOUT_MS);
-    const page = await browser.newPage();
 
-    for (const route of routes) {
-      // __prerender=1 forces MapsProvider straight to "disabled" — this build step must never
-      // fetch config.json or touch the real Google Maps script.
-      const url = `${SERVER_ORIGIN}${joinUrlPath(BASE_PATH, route.urlPath)}?__prerender=1`;
-      // No "networkidle": it waits half a second of silence on every page, the better part of
-      // the time each one took. The page says itself when it is complete: its data and
-      // translations (data-ssr-ready), then on a restaurant page its menu (data-menu-status).
-      await page.goto(url, { waitUntil: "load" });
-      await page.waitForSelector('body[data-ssr-ready="true"]', { timeout: 15_000 });
-      if (route.showsMenu) {
-        const article = await page.waitForSelector(
-          'article[data-menu-status="ready"], article[data-menu-status="missing"]',
-          { timeout: 15_000 },
-        );
-        // A page without the menu it should show would go out reading "not transcribed here".
-        if ((await article.getAttribute("data-menu-status")) !== "ready") {
-          throw new Error(`Le menu de ${route.urlPath} n'a pas pu être chargé.`);
-        }
-      }
-
-      const html = await page.content();
-      const finalHtml = injectHeadTags(html, route.meta);
-      renderedPages.push({ outFile: route.outFile, html: finalHtml });
-      console.log(`Prérendu : ${route.urlPath}`);
+    // The home page, the maps and the notes each get a full load of their own: the maps change
+    // the address and the filters, which must not carry over to another page.
+    const page = await openPage(browser);
+    for (const route of routes.filter((route) => !route.isRestaurant)) {
+      await loadApp(page, route.urlPath);
+      keep(route, await page.content());
     }
-
     await page.close();
+
+    // Then the restaurants, several at a time. A browser page stays in one language, so an app
+    // opened in French never holds the English translations.
+    const queues = LOCALES.map((locale) =>
+      routes.filter((route) => route.isRestaurant && route.meta.locale === locale),
+    );
+    await Promise.all(
+      Array.from({ length: WORKERS }, async (_, worker) => {
+        const queue = queues[worker % queues.length];
+        const first = queue?.[0];
+        if (!queue || !first) return;
+        const page = await openPage(browser);
+        await loadApp(page, first.urlPath);
+        for (let route = queue.shift(); route; route = queue.shift()) {
+          keep(route, await showRestaurant(page, route));
+        }
+        await page.close();
+      }),
+    );
   } finally {
     await browser.close();
     stopPreviewServer(server);
