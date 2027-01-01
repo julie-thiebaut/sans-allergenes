@@ -6,15 +6,15 @@
       "category": "Petit Déjeuner",
       "dishes": [
         {
-          "id": "exki-pain-au-chocolat",
-          "name": "Pain au chocolat",
+          "id": "exki-croissant",
+          "name": "Croissant",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -26,15 +26,15 @@
           }
         },
         {
-          "id": "exki-croissant",
-          "name": "Croissant",
+          "id": "exki-pain-au-chocolat",
+          "name": "Pain au chocolat",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -124,26 +124,6 @@
       "category": "Desserts",
       "dishes": [
         {
-          "id": "exki-moelleux-au-chocolat",
-          "name": "Moelleux au chocolat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "exki-cheesecake-speculoos",
           "name": "Cheesecake spéculoos",
           "allergens": {
@@ -165,15 +145,15 @@
           "description": "Fromage blanc - Biscuit spéculoos - Crème pâtissière"
         },
         {
-          "id": "exki-yaourt-fraise",
-          "name": "Yaourt Fraise",
+          "id": "exki-moelleux-au-chocolat",
+          "name": "Moelleux au chocolat",
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -182,8 +162,7 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          },
-          "description": "Lait - Ferment de yaourt- Fraise - Sucre de canne"
+          }
         },
         {
           "id": "exki-muffin-myrtille",
@@ -205,6 +184,27 @@
             "mollusques": "not_declared"
           },
           "description": "Muffin - Myrtilles"
+        },
+        {
+          "id": "exki-yaourt-fraise",
+          "name": "Yaourt Fraise",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Lait - Ferment de yaourt- Fraise - Sucre de canne"
         },
         {
           "id": "exki-yaourt-abricot",
@@ -316,27 +316,6 @@
       "category": "Jus et boissons",
       "dishes": [
         {
-          "id": "exki-sunny-juice",
-          "name": "SUNNY JUICE",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Jus Mangue - Passion - Chia"
-        },
-        {
           "id": "exki-energy-juice",
           "name": "ENERGY JUICE",
           "allergens": {
@@ -356,6 +335,27 @@
             "mollusques": "not_declared"
           },
           "description": "Jus carotte - Orange - Gingembre"
+        },
+        {
+          "id": "exki-sunny-juice",
+          "name": "SUNNY JUICE",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Jus Mangue - Passion - Chia"
         }
       ]
     }

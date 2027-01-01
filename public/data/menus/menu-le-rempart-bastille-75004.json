@@ -50,8 +50,8 @@
           "description": "Poêlées à la crème d’ail"
         },
         {
-          "id": "zenchef-1454306-chevre-chaud",
-          "name": "CHÈVRE CHAUD",
+          "id": "zenchef-1454306-camembert-d-isigny",
+          "name": "CAMEMBERT D'ISIGNY",
           "price": 12,
           "allergens": {
             "gluten": "present",
@@ -69,7 +69,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Sur toasts, miel VEGGIE"
+          "description": "Rôti au miel, mesclun VEGGIE"
         },
         {
           "id": "zenchef-1454309-tempura-de-gambas",
@@ -138,31 +138,9 @@
           "description": "Gratinée à l’emmental AOP"
         },
         {
-          "id": "zenchef-1454319-saumon-fume",
-          "name": "SAUMON FUMÉ",
-          "price": 17,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Sur toasts et crème à l'aneth"
-        },
-        {
           "id": "zenchef-1454320-terrine-de-cochon",
           "name": "TERRINE DE COCHON",
-          "price": 9,
+          "price": 8,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -251,28 +229,6 @@
             "mollusques": "not_declared"
           },
           "description": "Romaine, tomates, sauce césar aux anchois, poulet, œuf dur, croûtons, copeaux de Grana Padano"
-        },
-        {
-          "id": "zenchef-1454327-salade-italienne",
-          "name": "SALADE ITALIENNE",
-          "price": 19,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Mesclun, toasts de mozzarella et tomates au basilic, jambon Serrano, olives, tomates cerises, copeaux de Grana Padano"
         }
       ]
     },
@@ -351,6 +307,28 @@
       "category": "LES PLATS",
       "dishes": [
         {
+          "id": "zenchef-1504152-escalaope-a-la-milanaise",
+          "name": "ESCALAOPE À LA MILANAISE",
+          "price": 19,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Escalope de poulet, spaghettis"
+        },
+        {
           "id": "zenchef-1454328-saucisse-d-auvergne",
           "name": "SAUCISSE D'AUVERGNE",
           "price": 21,
@@ -370,11 +348,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Accompagné de sa purée au Comté"
+          "description": "Accompagné de son Aligot"
         },
         {
           "id": "zenchef-1454329-rembapa",
-          "name": "ReMbaPa",
+          "name": "REMBAPA",
           "price": 19,
           "allergens": {
             "gluten": "not_declared",
@@ -395,9 +373,9 @@
           "description": "Poulet mariné façon coréenne, riz Basmati, œuf au plat, crudités"
         },
         {
-          "id": "zenchef-1454330-belle-entrecote-maturee-xxl",
-          "name": "BELLE ENTRECÔTE MATURÉE XXL",
-          "price": 39,
+          "id": "zenchef-1454330-cote-de-cochon",
+          "name": "CÔTE DE COCHON",
+          "price": 19,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -414,34 +392,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Au sel de Guérande"
-        },
-        {
-          "id": "zenchef-1454334-tartare-de-boeud-du-remapart",
-          "name": "TARTARE DE BŒUD DU REMAPART",
-          "price": 21,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Env.180g, demander la recette au serveur"
+          "description": "(env. 250g) grillée, à la forestière, purée"
         },
         {
           "id": "zenchef-1454335-steak-au-poivre",
           "name": "STEAK AU POIVRE",
-          "price": 23,
+          "price": 24,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -483,8 +439,8 @@
           "description": "Confite Maison et pommes sautées"
         },
         {
-          "id": "zenchef-1454337-tagliatelles-a-la-carbonara",
-          "name": "TAGLIATELLES À LA CARBONARA",
+          "id": "zenchef-1454337-spaghettis-a-la-carbonara",
+          "name": "SPAGHETTIS À LA CARBONARA",
           "price": 17,
           "allergens": {
             "gluten": "present",
@@ -502,16 +458,16 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Et copeaux de Grana Padano"
+          "description": "Spaghettis à la Carbonara et copeaux de Grana Padano"
         },
         {
-          "id": "zenchef-1454338-tagliatelles-au-saumon",
-          "name": "TAGLIATELLES AU SAUMON",
+          "id": "zenchef-1454338-ravioles-aux-cepes",
+          "name": "RAVIOLES AUX CÈPES",
           "price": 19,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -524,20 +480,20 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Et crème à l’aneth"
+          "description": "Crème de Truffe, roquette sauvage et Grana Padano"
         },
         {
-          "id": "zenchef-1454339-ravioles-aux-cepes",
-          "name": "RAVIOLES AUX CÈPES",
+          "id": "zenchef-1454343-fish-and-chips-du-chef",
+          "name": "FISH AND CHIPS DU CHEF",
           "price": 19,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -546,7 +502,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Crème de Truffe, roquette sauvage et Grana Padano VEGGIE"
+          "description": "Sauce tartare"
         },
         {
           "id": "zenchef-1454340-dhal-de-lentilles-a-l-indienne",
@@ -571,36 +527,14 @@
           "description": "Galette de pois chiches et riz Basmati VÉGAN"
         },
         {
-          "id": "zenchef-1454341-burger-vegan",
-          "name": "BURGER VÉGAN",
-          "price": 19,
+          "id": "zenchef-1454344-burger-original-le-rempart",
+          "name": "BURGER ORIGINAL LE REMPART",
+          "price": 20,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Secret du chef !"
-        },
-        {
-          "id": "zenchef-1454343-fish-and-chips-du-chef",
-          "name": "FISH AND CHIPS DU CHEF !",
-          "price": 19,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
@@ -612,10 +546,10 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Sauce tartare"
+          "description": "Servi avec frites Maison Steak, cantal, confiture d’oignons, poitrine fumée, cornichons, tomate,"
         },
         {
-          "id": "zenchef-1454344-pave-de-saumon",
+          "id": "zenchef-1454345-pave-de-saumon",
           "name": "PAVÉ DE SAUMON",
           "price": 22,
           "allergens": {
@@ -634,100 +568,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Grillé sur la peau, wok de légumes"
-        },
-        {
-          "id": "zenchef-1454345-tartare-de-saumon-exotique",
-          "name": "TARTARE DE SAUMON EXOTIQUE",
-          "price": 22,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Avocat, mangue, frites"
-        }
-      ]
-    },
-    {
-      "category": "BURGERS",
-      "dishes": [
-        {
-          "id": "zenchef-1454427-original-du-rempart",
-          "name": "ORIGINAL DU \"REMPART\"",
-          "price": 19,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Steak, cantal, confiture d’oignons, poitrine fumée, cornichons, tomate, romaine, sauce burger, pain artisanal."
-        },
-        {
-          "id": "zenchef-1454428-burger-poulet-avocado",
-          "name": "BURGER POULET & AVOCADO",
-          "price": 18,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Poulet au curry et avocat : Poulet pané, avocat, tomate, romaine, confiture d’oignons, sauce curry exotique, pain artisanal"
-        },
-        {
-          "id": "zenchef-1454429-vegan-buger",
-          "name": "VÉGAN BUGER",
-          "price": 19,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Secret du chef !"
+          "description": "Pavé de Saumon grillé sur la peau, ratatouille"
         }
       ]
     },
@@ -1082,7 +923,7 @@
         {
           "id": "zenchef-1454456-tiramisu-nutella-et-speculoos",
           "name": "TIRAMISU NUTELLA ET SPÉCULOOS",
-          "price": 9,
+          "price": 10,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1103,7 +944,7 @@
         {
           "id": "zenchef-1454457-tarte-fine-aux-pommes",
           "name": "TARTE FINE AUX POMMES",
-          "price": 8,
+          "price": 9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",

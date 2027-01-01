@@ -3,33 +3,6 @@
   "restaurantId": "wild-the-moon-amelot",
   "categories": [
     {
-      "category": "Offert dès 35 € d'achat",
-      "dishes": [
-        {
-          "id": "wild-bam-shot",
-          "name": "Bam Shot",
-          "description": "Citron, curcuma, gingembre, huile de lin, poivre noir. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
-          "price": 4.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        }
-      ]
-    },
-    {
       "category": "Salades & Savory",
       "dishes": [
         {
@@ -104,6 +77,50 @@
       "category": "Toasted",
       "dishes": [
         {
+          "id": "wild-avocado-toast-pain-avec-gluten",
+          "name": "Avocado Toast (pain avec gluten)",
+          "description": "Pain aux graines, avocat, roquette, pickles, graines de chanvre et courge, sauce cajou",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-avocado-toast-pain-sans-gluten",
+          "name": "Avocado Toast (pain sans gluten)",
+          "description": "Pain aux graines, avocat, roquette, pickles, graines de chanvre et courge, sauce cajou",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
           "id": "wild-grilled-cheezy-pain-avec-gluten",
           "name": "Grilled Cheezy (pain avec gluten)",
           "description": "Pain aux graines, vegan cheddar, salade, sauce wild",
@@ -174,28 +191,6 @@
           "name": "Pastrami (pain sans gluten)",
           "description": "Pain aux graines, pastrami, tomate, salade, pickles, sauce wild",
           "price": 12,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-nuggets",
-          "name": "Nuggets",
-          "description": "6 nuggets végétaux, sauce wild",
-          "price": 7.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "unknown",
@@ -501,28 +496,6 @@
           "id": "wild-keep-it-clean",
           "name": "Keep it Clean",
           "description": "Céleri, concombre, gingembre, citron, persil",
-          "price": 8.2,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-better-than-botox",
-          "name": "Better than Botox",
-          "description": "Pomme, concombre, betterave, grenade, aloe vera. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 7.9,
           "allergens": {
             "gluten": "not_declared",
@@ -533,7 +506,7 @@
             "soja": "not_declared",
             "lait": "unknown",
             "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
+            "celeri": "present",
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
@@ -562,12 +535,78 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
+        },
+        {
+          "id": "wild-simply-green",
+          "name": "Simply Green",
+          "description": "Concombre, pomme, fenouil, kale, citron, spiruline. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 8.2,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-better-than-botox",
+          "name": "Better than Botox",
+          "description": "Pomme, concombre, betterave, grenade, aloe vera. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
         }
       ]
     },
     {
       "category": "Mylks",
       "dishes": [
+        {
+          "id": "wild-hollyweed",
+          "name": "Hollyweed",
+          "description": "Ashwagandha, lait de cajou, fleur d’oranger, vanille",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
         {
           "id": "wild-collagen-matcha-mylk",
           "name": "Collagen Matcha Mylk",
@@ -595,6 +634,28 @@
     {
       "category": "Superhero Shots",
       "dishes": [
+        {
+          "id": "wild-bam-shot",
+          "name": "Bam Shot",
+          "description": "Citron, curcuma, gingembre, huile de lin, poivre noir. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
         {
           "id": "wild-gut-shot",
           "name": "Gut Shot",
@@ -627,28 +688,6 @@
           "name": "Eau Pétillante",
           "description": "Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 4.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-black-lemonade",
-          "name": "Black lemonade",
-          "description": "Charbon actif, vinaigre de cidre, érable, eau filtrée. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
-          "price": 6.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",

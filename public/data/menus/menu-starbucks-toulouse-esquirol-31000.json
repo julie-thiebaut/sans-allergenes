@@ -227,6 +227,32 @@
       ]
     },
     {
+      "category": "Café Filtre",
+      "dishes": [
+        {
+          "id": "starbucks-cafe-filtre",
+          "name": "Café Filtre",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Café de torréfaction moyenne, doux, équilibré et riche en saveur."
+        }
+      ]
+    },
+    {
       "category": "Chocolats Chauds et Glacés",
       "dishes": [
         {
@@ -628,8 +654,29 @@
       "category": "Sandwiches",
       "dishes": [
         {
-          "id": "starbucks-toastie-jambon-fromage",
-          "name": "Toastie Jambon Fromage",
+          "id": "starbucks-sandwich-poulet-cheddar",
+          "name": "Sandwich Poulet & Cheddar",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          },
+          "description": "Pain spécial garni de cheddar et moutarde à l'américaine"
+        },
+        {
+          "id": "starbucks-sandwich-tomates-mozzarella",
+          "name": "Sandwich Tomates & Mozzarella",
           "allergens": {
             "gluten": "present",
             "crustaces": "may_contain",
@@ -646,7 +693,28 @@
             "lupin": "not_declared",
             "mollusques": "may_contain"
           },
-          "description": "Façon \"croque-monsieur\" gratiné au fromage, avec moutarde américaine et jambon"
+          "description": "Pain spécial garni de tomates séchées, mozzarella et huile d'olive au basilic"
+        },
+        {
+          "id": "starbucks-turkey-toastie",
+          "name": "Turkey Toastie",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "present",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          },
+          "description": "Façon \"croque-monsieur\" gratiné au fromage, avec béchamel, fromages et jambon de dinde"
         }
       ]
     },
@@ -746,12 +814,74 @@
             "mollusques": "not_declared"
           },
           "description": "Servi avec un nappage au choix"
+        },
+        {
+          "id": "starbucks-birthday-cakepop",
+          "name": "Birthday Cakepop",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Cake vanille, biscuit, enrobage fraise et décor chocolate blanc"
+        },
+        {
+          "id": "starbucks-cookie-and-cream-cakepop",
+          "name": "Cookie And Cream Cakepop",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Cake vanille, biscuit \"cookie and cream\" enrobage chocolat blanc"
         }
       ]
     },
     {
       "category": "Cookies",
       "dishes": [
+        {
+          "id": "starbucks-cookie-pepites-cuit-sur-place",
+          "name": "Cookie pépites (cuit sur place)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "starbucks-cookie-chocolat-blanc-cuit-sur-place",
           "name": "Cookie chocolat blanc (cuit sur place)",
@@ -869,6 +999,32 @@
       ]
     },
     {
+      "category": "Yaourts & Fruits",
+      "dishes": [
+        {
+          "id": "starbucks-creamy-protein-pistachio",
+          "name": "Creamy Protein Pistachio",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Dessert lacté à la pistache riche en protéines"
+        }
+      ]
+    },
+    {
       "category": "Eau & Jus",
       "dishes": [
         {
@@ -918,27 +1074,6 @@
           "description": "Chocolat au lait"
         },
         {
-          "id": "starbucks-paille-chocolat-biscuit",
-          "name": "Paille chocolat biscuit",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Paille en biscuit"
-        },
-        {
           "id": "starbucks-mermaid-candy-50g",
           "name": "Mermaid candy 50g",
           "allergens": {
@@ -979,6 +1114,27 @@
             "mollusques": "not_declared"
           },
           "description": "Gaufres hollandaises au beurre fourrées de caramel onctueux"
+        },
+        {
+          "id": "starbucks-paille-chocolat-biscuit",
+          "name": "Paille chocolat biscuit",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Paille en biscuit"
         }
       ]
     }

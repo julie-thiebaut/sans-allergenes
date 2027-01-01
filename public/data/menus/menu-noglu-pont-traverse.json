@@ -6,6 +6,138 @@
       "category": "La boulangerie & la viennoiserie",
       "dishes": [
         {
+          "id": "noglu-galette-des-rois-vegan",
+          "name": "Galette des Rois vegan",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Galette croustillante au cœur fondant amande et pistache VEGAN Allergènes : fruits à coque, riz",
+          "price": 7.8
+        },
+        {
+          "id": "noglu-galette-des-rois",
+          "name": "Galette des Rois",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Galette croustillante, cœur gourmand à la frangipane. Sans Lactose Allergènes : œuf, amande, riz",
+          "price": 7
+        },
+        {
+          "id": "noglu-babka-chocolat-noir-et-cannelle",
+          "name": "Babka chocolat noir et cannelle",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Format individuel Sans Lactose. Allergène : œuf",
+          "price": 4.8
+        },
+        {
+          "id": "noglu-pain-sarrasin-et-fruits-secs",
+          "name": "Pain Sarrasin et fruits secs",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Amandes, raisins secs et noisette 500gr",
+          "price": 12.5
+        },
+        {
+          "id": "noglu-brioche-tressee-au-sucre-perle",
+          "name": "Brioche tressée au sucre perlé",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "350gr Sans Lactose. Allergène : œuf",
+          "price": 8
+        },
+        {
+          "id": "noglu-brioche-aux-pralines-roses",
+          "name": "Brioche aux pralines roses",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Brioche aux pralines. Individuelle: 130 gr Grande: 500 gr Sans Lactose. Allergène : œuf",
+          "price": 4.9
+        },
+        {
           "id": "noglu-scone-feta-tomates-sechees",
           "name": "Scone feta & tomates séchées",
           "allergens": {
@@ -46,7 +178,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Pain de 500g",
+          "description": "Pain de 500g Sans lactose Allergènes : œuf, fruits à coque",
           "price": 12
         },
         {
@@ -58,7 +190,7 @@
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -90,7 +222,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Une viennoiserie gourmande et moelleuse, délicatement roulée avec une crème pâtissière et des pépites de chocolat noir.",
+          "description": "Une viennoiserie gourmande et moelleuse, délicatement roulée avec une crème pâtissière sans lactose et des pépites de chocolat noir.",
           "price": 6
         },
         {
@@ -241,6 +373,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
+          "description": "Produit vegan",
           "price": 4.5
         },
         {
@@ -424,6 +557,226 @@
       "category": "La pâtisserie",
       "dishes": [
         {
+          "id": "noglu-sable-aux-epices-de-noel",
+          "name": "Sablé aux épices de Noël",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Sablé de Noël à la cannelle Allergènes : amandes, œuf",
+          "price": 2.8
+        },
+        {
+          "id": "noglu-sable-nature-de-noel",
+          "name": "Sablé nature de Noël",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Sablé de Noël Allergènes : amandes, œuf",
+          "price": 2.5
+        },
+        {
+          "id": "noglu-buche-poire-vanille",
+          "name": "Bûche Poire Vanille",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit à la noisette, mousse légère à la vanille Bourbon et cœur fondant à la poire. Enrobé d'un glaçage poire et chocolat blanc. Vegan Allergènes : soja, noisette",
+          "price": 8
+        },
+        {
+          "id": "noglu-donut-de-noel",
+          "name": "Donut de Noël",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Donut de Noël saveurs pomme cannelle Sans lactose. Allergènes : oeuf, amande",
+          "price": 6
+        },
+        {
+          "id": "noglu-foret-noire-individuelle",
+          "name": "Forêt noire individuelle",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Génoise, cacao, crème fouettée, cerises amarena, sirop vanille, copeaux de chocolat noir Sans lactose Allergènes: œuf",
+          "price": 8.5
+        },
+        {
+          "id": "noglu-buche-pistache-coeur-fruits-rouges",
+          "name": "Bûche Pistache cœur fruits rouges",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit à la pistache, mousse vanille Bourbon et cœur fruits rouges, sous un glaçage fruits rouges et chocolat blanc. Sans lactose Allergènes : soja, amande, oeuf",
+          "price": 8
+        },
+        {
+          "id": "noglu-buche-coco-chocolat-noir",
+          "name": "Bûche coco chocolat noir",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit dacquoise moelleux à la noix de coco, cœur crémeux coco et ganache montée au chocolat noir et à la crème de coco. Le tout enrobé d'un glaçage chocolat noir. Sans lactose Allergènes : soja, amande",
+          "price": 39
+        },
+        {
+          "id": "noglu-layer-cake-mont-blanc-de-noel",
+          "name": "Layer cake Mont-Blanc de Noël",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Génoise à la vanille, crème de marron et crème vanille, éclats de marrons glacés et morceaux de meringue croquante. 8 parts Sans lactose Allergènes : oeuf",
+          "price": 64
+        },
+        {
+          "id": "noglu-tartelette-noix-de-pecan",
+          "name": "Tartelette noix de pécan",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une crème d'amande sublimée de pécan sur une pâte sablée croustillante.",
+          "price": 8
+        },
+        {
+          "id": "noglu-tartelette-au-chocolat-et-praline-noisette",
+          "name": "Tartelette au chocolat et praliné noisette",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une ganache au chocolat noir sur une pâte sablée croustillante avec un cœur praliné noisette. Sans lactose",
+          "price": 8
+        },
+        {
           "id": "noglu-roule-canelle",
           "name": "Roulé Canelle",
           "allergens": {
@@ -465,7 +818,7 @@
             "mollusques": "not_declared"
           },
           "description": "Donut au nappage chocolat et caramel.",
-          "price": 5
+          "price": 6
         },
         {
           "id": "noglu-donut-au-matcha",
@@ -487,7 +840,7 @@
             "mollusques": "not_declared"
           },
           "description": "Donut nappage au matcha. Photo non contractuelle",
-          "price": 5.5
+          "price": 6
         },
         {
           "id": "noglu-tartelette-framboise",
@@ -499,7 +852,7 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -508,8 +861,8 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Fond d'amande onctueux, crème pâtissière légère et framboises entières",
-          "price": 7.2
+          "description": "Fond d'amande onctueux, crème pâtissière légère sans lactose et framboises entières",
+          "price": 8
         },
         {
           "id": "noglu-cannele",
@@ -586,7 +939,7 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -595,8 +948,8 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Une crème au citron et citron confit sur une pâte sablée croustillante.",
-          "price": 7.2
+          "description": "Une crème sans lactose au citron et citron confit sur une pâte sablée croustillante.",
+          "price": 8
         },
         {
           "id": "noglu-macaron",
@@ -628,7 +981,7 @@
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "present",
             "celeri": "not_declared",
@@ -639,7 +992,7 @@
             "mollusques": "not_declared"
           },
           "description": "Une pâte à choux croustillante accompagnée d'une onctueuse crème à la pistache.",
-          "price": 7.8
+          "price": 8
         },
         {
           "id": "noglu-eclair-au-cafe",
@@ -650,7 +1003,7 @@
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -661,7 +1014,7 @@
             "mollusques": "not_declared"
           },
           "description": "Une pâte à choux croustillante accompagnée d'une onctueuse crème au café.",
-          "price": 7.8
+          "price": 8
         },
         {
           "id": "noglu-eclair-a-la-vanille",
@@ -672,7 +1025,7 @@
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -683,7 +1036,7 @@
             "mollusques": "not_declared"
           },
           "description": "Une pâte à choux croustillante accompagnée d'une onctueuse crème à la vanille.",
-          "price": 7.8
+          "price": 8
         },
         {
           "id": "noglu-donut-au-sucre",
@@ -704,8 +1057,8 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Donut au sucre.",
-          "price": 5
+          "description": "Donut au sucre, sans lactose!",
+          "price": 5.5
         },
         {
           "id": "noglu-scone-aux-myrtilles",
@@ -796,8 +1149,8 @@
           "price": 2
         },
         {
-          "id": "noglu-donut-nappage-sucre-blanc",
-          "name": "Donut nappage sucre blanc",
+          "id": "noglu-donut-vanille",
+          "name": "Donut vanille",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -814,8 +1167,8 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Donut au nappage au sucre blanc et chocolat.",
-          "price": 5
+          "description": "Donut à la vanille, nappage au sucre blanc et chocolat.",
+          "price": 6
         },
         {
           "id": "noglu-moelleux-vegan-chocolat-pistache",
@@ -870,7 +1223,7 @@
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -881,7 +1234,7 @@
             "mollusques": "not_declared"
           },
           "description": "Une pâte à chou croustillante accompagnée d'une onctueuse crème au chocolat noir.",
-          "price": 7.8
+          "price": 8
         },
         {
           "id": "noglu-cheesecake",
@@ -1446,72 +1799,6 @@
           },
           "description": "Venez découvrir notre pizza burata sur une pâte sans gluten légère et croustillante au Pont Traversé, 5 rue Antoine Vollon, 75012 Paris. On y retrouve l'essentiel : une sauce tomate savoureuse, de la burrata, de la roque",
           "price": 18
-        },
-        {
-          "id": "noglu-pepperoni",
-          "name": "Pepperoni",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Venez découvrir notre pizza Pepperoni au Pont Traversé, 5 rue Antoine Vollon, 75012 Paris. Sur notre pâte sans gluten, nous marions une sauce tomate savoureuse, de la mozzarella fior di latte fondante, du pepperoni de qu",
-          "price": 16.5
-        },
-        {
-          "id": "noglu-giardino",
-          "name": "Giardino",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Venez découvrir notre pizza entièrement vegan au Pont Traversé, 5 rue Antoine Vollon 75012 Paris. Sur notre pâte sans gluten, nous marions une sauce tomate maison, de la mozzarella vegan fondante, des artichauts, des cha",
-          "price": 17
-        },
-        {
-          "id": "noglu-margherita",
-          "name": "Margherita",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Venez découvrir notre Margherita classique sur une pâte sans gluten légère et croustillante au Pont Traversé, 5 rue Antoine Vollon, 75012 Paris. On y retrouve l'essentiel : une sauce tomate savoureuse, de la mozzarella f",
-          "price": 15
         }
       ]
     },

@@ -92,14 +92,15 @@
         {
           "id": "la-petite-ferme-boeuf-saute-au-basilic-thai",
           "name": "Bœuf sauté au basilic thaï",
-          "description": "Bœuf haché, haricots verts, épinards, shiitakés, tomates, riz, huile de sésame, soja.",
+          "description": "Bœuf effiloché, épinards, carottes, champignons bruns, sauce tomate aux épices douces, riz basmati, huile de sésame.",
+          "price": 12.5,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -114,6 +115,7 @@
           "id": "la-petite-ferme-croziflette-au-morbier",
           "name": "Croziflette au morbier",
           "description": "Crozets de Savoie, morbier, lardons, crème, oignons.",
+          "price": 12,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -156,6 +158,7 @@
           "id": "la-petite-ferme-saucisse-puree",
           "name": "Saucisse purée",
           "description": "Saucisse à l'ail des ours, purée et jus au thym.",
+          "price": 10.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -176,7 +179,8 @@
         {
           "id": "la-petite-ferme-blanquette-de-veau",
           "name": "Blanquette de veau",
-          "description": "Veau, carottes, champignons de Paris, riz, crème.",
+          "description": "Veau, carottes, champignons de Paris, riz, béchamel, crème, vin blanc cuit.",
+          "price": 11.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -197,7 +201,8 @@
         {
           "id": "la-petite-ferme-polpette-de-veau",
           "name": "Polpette de veau",
-          "description": "Boulettes de veau, linguine, sauce crémeuse aux champignons.",
+          "description": "Boulettes de veau, linguine, parmesan, sauce crémeuse aux champignons.",
+          "price": 12,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -300,12 +305,35 @@
           }
         },
         {
-          "id": "la-petite-ferme-gnocchis-tomate-piment-d-espelette-et-basilic",
-          "name": "Gnocchis tomate, piment d'Espelette et basilic",
+          "id": "la-petite-ferme-coquillettes-poulet-parmesan",
+          "name": "Coquillettes poulet parmesan",
+          "description": "Coquillettes, poulet, sauce crémeuse au parmesan, échalotes.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-petite-ferme-gnocchis-potimarron-et-pleurotes",
+          "name": "Gnocchis potimarron et pleurotes",
+          "description": "Courge butternut, potimarron, pleurotes, graines de courge.",
+          "price": 11.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -421,7 +449,8 @@
         {
           "id": "la-petite-ferme-peanut-chicken-bowl",
           "name": "Peanut chicken bowl",
-          "description": "Riz rouge de Camargue, épinards, poulet, pois chiches satay, coleslaw, sauce thaï aux cacahuètes.",
+          "description": "Riz rouge de Camargue, épinards, poulet, pois chiches satay, butternut, sauce thaï aux cacahuètes, coriandre.",
+          "price": 11.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

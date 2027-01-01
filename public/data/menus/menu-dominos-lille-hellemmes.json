@@ -661,6 +661,28 @@
       "category": "Slizzas",
       "dishes": [
         {
+          "id": "dominos-eslbh",
+          "name": "Box Cheese & Meat",
+          "price": 13,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Box contenant 3 slizzas: Spéciale Bolo, 3 fromages et Cheesy Garlic"
+        },
+        {
           "id": "dominos-eslbm",
           "name": "Box Full Meat",
           "price": 13,

@@ -112,28 +112,6 @@
           }
         },
         {
-          "id": "tabac-de-la-muette-gros-escargots-de-bourgogne-au-beurre-d-ail",
-          "name": "Gros escargots de Bourgogne au beurre d'ail",
-          "description": "Les 6 : 12,50 € ; les 12 : 25 €.",
-          "price": 12.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        },
-        {
           "id": "tabac-de-la-muette-assiette-de-rosette",
           "name": "Assiette de rosette",
           "price": 13.5,
@@ -192,27 +170,6 @@
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "tabac-de-la-muette-oeufs-mollets-aux-champignons-et-noisettes",
-          "name": "Œufs mollets aux champignons et noisettes",
-          "price": 11.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -446,56 +403,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
-        },
-        {
-          "id": "tabac-de-la-muette-roti-de-veau-aux-olives",
-          "name": "Rôti de veau aux olives",
-          "description": "Linguines et champignons.",
-          "price": 19.8,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
         }
       ]
     },
     {
       "category": "Poisson et végétarien",
       "dishes": [
-        {
-          "id": "tabac-de-la-muette-dos-de-lieu-noir",
-          "name": "Dos de lieu noir",
-          "description": "Crumble de chorizo au parmesan, légumes de saison.",
-          "price": 19.8,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "tabac-de-la-muette-veggie-burger",
           "name": "Veggie burger",
@@ -513,31 +426,6 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "tabac-de-la-muette-quiche-aux-legumes-et-mozzarella",
-          "name": "Quiche aux légumes et mozzarella",
-          "description": "Salade verte.",
-          "price": 16.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1188,27 +1076,6 @@
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "tabac-de-la-muette-fromage-blanc-au-coulis-de-fruits-rouges",
-          "name": "Fromage blanc au coulis de fruits rouges",
-          "price": 9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",

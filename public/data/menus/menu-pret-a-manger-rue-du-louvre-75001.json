@@ -3,8 +3,874 @@
   "restaurantId": "pret-a-manger-rue-du-louvre-75001",
   "categories": [
     {
+      "category": "Nos favoris de Noël",
+      "dishes": [
+        {
+          "id": "pret-sandwich-de-noel-brie-cranberry",
+          "name": "Sandwich de Noël Brie & Cranberry",
+          "description": "Un pain aux céréales moelleux garni de tranches de Brie fondantes, de sauce Cranberry acidulée, de pousses d'épinards frais et d'oignons croustillants. Le plateau de fromages du réveillon de Noël, revisité en sandwich.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toasted-marshmallow-latte",
+          "name": "Toasted Marshmallow Latte",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop de Marshmallow grillé servi avec une délicieuse crème fouettée. Absolument irrésistible ! Une édition (très très) limitée de Noël. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toasted-marshmallow-latte-glace",
+          "name": "Toasted Marshmallow Latte Glacé",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop de Marshmallow grillé servi avec une délicieuse crème fouettée, en version glacée. Une édition (très très) limitée de Noël. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toasted-marshmallow-lait-chocolate",
+          "name": "Toasted Marshmallow Lait Chocolaté",
+          "description": "Un lait bio chaud mélangé avec une poudre de chocolat de haute qualité, délicatement parfumé au sirop de marshmallow toasté et couronné d’une crème fouettée aérienne saupoudrée d'une légère touche de chocolat. Une recette ultra-gourmande, réconfortante et résolument festive. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toasted-marshmallow-lait-chocolate-glace",
+          "name": "Toasted Marshmallow Lait Chocolaté Glacé",
+          "description": "Un lait bio froid mélangé avec une poudre de chocolat de haute qualité, délicatement parfumé au sirop de marshmallow toasté et couronné d’une crème fouettée aérienne saupoudrée d'une légère touche de chocolat, servi glacé. Une recette ultra-gourmande, réconfortante et résolument festive. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-gingerbread-latte",
+          "name": "Gingerbread Latte",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop saveur pain d'épices servi avec une crème fouettée saupoudrée de cannelle. Une édition (très très) limitée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-gingerbread-latte-glace",
+          "name": "Gingerbread Latte Glacé",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop saveur pain d'épices et servi avec une crème fouettée saupoudrée de cannelle. Une édition (très très) limitée, en version glacée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Baguettes",
+      "dishes": [
+        {
+          "id": "pret-baguette-new-yorker",
+          "name": "Baguette New-Yorker",
+          "description": "Dans une baguette aux graines, des tranches de pastrami de bœuf et de cornichons gherkins, avec une savoureuse sauce mayonnaise moutardée et des pousses d'épinard.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-baguette-jambon-beurre",
+          "name": "Baguette Jambon-Beurre",
+          "description": "Une baguette tartinée de beurre garnie de généreuses tranches de jambon cuit supérieur et de petits cornichons croquants. Notre incontournable.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-baguette-avocat-concasse-d-olives-noires-de-kalamata-pignons",
+          "name": "Baguette Avocat, Concassé d'olives noires de Kalamata & Pignons de pin",
+          "description": "Une baguette aux graines garnie d'avocat, concassé d'olives noires de Kalamata, tomates séchées, et feuilles de roquette, avec des pignons de pin et des feuilles de basilic frais, le tout signé d'un trait de jus de citron.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-losange-saumon-fume-fromage-frais",
+          "name": "Losange Saumon fumé & Fromage frais",
+          "description": "Un pain losange cuit sur place garni de tranches de saumon fumé et de concombre sur du fromage frais, relevé de jus de citron et d'une pointe de seasoning.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-losange-breakfast-oeuf-avocat",
+          "name": "Losange Breakfast Œuf & Avocat",
+          "description": "Un pain losange garni d'œuf dur préparé avec un mélange moutarde-mayonnaise, d'avocat et d'une pointe de citron.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-losange-jambon-fromage",
+          "name": "Losange Jambon & Fromage",
+          "description": "Dans un pain losange beurré, du jambon cuit supérieur et du fromage danois havarti avec des cornichons croquants.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Sandwichs",
+      "dishes": [
+        {
+          "id": "pret-sandwich-spicy-tuna",
+          "name": "Sandwich Spicy Tuna",
+          "description": "Dans un pain aux céréales, un mélange de thon et sauce Chipotle tel une tartinade, avec des pickes de chou rouge, du fromage frais, des pousses d'épinard, des carottes râpées, des oignons frits et d'une pincée de sel aux épices chili.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-super-club",
+          "name": "Sandwich Super Club",
+          "description": "Notre sandwich culte aux tomates, filets de poulet, tranches de bacon et mayonnaise sur un mélange de salades.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-saumon-fume",
+          "name": "Sandwich Saumon fumé",
+          "description": "De belles tranches de saumon fumé relevées de jus de citron, dans un pain aux céréales beurré. (Peut contenir des arêtes)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-super-club-slim-pret",
+          "name": "Super Club Slim Pret",
+          "description": "Notre sandwich culte aux tomates, filets de poulet, tranches de bacon et mayonnaise sur un mélange de salades.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Wraps, Pita & Pinsa",
+      "dishes": [
+        {
+          "id": "pret-wrap-avocat-pignons-toastes",
+          "name": "Wrap Avocat & Pignons Toastés",
+          "description": "Un wrap végétarien aux tranches d'avocat, tomates, concombres, jeunes pousses d'épinard, copeaux de fromage italien, pignons et basilic frais agrementés d'une sauce au fromage blanc.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-wrap-poulet-caesar",
+          "name": "Wrap Poulet Caesar",
+          "description": "Un wrap au poulet et sauce caesar, garni de tomates, concombres, jeunes pousses d'épinard et fromage italien, relevé d'un trait de jus de citron. Disponible dans une sélection de Pret A Manger.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Salades",
+      "dishes": [
+        {
+          "id": "pret-bowl-avocat-mozza-poivrons-pignons-de-pin",
+          "name": "Bowl Avocat, Mozza, Poivrons & Pignons de pin",
+          "description": "Une salade garnie de tranches d'avocat assaisonné de jus de citron, de mozzarella, de feuilles de salade, de tomates cerises, de poivrons marinés et de pignons de pin, servi avec une sauce vinaigrette balsamique.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-bowl-filet-de-saumon-riz-noir-sauce-soja-et-gingembre",
+          "name": "Bowl filet de Saumon, Riz Noir & Sauce Soja et Gingembre",
+          "description": "Un filet de saumon cuit basse température servi sur une base de feuilles de salade et carottes râpées avec du riz noir vinaigré, de l'avocat, du chou rouge façon pickles, des edamames, un quartier de citron vert, un filet de jus de citron et du persil, servi avec une sauce au soja & gingembre.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-bowl-falafel-mezze-quinoa",
+          "name": "Bowl Falafel Mezze & Quinoa",
+          "description": "Houmous, mélange gourmand de quinoa et lentilles, falafels de patate douce, concombres, chou pickle et persil frais sur une base de salades et de carottes râpées. Vinaigrette balsamique.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-petit-pot-lentilles-saumon-fume",
+          "name": "Petit Pot Lentilles & Saumon fumé",
+          "description": "Une tranche de saumon fumé, un œuf poché plein air et de la roquette servis sur un mélange de lentilles et de petits pois assaisonné d'une vinaigrette moutardée.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-petit-pot-lentilles-oeufs-poches",
+          "name": "Petit Pot Lentilles & Œufs pochés",
+          "description": "Une petite salade de lentilles et de petits pois à la vinaigrette moutardée, servie avec deux œufs pochés plein air.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-petit-pot-avocat-riz-noir-ecrevisses",
+          "name": "Petit Pot Avocat, Riz noir & Écrevisses",
+          "description": "Écrasé d'avocat citronné, riz noir vinaigré, concombre frais et écrevisses sauvages, simplement relevés d'un quartier de citron vert et de brins d'aneth.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Recettes chaudes",
+      "dishes": [
+        {
+          "id": "pret-breakfast-pain-brioche-omelette-bacon",
+          "name": "Breakfast Pain brioché Omelette & Bacon",
+          "description": "Un pain brioché garni d'une omelette et de bacon, mais aussi du fromage havarti pour encore plus de gourmandise. Servi chaud pour bien commencer la journée.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-breakfast-pain-brioche-omelette-fromage",
+          "name": "Breakfast Pain Brioché Omelette & Fromage",
+          "description": "Une omelette et du fromage italien lovés dans un moelleux pain brioché. Une recette chaude pour un petit déjeuner végétarien.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-porridge-pret",
+          "name": "Porridge Pret",
+          "description": "La recette authentique du porridge avec des flocons d'avoine et du lait. Crémeux et délicieux. Servi avec un nappage miel ou cannelle au choix.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toastie-jambon-fromage-moutarde",
+          "name": "Toastie Jambon, Fromage & Moutarde",
+          "description": "Tranches de jambon cuit supérieur et de cheddar affiné relevées d'une pointe de mayonnaise moutardée pour un sandwich grillé moelleux à l'intérieur et croustillant à l'extérieur. Toasté minute au comptoir.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-toastie-poulet-chutney-d-oignons",
+          "name": "Sandwich Toastie Poulet & Chutney d'oignons",
+          "description": "Notre sandwich grillé aux filets de poulet, tranches de cheddar affiné et chutney d’oignon au vinaigre balsamique. Toasté minute au comptoir.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-tarte-patate-douce-comte-butternut-noisettes",
+          "name": "Tarte Patate douce, Comté, Butternut & Noisettes",
+          "description": "Une tarte chaude aux patates douces, comté AOP, butternut, avec des poireaux fondants et des éclats de noisettes.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-quiche-lorraine",
+          "name": "Quiche lorraine",
+          "description": "Œufs plein air, poitrine fumée, emmental râpé, crème fraîche et pointe de muscade sur une délicieuse pâte avec de la semoule de maïs.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-tarti-pret",
+          "name": "Tarti'Pret",
+          "description": "La tartiflette selon Pret, des pommes de terre fondantes généreusement nappées d’une crème onctueuse, mêlées à des oignons et des lardons fumés, le tout gratiné au fromage à tartiflette coulant pour une recette ultra réconfortante.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
       "category": "Desserts",
       "dishes": [
+        {
+          "id": "pret-duo-d-agrumes",
+          "name": "Duo d'Agrumes",
+          "description": "Notre duo d'agrumes se compose de segments d'orange et de pamplemousse acidulés, prêts à déguster.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-dessert-facon-tarte-au-citron-meringuee",
+          "name": "Dessert façon Tarte au Citron Meringuée",
+          "description": "Toute la gourmandise d'une tarte au citron meringuée dans un petit pot : crème au citron, lemon curd acidulé, meringue à l'italienne onctueuse et biscuit sablé croustillant au gingembre. Un grand classique de la pâtisserie française, réinventé avec gourmandise.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-petit-pot-facon-banoffee",
+          "name": "Petit Pot façon Banoffee",
+          "description": "Un petit pot façon Banoffee avec un crumble gourmand, une sauce caramel régréssive, du mascarpone à la vanille Bourbon, des rondelles de bananes, le tout saupoudré de cacao… Simple et totalement addictif !",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-fromage-blanc-0-pomme-cannelle-crumble",
+          "name": "Fromage blanc 0%, Pomme-Cannelle & Crumble",
+          "description": "Fromage blanc 0%, compote de pommes à la cannelle et crumble gourmand.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-petit-pot-fromage-blanc-0-creme-de-marron",
+          "name": "Petit Pot Fromage Blanc 0% & Crème de Marron",
+          "description": "Fromage blanc 0 % avec de la crème de marron.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "pret-tiramisu",
           "name": "Tiramisu",
@@ -20,6 +886,153 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-petit-pot-coco-chia-passion",
+          "name": "Petit pot Coco Chia Passion",
+          "description": "Dessert coco, jus de pomme et graines de chia sur une délicieuse préparation fruitée au fruit de la passion.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-riz-au-lait",
+          "name": "Riz au Lait",
+          "description": "Gourmand et réconfortant, un dessert au parfum d'enfance.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-fromage-blanc-0-miel-granola",
+          "name": "Fromage Blanc 0 % Miel & Granola",
+          "description": "Fromage blanc 0 % au miel et granola.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-coco-myrtille-bowl",
+          "name": "Coco & Myrtille Bowl",
+          "description": "Sur un délicieux dessert coco, notre granola gourmand servi avec des copeaux de noix de coco séchés, des tranches de banane et des myrtilles fraîches.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-fromage-blanc-0-fruits-rouges-granola",
+          "name": "Fromage Blanc 0 %, Fruits Rouges & Granola",
+          "description": "Une généreuse portion de fromage blanc 0 % accompagnée d'une préparation fruitée aux cinq fruits rouges et de notre granola gourmand.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sunshine-bowl",
+          "name": "Sunshine Bowl",
+          "description": "Notre granola servi sur une purée mangue-banane avec des tranches de banane et des copeaux de noix de coco.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -107,6 +1120,391 @@
     {
       "category": "Pains, Pâtisseries & Snacks",
       "dishes": [
+        {
+          "id": "pret-petit-pain-au-ble-orge-maltee-seigle-beurre",
+          "name": "Petit pain au blé, orge maltée, seigle & beurre",
+          "description": "Un petit pain rond au blé, orge maltée et seigle, servi avec un morceau de beurre.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-part-de-cake-citron-pavot",
+          "name": "Part de Cake Citron-Pavot",
+          "description": "Un cake moelleux au subtil parfum de citron jaune associé au croquant des graines de pavot, de zestes de citron décoré d'un trait de chocolat blanc parfait à la part pour le dessert ou le goûter.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-muffin-coeur-fondant-choco-noisette",
+          "name": "Muffin cœur fondant choco-noisette",
+          "description": "Un muffin au cœur fondant choco-noisette.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-muffin-aux-myrtilles",
+          "name": "Muffin aux Myrtilles",
+          "description": "Un muffin à la myrtille, toppé d’un crumble gourmand.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-carrot-cake",
+          "name": "Carrot Cake",
+          "description": "Une part de gâteau à la carotte préparé avec des œufs plein air, avec des morceaux de noix, des raisins secs et parfumé aux zestes d’agrumes, avec un glaçage gourmand au cream cheese toppé d’éclats de pistaches croquants.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-cookie-eclats-chocolat-noir-et-pointe-de-sel",
+          "name": "Cookie éclats chocolat noir et pointe de sel",
+          "description": "Un cookie vegan extra-fondant aux éclats de chocolat noir réhaussée d'une pointe de sel de Camargue. Cuit sur place.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-cookie-double-choco",
+          "name": "Cookie Double Choco",
+          "description": "Un généreux cookie aux éclats de chocolat blanc et au lait, pâte gourmande au chocolat noir. Cuit sur place.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-cookie-caramel-beurre-sale-pecan",
+          "name": "Cookie Caramel beurre salé & Pécan",
+          "description": "Un grand cookie moelleux aux éclats de noix de pécan et inclusions de caramel au beurre salé. Cuit sur place.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pastel-de-nata",
+          "name": "Pastel de Nata",
+          "description": "Une petite douceur traditionnelle de la cuisine portugaise, à la crème aux œufs plein air.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pain-aux-raisins",
+          "name": "Pain aux raisins",
+          "description": "Un pain aux raisins cuit sur place et digne des meilleures pâtisseries.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pain-au-chocolat",
+          "name": "Pain au chocolat",
+          "description": "Un pain au chocolat cuit sur place à la perfection et digne des meilleures boulangeries.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-croissant-au-beurre",
+          "name": "Croissant au beurre",
+          "description": "Notre croissant au beurre est cuit sur place.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-croissant-aux-amandes",
+          "name": "Croissant aux Amandes",
+          "description": "Un croissant saupoudré d'amandes effilées.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-croissant-au-chocolat",
+          "name": "Croissant au chocolat",
+          "description": "Notre recette de croissant au chocolat a été élaborée par une équipe de chefs pâtissiers de génie en France avec de la farine française, du bon beurre et le meilleur cacao du monde. Parfaitement feuilletés, ils sont cuits à la perfection dans nos restaurants.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-roule-a-la-cannelle",
+          "name": "Roulé à la cannelle",
+          "description": "Une viennoiserie préparée avec une pâte feuilletée généreusement garnie de beurre parfumé à la cannelle et saupoudrée de sucre roux.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-canele-de-bordeaux",
+          "name": "Canelé de Bordeaux",
+          "description": "Notre canelé est une spécialité du Bordelais. Un délicieux petit gâteau aromatisé au rhum et à la vanille.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "pret-barre-pop-corn",
           "name": "Barre Pop-Corn",
@@ -1247,31 +2645,6 @@
           }
         },
         {
-          "id": "pret-easy-greens",
-          "name": "Easy Greens",
-          "description": "Jus vert pressé à froid.",
-          "tags": [
-            "vegetarien",
-            "vegan"
-          ],
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "pret-smoothie-ananas-coco",
           "name": "Smoothie Ananas Coco",
           "description": "Découvrez notre smoothie à la purée d'ananas et au lait de noix de coco. Un aller simple pour les tropiques. (250 ml)",
@@ -1300,6 +2673,10 @@
           "id": "pret-smoothie-fruits-rouges",
           "name": "Smoothie Fruits Rouges",
           "description": "Notre smoothie gourmand à la fraise, à la myrtille et à la framboise. (250 ml)",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1342,6 +2719,10 @@
           "id": "pret-jus-orange-fraise",
           "name": "Jus Orange & Fraise",
           "description": "Un mélange gourmand orange-fraise. (250 ml)",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1363,27 +2744,6 @@
           "id": "pret-jus-d-orange",
           "name": "Jus d'orange",
           "description": "Pur jus d'orange. (250 ml)",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-jus-carotte-orange-gingembre",
-          "name": "Jus Carotte, Orange & Gingembre",
-          "description": "250ml de jus de carotte réveillé par des notes de gingembre dans une nouvelle recette améliorée. Stabilisé à froid par haute pression pour préserver toutes les qualités des fruits !",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1632,6 +2992,31 @@
           "id": "pret-eau-minerale-naturelle-gazeuse-pret",
           "name": "Eau minérale naturelle gazeuse Pret",
           "description": "Eau minérale naturelle gazeuse avec adjonction de gaz carbonique (500 ml) Source de Pédourès",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-easy-greens",
+          "name": "Easy Greens",
+          "description": "Jus vert pressé à froid.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

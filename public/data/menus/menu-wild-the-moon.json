@@ -92,28 +92,6 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
-        },
-        {
-          "id": "wild-chia-pudding",
-          "name": "Chia Pudding",
-          "description": "Lait de coco, graines de chia, fruits frais",
-          "price": 8.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
         }
       ]
     },
@@ -356,50 +334,6 @@
           }
         },
         {
-          "id": "wild-b-l-t-pain-avec-gluten",
-          "name": "B.L.T (pain avec gluten)",
-          "description": "Pain aux graines, avocat, bacon, tomate, salade, pickles, sauce wild",
-          "price": 12,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-b-l-t-pain-sans-gluten",
-          "name": "B.L.T (pain sans gluten)",
-          "description": "Pain aux graines, avocat, bacon, tomate, salade, pickles, sauce wild",
-          "price": 12,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
           "id": "wild-grilled-cheezy-pain-avec-gluten",
           "name": "Grilled Cheezy (pain avec gluten)",
           "description": "Pain aux graines, vegan cheddar, salade, sauce wild",
@@ -466,28 +400,6 @@
             "moutarde": "present",
             "sesame": "not_declared",
             "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-falafel-protein",
-          "name": "Falafel Protein",
-          "description": "Falafels, quinoa, houmous, beans n’tomatoes, avocat, coriandre, pickles d’oignons, graines de courge",
-          "price": 14.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
@@ -564,32 +476,10 @@
           }
         },
         {
-          "id": "wild-greek-tomato-muffin",
-          "name": "Greek Tomato Muffin",
-          "description": "Feta vegan, tomate, épinard, flocon d’avoine, basilic, menthe, moutarde, graines de chia et tournesol",
-          "price": 5.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
           "id": "wild-wild-bounty",
           "name": "Wild Bounty",
           "description": "Lait de coco, noix de coco râpée, chocolat noir, amande, vanille",
-          "price": 4.5,
+          "price": 3.2,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",
@@ -828,48 +718,6 @@
           }
         },
         {
-          "id": "wild-matcha-pistache-lait-d-amande",
-          "name": "Matcha Pistache (lait d'amande)",
-          "price": 8.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-matcha-pistache-lait-d-avoine-ou-de-coco",
-          "name": "Matcha Pistache (lait d'avoine ou de coco)",
-          "price": 8.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
           "id": "wild-coffee-latte-lait-d-amande",
           "name": "Coffee Latte (lait d'amande)",
           "price": 6.5,
@@ -939,28 +787,6 @@
           "name": "Espresso",
           "description": "Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 3,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-wild-herbal-teas",
-          "name": "Wild Herbal Teas",
-          "description": "Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
-          "price": 4.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",
@@ -1359,7 +1185,7 @@
           "id": "wild-keep-it-clean",
           "name": "Keep it Clean",
           "description": "Céleri, concombre, gingembre, citron, persil",
-          "price": 8.2,
+          "price": 7.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",
@@ -1403,7 +1229,7 @@
           "id": "wild-simply-green",
           "name": "Simply Green",
           "description": "Concombre, pomme, fenouil, kale, citron, spiruline. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
-          "price": 7.9,
+          "price": 8.2,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",

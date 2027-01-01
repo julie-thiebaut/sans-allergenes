@@ -30,6 +30,30 @@
           }
         },
         {
+          "id": "pret-fusilloni-sauce-a-la-truffe-aromatisee",
+          "name": "Fusilloni & sauce à la truffe aromatisée",
+          "description": "Des pâtes fusilloni servies chaudes sublimées par une sauce gourmande à la truffe d'été (Tuber Aestivum) 2% aromatisée et du persil frais, tout simplement addictives.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "pret-fusilloni-sauce-bolognaise",
           "name": "Fusilloni Sauce Bolognaise",
           "description": "Des pâtes fusilloni accompagnées d'une délicieuse sauce bolognaise au bœuf mijoté au vin rouge et carottes servies avec des copeaux de fromage italien.",
@@ -160,31 +184,6 @@
     {
       "category": "Soupes",
       "dishes": [
-        {
-          "id": "pret-soupe-vegan-lentilles-masala",
-          "name": "Soupe Vegan Lentilles Masala",
-          "description": "Inspirée de la cuisine indienne, une soupe masala préparée avec des lentilles rouges et vertes fondantes mijotées avec des tomates, des carottes, pommes de terre, épinards et des épices de garam masala et de cumin, le tout relevé d’herbes aromatiques, d’ail et d’une touche subtile de curcuma et de piment",
-          "tags": [
-            "vegetarien",
-            "vegan"
-          ],
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "pret-soupe-facon-bouillon-japonais-au-poulet",
           "name": "Soupe façon Bouillon Japonais au Poulet",
@@ -614,9 +613,6 @@
           "id": "pret-breakfast-pain-brioche-omelette-fromage",
           "name": "Breakfast Pain Brioché Omelette & Fromage",
           "description": "Une omelette et du fromage italien lovés dans un moelleux pain brioché. Une recette chaude pour un petit déjeuner végétarien.",
-          "tags": [
-            "vegetarien"
-          ],
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -659,8 +655,12 @@
           "id": "pret-coco-myrtille-bowl",
           "name": "Coco & Myrtille Bowl",
           "description": "Sur un délicieux dessert coco, notre granola gourmand servi avec des copeaux de noix de coco séchés, des tranches de banane et des myrtilles fraîches.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -680,8 +680,11 @@
           "id": "pret-fromage-blanc-0-miel-granola",
           "name": "Fromage Blanc 0 % Miel & Granola",
           "description": "Fromage blanc 0 % au miel et granola.",
+          "tags": [
+            "vegetarien"
+          ],
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -701,8 +704,11 @@
           "id": "pret-fromage-blanc-0-fruits-rouges-granola",
           "name": "Fromage Blanc 0 %, Fruits Rouges & Granola",
           "description": "Une généreuse portion de fromage blanc 0 % accompagnée d'une préparation fruitée aux cinq fruits rouges et de notre granola gourmand.",
+          "tags": [
+            "vegetarien"
+          ],
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -854,27 +860,6 @@
           }
         },
         {
-          "id": "pret-petit-pot-tropical-coco",
-          "name": "Petit Pot Tropical Coco",
-          "description": "Sur un délicieux dessert Coco, une purée Sunshine mangue-banane avec un granola gourmand et des copeaux de noix de coco séchée en topping.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "pret-petit-pot-facon-banoffee",
           "name": "Petit Pot façon Banoffee",
           "description": "Un petit pot façon Banoffee avec un crumble gourmand, une sauce caramel régréssive, du mascarpone à la vanille Bourbon, des rondelles de bananes, le tout saupoudré de cacao… Simple et totalement addictif !",
@@ -926,8 +911,12 @@
           "id": "pret-sunshine-bowl",
           "name": "Sunshine Bowl",
           "description": "Notre granola servi sur une purée mangue-banane avec des tranches de banane et des copeaux de noix de coco.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -946,12 +935,54 @@
       ]
     },
     {
-      "category": "Nos favoris de l'automne 🍂🎃",
+      "category": "Nos favoris de Noël ✨​",
       "dishes": [
         {
-          "id": "pret-brioche-perdue-pomme-creme-de-marron",
-          "name": "Brioche Perdue Pomme & Crème de Marron",
-          "description": "Pain brioché doré et fondant, garni de compote pomme-cannelle et d’une crème de marron onctueuse, le tout saupoudré de sucre glace. Une recette gourmande, servie chaude pour un goûter tout en douceur.",
+          "id": "pret-toasted-marshmallow-latte-glace",
+          "name": "Toasted Marshmallow Latte Glacé",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop de Marshmallow grillé servi avec une délicieuse crème fouettée, en version glacée. Une édition (très très) limitée de Noël. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toasted-marshmallow-latte",
+          "name": "Toasted Marshmallow Latte",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop de Marshmallow grillé servi avec une délicieuse crème fouettée. Absolument irrésistible ! Une édition (très très) limitée de Noël. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-dessert-facon-tarte-au-citron-meringuee",
+          "name": "Dessert façon Tarte au Citron Meringuée",
+          "description": "Toute la gourmandise d'une tarte au citron meringuée dans un petit pot : crème au citron, lemon curd acidulé, meringue à l'italienne onctueuse et biscuit sablé croustillant au gingembre. Un grand classique de la pâtisserie française, réinventé avec gourmandise.",
           "tags": [
             "vegetarien"
           ],
@@ -973,13 +1004,61 @@
           }
         },
         {
-          "id": "pret-hot-baguette-caesar-poulet-bacon",
-          "name": "Hot Baguette Caesar Poulet Bacon",
-          "description": "Une baguette aux graines nappée de sauce Caesar, généreusement garnie de poulet français, de bacon grillé, de fromage danois havarti, de copeaux de fromage italien et d’une touche de persil. Une recette chaude, gourmande et riche en saveurs pour le déjeuner.",
+          "id": "pret-part-de-cake-triple-chocolat-crunchy",
+          "name": "Part de Cake Triple Chocolat Crunchy",
+          "description": "Un cake moelleux au chocolat noir, avec des éclats de chocolat au lait et blanc caramelisé, décoré de corn-flakes croustillants sur un glaçage chocolat blanc onctueux. Parfait pour les choco-vores, à la part pour le dessert ou le goûter.",
+          "tags": [
+            "vegetarien"
+          ],
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-panettone-chocolat-caramel",
+          "name": "Panettone Chocolat & Caramel",
+          "description": "En édition limitée pour les fêtes, un panettone aux pépites de chocolate fourré cœur fondant caramel salé.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-baguette-saumon-fume-fromage-nature-aneth",
+          "name": "Baguette Saumon fumé, Fromage nature & Aneth",
+          "description": "Une baguette tartinée de fromage nature, avec des tranches de saumon fumé citronnées juste relevées de brins d'aneth frais.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
             "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -994,9 +1073,51 @@
           }
         },
         {
-          "id": "pret-hot-baguette-italian-cheesy",
-          "name": "Hot Baguette Italian Cheesy",
-          "description": "Une baguette aux graines nappée d'une tartinade de poivrons et tomates, garnie de cheddar, de mozzarella, de tomates séchées, de copeaux de fromage italien et de feuilles de basilic frais. Une recette chaude délicieusement cheesy pour un déjeuner végétarien.",
+          "id": "pret-losange-de-noel-magret-de-canard-pomme-chevre-pignons-de-pin",
+          "name": "Losange de Noël Magret de Canard, Pomme, Chèvre & Pignons de pin",
+          "description": "Une recette festive associant du magret de canard fumé, une compote de pomme à la cannelle, du fromage de chèvre, de la roquette et des pignons de pin. Une recette aux saveurs sucrées-salées inspirée des fêtes de fin d'année.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-baguette-de-noel-brie-prosciutto-crudo-cranberry-pignons-de-",
+          "name": "Baguette de Noël Brie, Prosciutto Crudo, Cranberry & Pignons de pin",
+          "description": "Une baguette aux graines généreusement garnie de Brie fondant, de fines tranches de jambon sec Prosciutto Crudo affiné en Italie, de sauce cranberry, de roquette et de pignons croquants. Le parfait équilibre sucré-salé aux saveurs de Noël.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-de-noel-brie-cranberry",
+          "name": "Sandwich de Noël Brie & Cranberry",
+          "description": "Un pain aux céréales moelleux garni de tranches de Brie fondantes, de sauce Cranberry acidulée, de pousses d'épinards frais et d'oignons croustillants. Le plateau de fromages du réveillon de Noël, revisité en sandwich.",
           "tags": [
             "vegetarien"
           ],
@@ -1018,12 +1139,9 @@
           }
         },
         {
-          "id": "pret-lait-chocolate-speculoos",
-          "name": "Lait Chocolaté Spéculoos",
-          "description": "Cet automne, savourez un réconfortant lait chocolaté aux notes gourmandes de spéculoos. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
-          "tags": [
-            "vegetarien"
-          ],
+          "id": "pret-gingerbread-latte",
+          "name": "Gingerbread Latte",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop saveur pain d'épices servi avec une crème fouettée saupoudrée de cannelle. Une édition (très très) limitée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1042,12 +1160,9 @@
           }
         },
         {
-          "id": "pret-lait-chocolate-speculoos-glace",
-          "name": "Lait Chocolaté Spéculoos Glacé",
-          "description": "Cet automne, savourez un réconfortant lait chocolaté aux notes gourmandes de spéculoos en version glacée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
-          "tags": [
-            "vegetarien"
-          ],
+          "id": "pret-gingerbread-latte-glace",
+          "name": "Gingerbread Latte Glacé",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop saveur pain d'épices et servi avec une crème fouettée saupoudrée de cannelle. Une édition (très très) limitée, en version glacée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1066,33 +1181,9 @@
           }
         },
         {
-          "id": "pret-petit-pot-poulet-sweet-spicy",
-          "name": "Petit Pot Poulet Sweet & Spicy",
-          "description": "De tendres filets de poulet français accompagnés de dés de concombre, d'une base quinoa, de pousses d'épinards, le tout relevé d'une sauce Sweet & Spicy, aux notes de piment, d'huile de sésame et de soja.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-speculoos-latte",
-          "name": "Spéculoos Latte",
-          "description": "Cet automne, notre latte s'enrichit de notes gourmandes de spéculoos. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
-          "tags": [
-            "vegetarien"
-          ],
+          "id": "pret-toasted-marshmallow-lait-chocolate",
+          "name": "Toasted Marshmallow Lait Chocolaté",
+          "description": "Un lait bio chaud mélangé avec une poudre de chocolat de haute qualité, délicatement parfumé au sirop de marshmallow toasté et couronné d’une crème fouettée aérienne saupoudrée d'une légère touche de chocolat. Une recette ultra-gourmande, réconfortante et résolument festive. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1111,12 +1202,9 @@
           }
         },
         {
-          "id": "pret-speculoos-latte-glace",
-          "name": "Spéculoos Latte glacé",
-          "description": "Cet automne, notre latte s'enrichit de notes gourmandes de spéculoos, servi en version glacée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
-          "tags": [
-            "vegetarien"
-          ],
+          "id": "pret-toasted-marshmallow-lait-chocolate-glace",
+          "name": "Toasted Marshmallow Lait Chocolaté Glacé",
+          "description": "Un lait bio froid mélangé avec une poudre de chocolat de haute qualité, délicatement parfumé au sirop de marshmallow toasté et couronné d’une crème fouettée aérienne saupoudrée d'une légère touche de chocolat, servi glacé. Une recette ultra-gourmande, réconfortante et résolument festive. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1365,34 +1453,13 @@
           }
         },
         {
-          "id": "pret-baguette-prosciutto-crudo",
-          "name": "Baguette Prosciutto Crudo",
-          "description": "Une baguette aux graines garnie de fines tranches de jambon sec italien Prosciutto Crudo affiné en Italie, tomates, copeaux de fromage italien et roquette, le tout signé d'un trait d'huile d'olive et colza.",
+          "id": "pret-hot-baguette-caesar-poulet-bacon",
+          "name": "Hot Baguette Caesar Poulet Bacon",
+          "description": "Une baguette aux graines nappée de sauce Caesar, généreusement garnie de poulet français, de bacon grillé, de fromage danois havarti, de copeaux de fromage italien et d’une touche de persil. Une recette chaude, gourmande et riche en saveurs pour le déjeuner.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-baguette-saumon-concombre",
-          "name": "Baguette Saumon & Concombre",
-          "description": "Dans une baguette aux graines tartinée de fromage nature, des tranches de saumon fumé citronnées et des rondelles de concombre, juste relevées de brins d'aneth frais.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -1407,12 +1474,9 @@
           }
         },
         {
-          "id": "pret-pain-rond-caprese",
-          "name": "Pain Rond Caprese",
-          "description": "Un pain rond au blé, orge maltée et seigle garni de mozzarella, tomate, basilic frais et d'un trait d'huile d'olive et colza.",
-          "tags": [
-            "vegetarien"
-          ],
+          "id": "pret-hot-baguette-italian-cheesy",
+          "name": "Hot Baguette Italian Cheesy",
+          "description": "Une baguette aux graines nappée d'une tartinade de poivrons et tomates, garnie de cheddar, de mozzarella, de tomates séchées, de copeaux de fromage italien et de feuilles de basilic frais. Une recette chaude délicieusement cheesy pour un déjeuner végétarien.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1460,9 +1524,6 @@
           "id": "pret-pinsa-mozza-courgette-poivron",
           "name": "Pinsa Mozza, Courgette & Poivron",
           "description": "Dans un pain Pinsa à la pâte aérée et moelleuse, de la mozzarella, des courgettes et des poivrons grillés, accompagnés de tartinade de poivrons et tomates, de copeaux de fromage italien et des feuilles de basilic frais. Toasté légèrement au comptoir.",
-          "tags": [
-            "vegetarien"
-          ],
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1555,9 +1616,6 @@
           "id": "pret-wrap-avocat-pignons-toastes",
           "name": "Wrap Avocat & Pignons Toastés",
           "description": "Un wrap végétarien aux tranches d'avocat, tomates, concombres, jeunes pousses d'épinard, copeaux de fromage italien, pignons et basilic frais agrementés d'une sauce au fromage blanc.",
-          "tags": [
-            "vegetarien"
-          ],
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1825,6 +1883,27 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-petit-pot-poulet-sweet-spicy",
+          "name": "Petit Pot Poulet Sweet & Spicy",
+          "description": "De tendres filets de poulet français accompagnés de dés de concombre, d'une base quinoa, de pousses d'épinards, le tout relevé d'une sauce Sweet & Spicy, aux notes de piment, d'huile de sésame et de soja.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -1940,6 +2019,30 @@
           "tags": [
             "vegetarien",
             "vegan"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-duo-d-agrumes",
+          "name": "Duo d'Agrumes",
+          "description": "Notre duo d'agrumes se compose de segments d'orange et de pamplemousse acidulés, prêts à déguster.",
+          "tags": [
+            "vegetarien"
           ],
           "allergens": {
             "gluten": "not_declared",
@@ -3066,6 +3169,30 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-speculoos-latte",
+          "name": "Spéculoos Latte",
+          "description": "Cet automne, notre latte s'enrichit de notes gourmandes de spéculoos. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -3336,6 +3463,30 @@
           }
         },
         {
+          "id": "pret-lait-chocolate-speculoos",
+          "name": "Lait Chocolaté Spéculoos",
+          "description": "Cet automne, savourez un réconfortant lait chocolaté aux notes gourmandes de spéculoos. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "pret-lait-chaud-bio",
           "name": "Lait chaud bio",
           "description": "Lait bio chauffé à la vapeur par notre Barista. Une boisson réconfortante pour les petits et les grands ! Se décline aussi en version végétale avec une alternative soja, avoine ou riz-coco. Les valeurs nutritionnelles indiquées ci-dessous sont basées sur une boisson préparée avec du lait demi-écrémé de 340ml.",
@@ -3577,6 +3728,30 @@
           }
         },
         {
+          "id": "pret-lait-chocolate-speculoos-glace",
+          "name": "Lait Chocolaté Spéculoos Glacé",
+          "description": "Cet automne, savourez un réconfortant lait chocolaté aux notes gourmandes de spéculoos en version glacée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "pret-latte-glace",
           "name": "Latte glacé",
           "description": "Notre Latte bio, servi glacé. (340 ml) Boisson disponible dans une sélection de restaurants.",
@@ -3693,6 +3868,30 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-speculoos-latte-glace",
+          "name": "Spéculoos Latte glacé",
+          "description": "Cet automne, notre latte s'enrichit de notes gourmandes de spéculoos, servi en version glacée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, lait de coco ou avoine.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -3725,30 +3924,13 @@
           }
         },
         {
-          "id": "pret-jus-carotte-orange-gingembre",
-          "name": "Jus Carotte, Orange & Gingembre",
-          "description": "250ml de jus de carotte réveillé par des notes de gingembre dans une nouvelle recette améliorée. Stabilisé à froid par haute pression pour préserver toutes les qualités des fruits !",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "pret-jus-orange-fraise",
           "name": "Jus Orange & Fraise",
           "description": "Un mélange gourmand orange-fraise. (250 ml)",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -3887,6 +4069,10 @@
           "id": "pret-smoothie-fruits-rouges",
           "name": "Smoothie Fruits Rouges",
           "description": "Notre smoothie gourmand à la fraise, à la myrtille et à la framboise. (250 ml)",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

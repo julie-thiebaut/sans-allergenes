@@ -49,28 +49,6 @@
           }
         },
         {
-          "id": "le-sevres-raspail-salade-de-haricots-verts",
-          "name": "Salade de haricots verts",
-          "description": "Champignons, parmesan et pignons de pin.",
-          "price": 9.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "le-sevres-raspail-escargots-facon-bourgogne",
           "name": "Escargots façon bourgogne",
           "description": "6 ou 12 : 12 ou 19 €.",
@@ -186,28 +164,6 @@
           }
         },
         {
-          "id": "le-sevres-raspail-nicoise",
-          "name": "Niçoise",
-          "description": "Salade, thon émietté, tomates, œuf, haricots verts, poivrons marinés.",
-          "price": 18,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "le-sevres-raspail-caesar",
           "name": "Caesar",
           "description": "Romaine, filet de poulet, œufs durs, tomates, croûtons, Grana Padano.",
@@ -257,28 +213,6 @@
       "category": "Plats",
       "dishes": [
         {
-          "id": "le-sevres-raspail-penne-sauce-tomate",
-          "name": "Penne sauce tomate",
-          "description": "Pesto et Grana Padano.",
-          "price": 15.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "le-sevres-raspail-lasagne-aux-legumes-grilles",
           "name": "Lasagne aux légumes grillés",
           "description": "Mozzarella et pesto.",
@@ -323,17 +257,18 @@
           }
         },
         {
-          "id": "le-sevres-raspail-tagliatelle-a-la-carbonara",
-          "name": "Tagliatelle à la carbonara",
-          "price": 18,
+          "id": "le-sevres-raspail-parmentier-de-canard",
+          "name": "Parmentier de canard",
+          "description": "Salade.",
+          "price": 19,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",

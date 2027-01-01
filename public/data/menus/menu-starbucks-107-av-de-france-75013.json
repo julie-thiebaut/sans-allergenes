@@ -3,8 +3,155 @@
   "restaurantId": "starbucks-107-av-de-france-75013",
   "categories": [
     {
+      "category": "La pause goûter",
+      "dishes": [
+        {
+          "id": "starbucks-mocha-blanc",
+          "name": "Mocha Blanc",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un espresso riche et corsé, mélangé avec du sirop saveur chocolat blanc et du lait chauffé à la vapeur"
+        },
+        {
+          "id": "starbucks-chai-tea-latte",
+          "name": "Chai Tea Latte",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un latte chaud et aromatique au thé Chai, merveilleusement doux et épicé. Le lait est celui de la recette standard (chantilly ou lait de vache) : la boisson peut se préparer sans, ou avec une alternative végétale."
+        },
+        {
+          "id": "starbucks-frappuccino-cafe-caramel",
+          "name": "Frappuccino® - Café Caramel",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "starbucks-frappuccino-cookies-cream",
+          "name": "Frappuccino® Cookies & Cream",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
       "category": "Holiday favorites",
       "dishes": [
+        {
+          "id": "starbucks-peppermint-mocha",
+          "name": "Peppermint Mocha",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "starbucks-iced-peppermint-matcha",
+          "name": "Iced Peppermint Matcha",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "starbucks-peppermint-hot-chocolate",
+          "name": "Peppermint Hot Chocolate",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "starbucks-toffee-nut-latte",
           "name": "Toffee Nut Latte",
@@ -111,69 +258,6 @@
           "description": "Boisson à base de lait chocolatée saveur caramel au beurre, topping mousse au chocolat et poudre de cacao."
         },
         {
-          "id": "starbucks-hot-choco-muffin",
-          "name": "Hot Choco Muffin",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Muffin au chocolat fourré d'une garniture au chocolat , nappé d'un glaçage au chocolat et d'une sauce au chocolat et garni de guimauves"
-        },
-        {
-          "id": "starbucks-matcha-cherry-muffin",
-          "name": "Matcha Cherry Muffin",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Muffin au matcha fourré à la confiture de griottes nappé d'un glaçage saveur cerise et parsemé d'éclats de cerise"
-        },
-        {
-          "id": "starbucks-star-red-velvet-muffin",
-          "name": "Star Red Velvet Muffin",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Muffin fourré d'une garniture au fromage frais nappé d'un glaçage au fromage frais décoré d'une étoile en chocolat blanc"
-        },
-        {
           "id": "starbucks-cookie-toffeenut",
           "name": "Cookie Toffeenut",
           "allergens": {
@@ -193,48 +277,6 @@
             "mollusques": "not_declared"
           },
           "description": "Biscuit rond aux noisettes et aux éclats de caramel saveur caramel au beurre salé"
-        },
-        {
-          "id": "starbucks-caramel-butter-vanilla-loaf",
-          "name": "Caramel butter vanilla loaf",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cake arômatisé caramel, marbré vanille, glaçage caramel et chocolat blanc"
-        },
-        {
-          "id": "starbucks-hello-dolly",
-          "name": "Hello Dolly",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "may_contain",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Biscuit au lait concentré sucré et pépites de chocolat"
         },
         {
           "id": "starbucks-carrot-cake",
@@ -277,6 +319,48 @@
             "mollusques": "not_declared"
           },
           "description": "Cake au citron et au pavot recouvert d’un glaçage au citron, aromatisé"
+        },
+        {
+          "id": "starbucks-hot-choco-muffin",
+          "name": "Hot Choco Muffin",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Muffin au chocolat fourré d'une garniture au chocolat , nappé d'un glaçage au chocolat et d'une sauce au chocolat et garni de guimauves"
+        },
+        {
+          "id": "starbucks-hello-dolly",
+          "name": "Hello Dolly",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit au lait concentré sucré et pépites de chocolat"
         }
       ]
     },
@@ -352,27 +436,6 @@
           "description": "Du lait chaud saveur vanille taché d'un espresso surmonté d'un nappage saveur caramel"
         },
         {
-          "id": "starbucks-iced-mocha-blanc",
-          "name": "Iced Mocha Blanc",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un espresso riche et corsé, mélangé avec du sirop saveur chocolat blanc, du lait et des glaçons"
-        },
-        {
           "id": "starbucks-iced-caramel-macchiato",
           "name": "Iced Caramel Macchiato",
           "allergens": {
@@ -394,8 +457,8 @@
           "description": "Du lait saveur vanille taché d'un espresso surmonté d'un nappage saveur caramel, servi glacé"
         },
         {
-          "id": "starbucks-mocha-blanc",
-          "name": "Mocha Blanc",
+          "id": "starbucks-mocha",
+          "name": "Mocha",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -412,7 +475,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Un espresso riche et corsé, mélangé avec du sirop saveur chocolat blanc et du lait chauffé à la vapeur"
+          "description": "Un espresso riche et corsé, mélangé avec du sirop saveur chocolat et du lait chauffé à la vapeur Le lait est celui de la recette standard (chantilly ou lait de vache) : la boisson peut se préparer sans, ou avec une alternative végétale."
         },
         {
           "id": "starbucks-iced-mocha",
@@ -436,8 +499,8 @@
           "description": "Un espresso riche et corsé, mélangé avec du sirop saveur chocolat, du lait et des glaçons Le lait est celui de la recette standard (chantilly ou lait de vache) : la boisson peut se préparer sans, ou avec une alternative végétale."
         },
         {
-          "id": "starbucks-mocha",
-          "name": "Mocha",
+          "id": "starbucks-iced-mocha-blanc",
+          "name": "Iced Mocha Blanc",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -454,34 +517,13 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Un espresso riche et corsé, mélangé avec du sirop saveur chocolat et du lait chauffé à la vapeur Le lait est celui de la recette standard (chantilly ou lait de vache) : la boisson peut se préparer sans, ou avec une alternative végétale."
+          "description": "Un espresso riche et corsé, mélangé avec du sirop saveur chocolat blanc, du lait et des glaçons"
         }
       ]
     },
     {
       "category": "Café Noir",
       "dishes": [
-        {
-          "id": "starbucks-iced-americano",
-          "name": "Iced Americano",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Shots d'espresso couverts d'eau, générant une fine couche crémeuse, versé sur des glaçons"
-        },
         {
           "id": "starbucks-americano",
           "name": "Americano",
@@ -502,6 +544,27 @@
             "mollusques": "not_declared"
           },
           "description": "Shots d'espresso couverts d'eau chaude, générant une fine couche crémeuse"
+        },
+        {
+          "id": "starbucks-iced-americano",
+          "name": "Iced Americano",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Shots d'espresso couverts d'eau, générant une fine couche crémeuse, versé sur des glaçons"
         }
       ]
     },
@@ -560,27 +623,6 @@
     {
       "category": "Teavana™ Thés au Lait",
       "dishes": [
-        {
-          "id": "starbucks-chai-tea-latte",
-          "name": "Chai Tea Latte",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un latte chaud et aromatique au thé Chai, merveilleusement doux et épicé. Le lait est celui de la recette standard (chantilly ou lait de vache) : la boisson peut se préparer sans, ou avec une alternative végétale."
-        },
         {
           "id": "starbucks-iced-chai-tea-latte",
           "name": "Iced Chai Tea Latte",
@@ -718,6 +760,26 @@
       "category": "Refreshas®",
       "dishes": [
         {
+          "id": "starbucks-cherry-pomegranate-refresha",
+          "name": "Cherry Pomegranate Refresha",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "starbucks-refresha-dragon-mango",
           "name": "Refresha® Dragon Mango",
           "allergens": {
@@ -776,52 +838,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
-        },
-        {
-          "id": "starbucks-cherry-pomegranate-refresha",
-          "name": "Cherry Pomegranate Refresha",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
         }
       ]
     },
     {
       "category": "Frappuccino® Café",
       "dishes": [
-        {
-          "id": "starbucks-frappuccino-cafe-caramel",
-          "name": "Frappuccino® - Café Caramel",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "starbucks-frappuccino-cafe",
           "name": "Frappuccino® - Café",
@@ -867,26 +889,6 @@
     {
       "category": "Frappuccino®",
       "dishes": [
-        {
-          "id": "starbucks-frappuccino-cookies-cream",
-          "name": "Frappuccino® Cookies & Cream",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "starbucks-frappuccino-creme-caramel",
           "name": "Frappuccino® Crème Caramel",
@@ -953,8 +955,48 @@
       "category": "Sandwiches",
       "dishes": [
         {
-          "id": "starbucks-toastie-5-fromages",
-          "name": "Toastie 5 Fromages",
+          "id": "starbucks-mini-saumon",
+          "name": "Mini Saumon",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "starbucks-toastie-poulet-cajun",
+          "name": "Toastie Poulet Cajun",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "present",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "starbucks-croissant-jambon-fromage",
+          "name": "Croissant Jambon Fromage",
           "allergens": {
             "gluten": "present",
             "crustaces": "may_contain",
@@ -965,13 +1007,12 @@
             "lait": "present",
             "fruits_a_coque": "may_contain",
             "celeri": "may_contain",
-            "moutarde": "present",
+            "moutarde": "may_contain",
             "sesame": "may_contain",
             "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "may_contain"
-          },
-          "description": "Façon \"croque-monsieur\" gratiné au fromage, avec moutarde américaine"
+          }
         },
         {
           "id": "starbucks-sandwich-poulet-cheddar",
@@ -1016,50 +1057,8 @@
           "description": "Façon \"croque-monsieur\" gratiné au fromage, avec moutarde américaine et jambon"
         },
         {
-          "id": "starbucks-mini-salmon",
-          "name": "Mini Salmon",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "may_contain",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "may_contain"
-          },
-          "description": "Pain brioché avec fromage à tartiner et saumon"
-        },
-        {
-          "id": "starbucks-chicken-cajun-toastie",
-          "name": "Chicken cajun Toastie",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "present",
-            "poisson": "may_contain",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "present",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "may_contain"
-          },
-          "description": "Façon \"croque-monsieur\" gratiné au fromage et poulet façon cajun"
-        },
-        {
-          "id": "starbucks-ham-cheese-croissant-brioche",
-          "name": "Ham & Cheese Croissant Brioche",
+          "id": "starbucks-toastie-5-fromages",
+          "name": "Toastie 5 Fromages",
           "allergens": {
             "gluten": "present",
             "crustaces": "may_contain",
@@ -1070,13 +1069,13 @@
             "lait": "present",
             "fruits_a_coque": "may_contain",
             "celeri": "may_contain",
-            "moutarde": "may_contain",
+            "moutarde": "present",
             "sesame": "may_contain",
             "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "may_contain"
           },
-          "description": "Pain moelleux en forme de croissant, jambon et fromage"
+          "description": "Façon \"croque-monsieur\" gratiné au fromage, avec moutarde américaine"
         },
         {
           "id": "starbucks-sandwich-tomates-mozzarella",
@@ -1105,8 +1104,8 @@
       "category": "Breakfast Sandwich",
       "dishes": [
         {
-          "id": "starbucks-egg-bacon-muffin-130g",
-          "name": "Egg & bacon muffin 130g",
+          "id": "starbucks-egg-bacon-muffin",
+          "name": "Egg & Bacon muffin",
           "allergens": {
             "gluten": "present",
             "crustaces": "may_contain",
@@ -1122,8 +1121,7 @@
             "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "may_contain"
-          },
-          "description": "Pain à muffin, œuf frit, poitrine de porc fumé et ciboulette"
+          }
         },
         {
           "id": "starbucks-egg-and-avocado-muffin",
@@ -1145,74 +1143,6 @@
             "mollusques": "may_contain"
           },
           "description": "Pain à muffin, oeufs brouillés, avocat"
-        }
-      ]
-    },
-    {
-      "category": "Viennoiseries",
-      "dishes": [
-        {
-          "id": "starbucks-croissant-au-levain",
-          "name": "Croissant au levain",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cuit sur place"
-        },
-        {
-          "id": "starbucks-pain-au-chocolat-au-levain",
-          "name": "Pain au chocolat au levain",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cuit sur place"
-        },
-        {
-          "id": "starbucks-hazelnut-pyramid",
-          "name": "Hazelnut Pyramid",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Viennoiserie fourrée à la noisette avec enrobage cacao et noisettes"
         }
       ]
     },
@@ -1361,6 +1291,27 @@
       "category": "Cheesecakes",
       "dishes": [
         {
+          "id": "starbucks-cheesecake-framboise",
+          "name": "Cheesecake Framboise",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un cheesecake irrésistible avec une base croustillante de spéculoos, une garniture au fromage ultra-fondante et une touche de fraîcheur aux framboises."
+        },
+        {
           "id": "starbucks-cheesecake-nature",
           "name": "Cheesecake nature",
           "allergens": {
@@ -1408,8 +1359,8 @@
           "description": "Beignet recouvert d’un glaçage marbré blanc et noir"
         },
         {
-          "id": "starbucks-sugar-donut",
-          "name": "Sugar Donut",
+          "id": "starbucks-donut-au-sucre",
+          "name": "Donut au Sucre",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1425,8 +1376,7 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          },
-          "description": "Beignet avec glaçage au sucre"
+          }
         }
       ]
     },
@@ -1481,8 +1431,8 @@
       "category": "Eau & Jus",
       "dishes": [
         {
-          "id": "starbucks-orange-juice",
-          "name": "Orange Juice",
+          "id": "starbucks-jus-d-orange-33-cl",
+          "name": "Jus d'orange (33 cl)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1501,8 +1451,8 @@
           }
         },
         {
-          "id": "starbucks-apple-juice",
-          "name": "Apple Juice",
+          "id": "starbucks-jus-de-pomme-33-cl",
+          "name": "Jus de pomme (33 cl)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1526,27 +1476,6 @@
       "category": "Snacks Sucrés",
       "dishes": [
         {
-          "id": "starbucks-paille-chocolat-biscuit",
-          "name": "Paille chocolat biscuit",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Paille en biscuit"
-        },
-        {
           "id": "starbucks-piece-en-chocolat",
           "name": "Pièce en Chocolat",
           "allergens": {
@@ -1568,6 +1497,47 @@
           "description": "Chocolat au lait"
         },
         {
+          "id": "starbucks-paille-chocolat-biscuit",
+          "name": "Paille chocolat biscuit",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Paille en biscuit"
+        },
+        {
+          "id": "starbucks-mermaid-candy",
+          "name": "Mermaid Candy",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "starbucks-gaufre-au-caramel",
           "name": "Gaufre au Caramel",
           "allergens": {
@@ -1587,27 +1557,6 @@
             "mollusques": "not_declared"
           },
           "description": "Gaufres hollandaises au beurre fourrées de caramel onctueux"
-        },
-        {
-          "id": "starbucks-mermaid-candy-50g",
-          "name": "Mermaid candy 50g",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Bonbons arômatisés"
         }
       ]
     }

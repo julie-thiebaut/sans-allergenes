@@ -6,9 +6,53 @@
       "category": "Burgers",
       "dishes": [
         {
+          "id": "burgerking-master-rosti-cantal-de-noel",
+          "name": "Master Rösti Cantal de Noël",
+          "price": 14.85,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le seul repas de Noël qui ne vous demandera pas de rester assis pendant 6 heures ! Pour les fêtes, découvrez le Master Rösti Cantal de Noël : une viande grillée à la flamme, deux tranches de Cantal, une galette de pomme de terre au cheddar, des oignons fondants et des oignons croustillants accompagnés de sa sauce cuisinée arôme truffe et d'une sauce crémeuse à l'oignon, le tout dans un pain brioché moelleux."
+        },
+        {
+          "id": "burgerking-master-poulet-cantal-noel",
+          "name": "Master Poulet Cantal Noël",
+          "price": 12.21,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le seul repas de Noël qui ne vous demandera pas de rester assis pendant 6 heures ! Pour les fêtes, découvrez le Master Poulet Cantal de Noël : un poulet 100% issu de filets enrobé d'une panure ultra croustillante, deux tranches de Cantal, des oignons fondants et des oignons croustillants accompagnés de sa sauce cuisinée arôme truffe et d'une sauce crémeuse à l'oignon, le tout dans un pain brioché moelleux."
+        },
+        {
           "id": "burgerking-master-brie-rosti",
           "name": "Master Brie Rösti",
-          "price": 13.5,
+          "price": 14.85,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -30,7 +74,7 @@
         {
           "id": "burgerking-master-brie",
           "name": "Master Brie",
-          "price": 11.5,
+          "price": 12.65,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -52,7 +96,7 @@
         {
           "id": "burgerking-master-poulet-brie-bacon",
           "name": "Master Poulet Brie Bacon",
-          "price": 11.1,
+          "price": 12.21,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -74,7 +118,7 @@
         {
           "id": "burgerking-master-poulet-raclette-fumee",
           "name": "Master Poulet Raclette Fumée",
-          "price": 10.5,
+          "price": 11.55,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -96,7 +140,7 @@
         {
           "id": "burgerking-master-raclette-fumee",
           "name": "Master Raclette Fumée",
-          "price": 10.9,
+          "price": 11.99,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -118,7 +162,7 @@
         {
           "id": "burgerking-cbk",
           "name": "CBK",
-          "price": 8.4,
+          "price": 9.24,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -140,7 +184,7 @@
         {
           "id": "burgerking-double-cbk",
           "name": "Double CBK",
-          "price": 10.4,
+          "price": 11.44,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -162,7 +206,7 @@
         {
           "id": "burgerking-chicken-louisiane-steakhouse",
           "name": "Chicken Louisiane Steakhouse",
-          "price": 7.5,
+          "price": 8.25,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -184,7 +228,7 @@
         {
           "id": "burgerking-smoky-chicken",
           "name": "Smoky Chicken",
-          "price": 6,
+          "price": 6.6,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -206,7 +250,7 @@
         {
           "id": "burgerking-bbk",
           "name": "BBK",
-          "price": 9,
+          "price": 9.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -228,7 +272,7 @@
         {
           "id": "burgerking-double-bbk",
           "name": "Double BBK",
-          "price": 11,
+          "price": 12.1,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -250,7 +294,7 @@
         {
           "id": "burgerking-double-cheese-bacon",
           "name": "Double Cheese Bacon",
-          "price": 5.8,
+          "price": 6.38,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -272,7 +316,7 @@
         {
           "id": "burgerking-big-king",
           "name": "Big King®",
-          "price": 5.6,
+          "price": 6.16,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -294,7 +338,7 @@
         {
           "id": "burgerking-whopper",
           "name": "Whopper®",
-          "price": 6.5,
+          "price": 7.15,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -316,7 +360,7 @@
         {
           "id": "burgerking-steakhouse",
           "name": "Steakhouse",
-          "price": 7.5,
+          "price": 8.25,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -338,7 +382,7 @@
         {
           "id": "burgerking-cheeseburger",
           "name": "Cheeseburger",
-          "price": 2.95,
+          "price": 3.25,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -360,7 +404,7 @@
         {
           "id": "burgerking-hamburger",
           "name": "Hamburger",
-          "price": 2.5,
+          "price": 2.75,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -382,7 +426,7 @@
         {
           "id": "burgerking-double-whopper-cheese",
           "name": "Double Whopper® Cheese",
-          "price": 9.2,
+          "price": 10.12,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -404,7 +448,7 @@
         {
           "id": "burgerking-double-steakhouse",
           "name": "Double Steakhouse",
-          "price": 9.9,
+          "price": 10.89,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -426,7 +470,7 @@
         {
           "id": "burgerking-big-king-xxl",
           "name": "Big King XXL®",
-          "price": 9,
+          "price": 9.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -448,7 +492,7 @@
         {
           "id": "burgerking-big-fish",
           "name": "Big Fish",
-          "price": 5.5,
+          "price": 6.05,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -470,7 +514,7 @@
         {
           "id": "burgerking-veggie-whopper",
           "name": "Veggie Whopper",
-          "price": 6.5,
+          "price": 7.15,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -495,7 +539,7 @@
         {
           "id": "burgerking-veggie-steakhouse",
           "name": "Veggie Steakhouse",
-          "price": 7.5,
+          "price": 8.25,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -520,7 +564,7 @@
         {
           "id": "burgerking-veggie-chicken-louisiane-steakhouse",
           "name": "Veggie Chicken Louisiane Steakhouse",
-          "price": 7.5,
+          "price": 8.25,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -550,7 +594,7 @@
         {
           "id": "burgerking-krispper-tenders-x2",
           "name": "Krispper Tenders x2",
-          "price": 3.95,
+          "price": 4.35,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -572,7 +616,7 @@
         {
           "id": "burgerking-krispper-tenders-x5",
           "name": "Krispper Tenders x5",
-          "price": 8.6,
+          "price": 9.46,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -594,7 +638,7 @@
         {
           "id": "burgerking-krispper-tenders-x10",
           "name": "Krispper Tenders x10",
-          "price": 17,
+          "price": 18.7,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -616,7 +660,7 @@
         {
           "id": "burgerking-kingbox-10-king-nuggets-10-chili-cheese",
           "name": "Kingbox 10 King Nuggets® + 10 Chili Cheese",
-          "price": 10.5,
+          "price": 11.55,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -638,7 +682,7 @@
         {
           "id": "burgerking-kingbox-10-onion-rings-10-king-nuggets",
           "name": "Kingbox 10 Onion Rings + 10 King Nuggets®",
-          "price": 10.5,
+          "price": 11.55,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -660,7 +704,7 @@
         {
           "id": "burgerking-kingbox-10-onion-rings-10-chili-cheese",
           "name": "Kingbox 10 Onion Rings + 10 Chili Cheese",
-          "price": 10.5,
+          "price": 11.55,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -682,7 +726,7 @@
         {
           "id": "burgerking-kingbox-20-king-nuggets",
           "name": "Kingbox 20 King Nuggets®",
-          "price": 10.5,
+          "price": 11.55,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -709,7 +753,7 @@
         {
           "id": "burgerking-tortilla-cheese-bacon",
           "name": "Tortilla Cheese & Bacon",
-          "price": 4.9,
+          "price": 5.39,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -731,7 +775,7 @@
         {
           "id": "burgerking-tortilla-veggie-cheese-bacon",
           "name": "Tortilla Veggie Cheese & Bacon",
-          "price": 4.9,
+          "price": 5.39,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -756,7 +800,7 @@
         {
           "id": "burgerking-wrap-chicken-louisiane",
           "name": "Wrap Chicken Louisiane",
-          "price": 5.7,
+          "price": 6.27,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -778,7 +822,7 @@
         {
           "id": "burgerking-wrap-veggie-chicken-louisiane",
           "name": "Wrap Veggie Chicken Louisiane",
-          "price": 5.7,
+          "price": 6.27,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -808,7 +852,7 @@
         {
           "id": "burgerking-nuggets-caviar",
           "name": "Nuggets & Caviar",
-          "price": 19.9,
+          "price": 16.39,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -830,7 +874,7 @@
         {
           "id": "burgerking-king-chicken-bacon",
           "name": "King Chicken Bacon",
-          "price": 3.5,
+          "price": 3.85,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -852,7 +896,7 @@
         {
           "id": "burgerking-king-bacon",
           "name": "King Bacon",
-          "price": 3.5,
+          "price": 3.85,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -874,7 +918,7 @@
         {
           "id": "burgerking-king-fish",
           "name": "King Fish",
-          "price": 3.5,
+          "price": 3.85,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -896,7 +940,7 @@
         {
           "id": "burgerking-king-nuggets-4",
           "name": "King Nuggets® (4)",
-          "price": 3.5,
+          "price": 3.85,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -918,7 +962,7 @@
         {
           "id": "burgerking-king-nuggets-7",
           "name": "King Nuggets® (7)",
-          "price": 5.3,
+          "price": 5.83,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -940,7 +984,7 @@
         {
           "id": "burgerking-king-nuggets-10",
           "name": "King Nuggets® (10)",
-          "price": 6.4,
+          "price": 7.04,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -962,7 +1006,7 @@
         {
           "id": "burgerking-king-fries-cheddar-bacon",
           "name": "King Fries Cheddar & Bacon",
-          "price": 3.95,
+          "price": 4.35,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -984,7 +1028,7 @@
         {
           "id": "burgerking-king-fries-cheddar-crispy-onions",
           "name": "King Fries Cheddar & Crispy Onions",
-          "price": 3.95,
+          "price": 4.35,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1006,7 +1050,7 @@
         {
           "id": "burgerking-king-fries-double-cheddar",
           "name": "King Fries Double Cheddar",
-          "price": 3.95,
+          "price": 4.35,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1028,7 +1072,7 @@
         {
           "id": "burgerking-petites-frites",
           "name": "Petites frites",
-          "price": 2.75,
+          "price": 3.03,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1050,7 +1094,7 @@
         {
           "id": "burgerking-moyennes-frites",
           "name": "Moyennes frites",
-          "price": 2.95,
+          "price": 3.25,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1072,7 +1116,7 @@
         {
           "id": "burgerking-grandes-frites",
           "name": "Grandes frites",
-          "price": 3.1,
+          "price": 3.41,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1094,7 +1138,7 @@
         {
           "id": "burgerking-moyenne-gaufrette-fries",
           "name": "Moyenne Gaufrette Fries",
-          "price": 2.95,
+          "price": 3.25,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1116,7 +1160,7 @@
         {
           "id": "burgerking-grande-gaufrette-fries",
           "name": "Grande Gaufrette Fries",
-          "price": 3.1,
+          "price": 3.41,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1138,7 +1182,7 @@
         {
           "id": "burgerking-chili-cheese-4",
           "name": "Chili Cheese (4)",
-          "price": 3.95,
+          "price": 4.35,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1160,7 +1204,7 @@
         {
           "id": "burgerking-chili-cheese-6",
           "name": "Chili Cheese (6)",
-          "price": 5.5,
+          "price": 6.05,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1182,7 +1226,7 @@
         {
           "id": "burgerking-chili-cheese-9",
           "name": "Chili Cheese (9)",
-          "price": 6.7,
+          "price": 7.37,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1204,7 +1248,7 @@
         {
           "id": "burgerking-onion-rings-4",
           "name": "Onion Rings (4)",
-          "price": 1.9,
+          "price": 2.09,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1226,7 +1270,7 @@
         {
           "id": "burgerking-onion-rings-6",
           "name": "Onion Rings (6)",
-          "price": 2.75,
+          "price": 3.03,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1248,7 +1292,7 @@
         {
           "id": "burgerking-onion-rings-9",
           "name": "Onion Rings (9)",
-          "price": 3.1,
+          "price": 3.41,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1270,7 +1314,7 @@
         {
           "id": "burgerking-sauce-cheddar-xxl",
           "name": "Sauce Cheddar XXL",
-          "price": 1.9,
+          "price": 2.09,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1292,7 +1336,7 @@
         {
           "id": "burgerking-sauce-smoky-bacon-flavor",
           "name": "Sauce Smoky Bacon Flavor",
-          "price": 0.4,
+          "price": 0.44,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1314,7 +1358,7 @@
         {
           "id": "burgerking-sauce-moutarde-miel",
           "name": "Sauce Moutarde Miel",
-          "price": 0.4,
+          "price": 0.44,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1336,7 +1380,7 @@
         {
           "id": "burgerking-sauce-barbecue",
           "name": "Sauce Barbecue",
-          "price": 0.4,
+          "price": 0.44,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1358,7 +1402,7 @@
         {
           "id": "burgerking-sauce-1954",
           "name": "Sauce 1954",
-          "price": 0.4,
+          "price": 0.44,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1380,7 +1424,7 @@
         {
           "id": "burgerking-sauce-creamy-ranch",
           "name": "Sauce Creamy Ranch",
-          "price": 0.4,
+          "price": 0.44,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1402,7 +1446,7 @@
         {
           "id": "burgerking-sauce-chili-gout-cheese",
           "name": "Sauce Chili goût Cheese",
-          "price": 0.4,
+          "price": 0.44,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1424,7 +1468,7 @@
         {
           "id": "burgerking-sauce-pour-les-frites",
           "name": "Sauce pour les frites",
-          "price": 0.2,
+          "price": 0.22,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1446,7 +1490,7 @@
         {
           "id": "burgerking-sauce-ketchup",
           "name": "Sauce Ketchup",
-          "price": 0.2,
+          "price": 0.22,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1468,7 +1512,7 @@
         {
           "id": "burgerking-sauce-balsamique",
           "name": "Sauce Balsamique",
-          "price": 0.6,
+          "price": 0.66,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1490,7 +1534,7 @@
         {
           "id": "burgerking-sauce-caesar",
           "name": "Sauce Caesar",
-          "price": 0.6,
+          "price": 0.66,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1515,56 +1559,9 @@
       "category": "Salades",
       "dishes": [
         {
-          "id": "burgerking-caesar-chicken-bowl",
-          "name": "Caesar Chicken Bowl",
-          "price": 8.7,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "present",
-            "poisson": "may_contain",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un mélange de salades, un poulet croustillant, des pâtes cuisinées à l’ail et au basilic et du Grana Padano (contient de la présure)."
-        },
-        {
-          "id": "burgerking-petite-salade",
-          "name": "Petite salade",
-          "price": 2.95,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un savoureux mélange de salades avec des morceaux de Grana Padano ! (contient de la présure).",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
           "id": "burgerking-king-carotte",
           "name": "King Carotte",
-          "price": 2.1,
+          "price": 2.31,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1594,7 +1591,7 @@
         {
           "id": "burgerking-ice-burger-de-noel",
           "name": "Ice Burger de Noël",
-          "price": 3.95,
+          "price": 4.35,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1614,31 +1611,9 @@
           "description": "Découvrez l'ICE BURGER de Noël, une onctueuse glace saveur vanille accompagnée d’un nappage saveur Biscuit de Noël et d’éclats de biscuit St Michel®, le tout dans un généreux pain brioché chaud !"
         },
         {
-          "id": "burgerking-ice-burger-au-nutella",
-          "name": "Ice Burger au Nutella®",
-          "price": 3.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Découvrez le dessert glacé iconique Burger King : l’ICE BURGER associant du pain brioché avec de la glace saveur vanille, du Nutella® et des noisettes caramélisées !"
-        },
-        {
           "id": "burgerking-extra-king-fusion-de-noel",
           "name": "Extra King Fusion de Noël",
-          "price": 4.85,
+          "price": 5.34,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1660,7 +1635,7 @@
         {
           "id": "burgerking-extra-king-fusion-dubai-style",
           "name": "Extra King Fusion Dubaï Style",
-          "price": 5.2,
+          "price": 5.72,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1682,7 +1657,7 @@
         {
           "id": "burgerking-king-fusion-dubai-style",
           "name": "King Fusion Dubaï Style",
-          "price": 4.3,
+          "price": 4.73,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1704,7 +1679,7 @@
         {
           "id": "burgerking-king-fusion-au-nutella",
           "name": "King Fusion Au Nutella®",
-          "price": 4.3,
+          "price": 4.73,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1726,7 +1701,7 @@
         {
           "id": "burgerking-king-fusion-snickers",
           "name": "King Fusion Snickers®",
-          "price": 3.95,
+          "price": 4.35,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1748,7 +1723,7 @@
         {
           "id": "burgerking-king-sundae-caramel",
           "name": "King Sundae Caramel",
-          "price": 2.95,
+          "price": 3.25,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1770,7 +1745,7 @@
         {
           "id": "burgerking-king-sundae-chocolat",
           "name": "King Sundae Chocolat",
-          "price": 2.95,
+          "price": 3.25,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1792,7 +1767,7 @@
         {
           "id": "burgerking-king-sundae-vanille",
           "name": "King Sundae Vanille",
-          "price": 2.95,
+          "price": 3.25,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1814,7 +1789,7 @@
         {
           "id": "burgerking-mini-king-sundae-caramel",
           "name": "Mini King Sundae Caramel",
-          "price": 1.95,
+          "price": 2.15,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1836,7 +1811,7 @@
         {
           "id": "burgerking-mini-king-sundae-chocolat",
           "name": "Mini King Sundae Chocolat",
-          "price": 1.95,
+          "price": 2.15,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1858,7 +1833,7 @@
         {
           "id": "burgerking-mini-king-sundae-vanille",
           "name": "Mini King Sundae Vanille",
-          "price": 1.95,
+          "price": 2.15,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -1880,7 +1855,7 @@
         {
           "id": "burgerking-muffin-chocolat-noisette",
           "name": "Muffin Chocolat Noisette",
-          "price": 2.9,
+          "price": 3.19,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1902,7 +1877,7 @@
         {
           "id": "burgerking-donut-chocolat-noisette",
           "name": "Donut Chocolat Noisette",
-          "price": 2.9,
+          "price": 3.19,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1924,7 +1899,7 @@
         {
           "id": "burgerking-donut-speculoos-lotus-biscoff",
           "name": "Donut Spéculoos Lotus Biscoff®",
-          "price": 2.9,
+          "price": 3.19,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1946,7 +1921,7 @@
         {
           "id": "burgerking-cookie-duo-chocolat",
           "name": "Cookie Duo Chocolat",
-          "price": 2.9,
+          "price": 3.19,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1968,7 +1943,7 @@
         {
           "id": "burgerking-coca-cola-zero-sucres-saveur-vanille-et-creme-33cl",
           "name": "Coca-Cola® Zéro Sucres saveur Vanille et Crème 33cl",
-          "price": 2.9,
+          "price": 3.19,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1990,7 +1965,7 @@
         {
           "id": "burgerking-red-bull-wings-cup-25cl",
           "name": "Red Bull Wings Cup (25cl)",
-          "price": 3.9,
+          "price": 4.29,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2012,7 +1987,7 @@
         {
           "id": "burgerking-red-bull-mure-givree-vanille-25cl",
           "name": "Red Bull Mûre Givrée & Vanille (25cl)",
-          "price": 3.9,
+          "price": 4.29,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2034,7 +2009,7 @@
         {
           "id": "burgerking-coca-cola-zero-sucres-25cl",
           "name": "Coca-Cola Zéro Sucres® (25cl)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2056,7 +2031,7 @@
         {
           "id": "burgerking-coca-cola-zero-sucres-40cl",
           "name": "Coca-Cola Zéro Sucres® (40cl)",
-          "price": 3,
+          "price": 3.3,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2078,7 +2053,7 @@
         {
           "id": "burgerking-coca-cola-zero-sucres-50cl",
           "name": "Coca-Cola Zéro Sucres® (50cl)",
-          "price": 3.4,
+          "price": 3.74,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2100,7 +2075,7 @@
         {
           "id": "burgerking-coca-cola-25cl",
           "name": "Coca-Cola® (25cl)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2122,7 +2097,7 @@
         {
           "id": "burgerking-coca-cola-40cl",
           "name": "Coca-Cola® (40cl)",
-          "price": 3,
+          "price": 3.3,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2144,7 +2119,7 @@
         {
           "id": "burgerking-coca-cola-50cl",
           "name": "Coca-Cola® (50cl)",
-          "price": 3.4,
+          "price": 3.74,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2166,7 +2141,7 @@
         {
           "id": "burgerking-coca-cola-cherry-zero-sucres-25cl",
           "name": "Coca-Cola® Cherry Zéro Sucres (25cl)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2188,7 +2163,7 @@
         {
           "id": "burgerking-coca-cola-cherry-zero-sucres-40cl",
           "name": "Coca-Cola® Cherry Zéro Sucres (40cl)",
-          "price": 3,
+          "price": 3.3,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2210,7 +2185,7 @@
         {
           "id": "burgerking-coca-cola-cherry-zero-sucres-50cl",
           "name": "Coca-Cola® Cherry Zéro Sucres (50cl)",
-          "price": 3.4,
+          "price": 3.74,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2232,7 +2207,7 @@
         {
           "id": "burgerking-fuze-tea-peche-hibiscus-25cl",
           "name": "Fuze Tea Pêche Hibiscus (25cl)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2254,7 +2229,7 @@
         {
           "id": "burgerking-fuze-tea-peche-hibiscus-40cl",
           "name": "Fuze Tea Pêche Hibiscus (40cl)",
-          "price": 3,
+          "price": 3.3,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2276,7 +2251,7 @@
         {
           "id": "burgerking-fuze-tea-peche-hibiscus-50cl",
           "name": "Fuze Tea Pêche Hibiscus (50cl)",
-          "price": 3.4,
+          "price": 3.74,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2298,7 +2273,7 @@
         {
           "id": "burgerking-fanta-gout-original-sans-sucres-25cl",
           "name": "Fanta® Goût Original sans sucres (25cl)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2320,7 +2295,7 @@
         {
           "id": "burgerking-fanta-gout-original-sans-sucres-40cl",
           "name": "Fanta® Goût Original sans sucres (40cl)",
-          "price": 3,
+          "price": 3.3,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2342,7 +2317,7 @@
         {
           "id": "burgerking-fanta-gout-original-sans-sucres-50cl",
           "name": "Fanta® Goût Original sans sucres (50cl)",
-          "price": 3.4,
+          "price": 3.74,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2364,7 +2339,7 @@
         {
           "id": "burgerking-oasis-tropical-25cl",
           "name": "Oasis Tropical (25cl)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2386,7 +2361,7 @@
         {
           "id": "burgerking-oasis-tropical-40cl",
           "name": "Oasis Tropical (40cl)",
-          "price": 3,
+          "price": 3.3,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2408,7 +2383,7 @@
         {
           "id": "burgerking-oasis-tropical-50cl",
           "name": "Oasis Tropical (50cl)",
-          "price": 3.4,
+          "price": 3.74,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2430,7 +2405,7 @@
         {
           "id": "burgerking-sprite-gout-original-sans-sucres-25cl",
           "name": "Sprite® Goût Original sans sucres (25cl)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2452,7 +2427,7 @@
         {
           "id": "burgerking-sprite-gout-original-sans-sucres-40cl",
           "name": "Sprite® Goût Original sans sucres (40cl)",
-          "price": 3,
+          "price": 3.3,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2474,7 +2449,7 @@
         {
           "id": "burgerking-sprite-gout-original-sans-sucres-50cl",
           "name": "Sprite® Goût Original sans sucres (50cl)",
-          "price": 3.4,
+          "price": 3.74,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2496,7 +2471,7 @@
         {
           "id": "burgerking-vittel-33cl",
           "name": "Vittel® (33cl)",
-          "price": 2.7,
+          "price": 2.97,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2518,7 +2493,7 @@
         {
           "id": "burgerking-vittel-50cl",
           "name": "Vittel® (50cl)",
-          "price": 3.1,
+          "price": 3.41,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2540,7 +2515,7 @@
         {
           "id": "burgerking-perrier-33cl",
           "name": "Perrier® (33cl)",
-          "price": 2.7,
+          "price": 2.97,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2562,7 +2537,7 @@
         {
           "id": "burgerking-nectar-de-pommes-c-est-qui-le-patron-20cl",
           "name": "Nectar de pommes C'est qui le Patron ?! (20CL)",
-          "price": 2.4,
+          "price": 2.64,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2584,7 +2559,7 @@
         {
           "id": "burgerking-cafe-latte",
           "name": "Café Latté",
-          "price": 2.3,
+          "price": 2.53,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2606,7 +2581,7 @@
         {
           "id": "burgerking-cappuccino-gourmand-caramel",
           "name": "Cappuccino Gourmand Caramel",
-          "price": 2.6,
+          "price": 2.86,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2628,7 +2603,7 @@
         {
           "id": "burgerking-expresso",
           "name": "Expresso",
-          "price": 1.4,
+          "price": 1.54,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2650,7 +2625,7 @@
         {
           "id": "burgerking-cafe-allonge",
           "name": "Café allongé",
-          "price": 1.8,
+          "price": 1.98,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2672,7 +2647,7 @@
         {
           "id": "burgerking-cafe-latte-gourmand-caramel",
           "name": "Café Latte Gourmand Caramel",
-          "price": 2.6,
+          "price": 2.86,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2694,7 +2669,7 @@
         {
           "id": "burgerking-double-expresso",
           "name": "Double expresso",
-          "price": 2.1,
+          "price": 2.31,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2716,7 +2691,7 @@
         {
           "id": "burgerking-cappuccino",
           "name": "Cappuccino",
-          "price": 2.3,
+          "price": 2.53,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2738,7 +2713,7 @@
         {
           "id": "burgerking-the-fruits-rouges",
           "name": "Thé fruits rouges",
-          "price": 2.1,
+          "price": 2.31,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2760,7 +2735,7 @@
         {
           "id": "burgerking-the-vert-menthe",
           "name": "Thé vert menthe",
-          "price": 2.1,
+          "price": 2.31,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -2782,7 +2757,7 @@
         {
           "id": "burgerking-pom-potes-pomme",
           "name": "Pom'Potes® Pomme",
-          "price": 1.9,
+          "price": 2.09,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2804,7 +2779,7 @@
         {
           "id": "burgerking-king-yaourt",
           "name": "King Yaourt",
-          "price": 1.9,
+          "price": 2.09,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2826,7 +2801,7 @@
         {
           "id": "burgerking-boisson-de-noel-au-cacao",
           "name": "Boisson de Noël au Cacao",
-          "price": 2.6,
+          "price": 2.86,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2848,7 +2823,7 @@
         {
           "id": "burgerking-pommes-a-croquer-c-est-qui-le-patron",
           "name": "Pommes à croquer C'est qui le Patron ?!",
-          "price": 2,
+          "price": 2.2,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

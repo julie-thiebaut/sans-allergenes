@@ -28,47 +28,6 @@
           "description": "Déclinaison des entrées de la carte"
         },
         {
-          "id": "zenchef-1474810-gravelax-de-saumon-vierge-mangue-vinaigrette-passion",
-          "name": "Gravelax de saumon, vierge mangue, vinaigrette passion",
-          "price": 11,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1474811-boudin-noir-laque-au-cidre-chou-fleur-au-camembert-echalotes",
-          "name": "Boudin noir laqué au cidre, chou-fleur au camembert, échalotes en 2 façons",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "zenchef-1370227-ardoise-de-charcuteries",
           "name": "Ardoise de charcuteries",
           "price": 16,
@@ -91,25 +50,70 @@
           "description": "Selon le marché"
         },
         {
-          "id": "zenchef-1474812-oeuf-parfait-veloute-de-topinambours-huile-de-noix",
-          "name": "Oeuf parfait, velouté de topinambours, huile de noix",
+          "id": "zenchef-1517375-merlu-fume",
+          "name": "Merlu fumé",
+          "price": 10,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "poireau confit crème de raifort"
+        },
+        {
+          "id": "zenchef-1517398-opera-de-foie-gras-mi-cuit",
+          "name": "Opéra de foie gras mi-cuit",
+          "price": 15,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "pain d'épices, gelée au Lillet rouge"
+        },
+        {
+          "id": "zenchef-1517405-veloute-de-potimarrons",
+          "name": "Velouté de potimarrons",
           "price": 9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
-            "celeri": "not_declared",
+            "celeri": "present",
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Espuma de fromage frais, copeaux de veille mimolette"
         }
       ]
     },
@@ -117,9 +121,9 @@
       "category": "Plats",
       "dishes": [
         {
-          "id": "zenchef-1474813-quasi-de-veau-poele-gratin-dauphinois-jus-aux-herbes",
-          "name": "Quasi de veau poêlé, gratin dauphinois, jus aux herbes",
-          "price": 23,
+          "id": "zenchef-1517414-supreme-de-pintade",
+          "name": "Suprême de pintade",
+          "price": 22,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -135,19 +139,20 @@
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Façon grand-mère, carottes rôties, crémeux de châtaignes"
         },
         {
-          "id": "zenchef-1475058-poelee-de-gambas-puree-de-patates-douces-a-la-vanille-sauce-",
-          "name": "Poêlée de gambas, purée de patates douces à la vanille, sauce terriyaki",
-          "price": 22,
+          "id": "zenchef-1517420-la-peche-du-jour",
+          "name": "La pêche du jour",
+          "price": 24,
           "allergens": {
             "gluten": "not_declared",
-            "crustaces": "present",
+            "crustaces": "not_declared",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "poisson": "present",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -156,16 +161,17 @@
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Légumes d'hiver rôtis, beurre d'agrumes (selon le marché)"
         },
         {
-          "id": "zenchef-1475059-tarte-croustillante-de-courge-spaghetti-au-bleu-creme-de-mor",
-          "name": "Tarte croustillante de courge spaghetti au bleu, crème de morilles",
+          "id": "zenchef-1517422-tarte-fine-aux-champignons",
+          "name": "Tarte fine aux champignons",
           "price": 19,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -177,7 +183,8 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Jaune d'oeuf coulant, salade d'herbes"
         }
       ]
     },
@@ -185,8 +192,8 @@
       "category": "LE COIN DU BOEUF",
       "dishes": [
         {
-          "id": "zenchef-1370222-faux-filet-grille-aux-echalotes",
-          "name": "Faux Filet grillé aux échalotes",
+          "id": "zenchef-1370222-faux-filet-grille-beurre-maitre-d-hotel",
+          "name": "Faux Filet grillé beurre maitre d'hotel",
           "price": 25,
           "allergens": {
             "gluten": "not_declared",
@@ -276,8 +283,8 @@
           }
         },
         {
-          "id": "zenchef-1475060-poire-pochee-au-vin-jaune-parfait-glace-au-noix-raisin-au-ti",
-          "name": "Poire pochée au vin jaune, parfait glacé au noix, raisin au Timut, coulis de cassis",
+          "id": "zenchef-1517426-baba-au-rhum",
+          "name": "Baba au rhum",
           "price": 9,
           "allergens": {
             "gluten": "present",
@@ -287,19 +294,20 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "compotée de mangues et fruits de la passion"
         },
         {
-          "id": "zenchef-1475061-pomme-rotie-sauce-caramel-glace-au-yaourt",
-          "name": "Pomme rôtie sauce caramel, glace au yaourt",
-          "price": 9,
+          "id": "zenchef-1517429-quenelle-de-chocolat",
+          "name": "Quenelle de chocolat",
+          "price": 8,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -315,14 +323,15 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Tuile \"mendiant\", coulis exotique"
         },
         {
-          "id": "zenchef-1475062-comme-un-banofee-moelleux-pecan-bananes-caramelisees-mousse-",
-          "name": "Comme un Banofee, moelleux pécan, bananes caramélisées, mousse Dulcey",
+          "id": "zenchef-1517431-souffle-glace-au-cointreau",
+          "name": "Soufflé glacé au cointreau",
           "price": 9,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
@@ -333,7 +342,7 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }

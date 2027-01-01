@@ -71,7 +71,7 @@
         {
           "id": "le-voltaire-salade-d-endives-au-roquefort-pommes-et-noix",
           "name": "Salade d'endives au roquefort, pommes et noix",
-          "price": 27,
+          "price": 28,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -93,7 +93,7 @@
           "id": "le-voltaire-betterave-rouge-et-avocat",
           "name": "Betterave rouge et avocat",
           "description": "Huile d'olive et citron.",
-          "price": 28,
+          "price": 29,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -114,7 +114,7 @@
         {
           "id": "le-voltaire-rosace-d-avocat-et-pamplemousse",
           "name": "Rosace d'avocat et pamplemousse",
-          "price": 28,
+          "price": 29,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -157,7 +157,7 @@
           "id": "le-voltaire-salade-de-champignons-a-l-huile-d-olive-et-au-citron",
           "name": "Salade de champignons à l'huile d'olive et au citron",
           "description": "Parmesan.",
-          "price": 26,
+          "price": 27,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -179,7 +179,7 @@
           "id": "le-voltaire-saumon-d-ecosse-label-rouge",
           "name": "Saumon d'Écosse Label Rouge",
           "description": "Fumé par nos soins, crème acidulée, pommes rattes.",
-          "price": 42,
+          "price": 45,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -221,7 +221,7 @@
         {
           "id": "le-voltaire-salade-de-tourteau-frais-au-basilic",
           "name": "Salade de tourteau frais au basilic",
-          "price": 55,
+          "price": 60,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "present",
@@ -243,7 +243,7 @@
           "id": "le-voltaire-salade-de-haricots-verts",
           "name": "Salade de haricots verts",
           "description": "Fond d'artichaut, foie gras de canard frais maison.",
-          "price": 49,
+          "price": 51,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -264,8 +264,8 @@
         {
           "id": "le-voltaire-escargots-de-bourgogne-sauvages",
           "name": "Escargots de Bourgogne sauvages",
-          "description": "Les 6 : 19,50 € ; les 12 : 39 €.",
-          "price": 19.5,
+          "description": "Les 6 : 21 € ; les 12 : 42 €.",
+          "price": 21,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -286,7 +286,7 @@
         {
           "id": "le-voltaire-terrine-de-foie-gras-maison-au-porto",
           "name": "Terrine de foie gras maison au porto",
-          "price": 58,
+          "price": 60,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -347,9 +347,30 @@
           }
         },
         {
+          "id": "le-voltaire-oeuf-mayonnaise-francois-joseph",
+          "name": "Œuf mayonnaise François-Joseph",
+          "price": 85,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "le-voltaire-omelette-a-l-emmental",
           "name": "Omelette à l'emmental",
-          "price": 22.5,
+          "price": 25,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -461,7 +482,7 @@
         {
           "id": "le-voltaire-daurade-royale-sauvage-a-la-plancha-au-romarin",
           "name": "Daurade royale sauvage à la plancha, au romarin",
-          "price": 62,
+          "price": 64,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -482,7 +503,7 @@
         {
           "id": "le-voltaire-turbot-sauvage-a-la-plancha-sauce-bearnaise",
           "name": "Turbot sauvage à la plancha, sauce béarnaise",
-          "price": 99,
+          "price": 110,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -503,7 +524,7 @@
         {
           "id": "le-voltaire-turbot-sauvage-poche-sauce-hollandaise",
           "name": "Turbot sauvage poché, sauce hollandaise",
-          "price": 99,
+          "price": 110,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -525,7 +546,7 @@
           "id": "le-voltaire-quenelles-de-turbot-sauvage",
           "name": "Quenelles de turbot sauvage",
           "description": "Duxelles de champignons, sauce hollandaise.",
-          "price": 50.5,
+          "price": 53,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -546,7 +567,7 @@
         {
           "id": "le-voltaire-sole-meuniere",
           "name": "Sole meunière",
-          "price": 82,
+          "price": 89,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -567,7 +588,7 @@
         {
           "id": "le-voltaire-poussin-roti-a-l-estragon",
           "name": "Poussin rôti à l'estragon",
-          "price": 49,
+          "price": 51,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -588,7 +609,7 @@
         {
           "id": "le-voltaire-carre-d-agneau-en-croute-d-herbes",
           "name": "Carré d'agneau en croûte d'herbes",
-          "price": 58,
+          "price": 59,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -652,7 +673,7 @@
         {
           "id": "le-voltaire-filet-de-boeuf-a-la-plancha-sauce-bearnaise",
           "name": "Filet de bœuf à la plancha, sauce béarnaise",
-          "price": 65,
+          "price": 69,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -673,7 +694,7 @@
         {
           "id": "le-voltaire-filet-de-boeuf-sauce-moutarde",
           "name": "Filet de bœuf, sauce moutarde",
-          "price": 67,
+          "price": 72,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -694,7 +715,7 @@
         {
           "id": "le-voltaire-filet-de-boeuf-sauce-au-poivre",
           "name": "Filet de bœuf, sauce au poivre",
-          "price": 70,
+          "price": 79,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -715,7 +736,7 @@
         {
           "id": "le-voltaire-steak-tartare-dans-le-filet",
           "name": "Steak tartare dans le filet",
-          "price": 50.5,
+          "price": 55,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -849,6 +870,28 @@
           "name": "Blanquette de veau à l'ancienne",
           "description": "Riz pilaf.",
           "price": 62,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "le-voltaire-noix-de-ris-de-veau-a-la-truffe-noire",
+          "name": "Noix de ris de veau à la truffe noire",
+          "description": "Jus corsé.",
+          "price": 89,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

@@ -236,6 +236,28 @@
       "category": "Sweet Bowls",
       "dishes": [
         {
+          "id": "wild-acai-bowl",
+          "name": "Acai Bowl",
+          "description": "Açaï, banane, wild granola, fruits frais, lait d’amande",
+          "price": 13.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
           "id": "wild-porridge",
           "name": "Porridge",
           "description": "Avoine, figue, noisette, cannelle, fruits frais, lait d’amande",
@@ -285,28 +307,6 @@
       "category": "Healthy Desserts",
       "dishes": [
         {
-          "id": "wild-banana-cake",
-          "name": "Banana Cake",
-          "description": "Banane, farine de riz, noisette, flocon de sarrasin, noix de coco râpée, farine de riz blanc, muscade, cannelle",
-          "price": 7,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
           "id": "wild-blueberry-scone",
           "name": "Blueberry Scone",
           "description": "Poudre d’amande, myrtille, vanille, lait de coco",
@@ -349,6 +349,28 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
+        },
+        {
+          "id": "wild-banana-cake",
+          "name": "Banana Cake",
+          "description": "Banane, farine de riz, noisette, flocon de sarrasin, noix de coco râpée, farine de riz blanc, muscade, cannelle",
+          "price": 7,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
         }
       ]
     },
@@ -381,6 +403,50 @@
           "id": "wild-drive-me-mango-lait-d-avoine",
           "name": "Drive Me Mango (lait d'avoine)",
           "description": "Mangue, graines de chia, citron vert, cardamome, datte, lait d’amande. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 11.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-dr-green-lait-d-amande",
+          "name": "Dr Green (lait d'amande)",
+          "description": "Menthe, kale, banane, herbe de blé, spiruline, chlorelle, lait d’amande",
+          "price": 11.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-dr-green-lait-d-avoine",
+          "name": "Dr Green (lait d'avoine)",
+          "description": "Menthe, kale, banane, herbe de blé, spiruline, chlorelle, lait d’amande. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 11.5,
           "allergens": {
             "gluten": "not_declared",
@@ -452,28 +518,6 @@
           "id": "wild-keep-it-clean",
           "name": "Keep it Clean",
           "description": "Céleri, concombre, gingembre, citron, persil",
-          "price": 8.2,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-better-than-botox",
-          "name": "Better than Botox",
-          "description": "Pomme, concombre, betterave, grenade, aloe vera. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 7.9,
           "allergens": {
             "gluten": "not_declared",
@@ -484,7 +528,7 @@
             "soja": "not_declared",
             "lait": "unknown",
             "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
+            "celeri": "present",
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
@@ -513,12 +557,56 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
+        },
+        {
+          "id": "wild-better-than-botox",
+          "name": "Better than Botox",
+          "description": "Pomme, concombre, betterave, grenade, aloe vera. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
         }
       ]
     },
     {
       "category": "Mylks",
       "dishes": [
+        {
+          "id": "wild-hollyweed",
+          "name": "Hollyweed",
+          "description": "Ashwagandha, lait de cajou, fleur d’oranger, vanille",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
         {
           "id": "wild-collagen-matcha-mylk",
           "name": "Collagen Matcha Mylk",
@@ -567,6 +655,28 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
+        },
+        {
+          "id": "wild-gut-shot",
+          "name": "Gut Shot",
+          "description": "Vinaigre de cidre, citron, gingembre, eau filtrée. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
         }
       ]
     },
@@ -596,9 +706,9 @@
           }
         },
         {
-          "id": "wild-black-lemonade",
-          "name": "Black lemonade",
-          "description": "Charbon actif, vinaigre de cidre, érable, eau filtrée. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "id": "wild-it-s-britney-b-tch",
+          "name": "It’s Britney B*tch",
+          "description": "Eau filtrée, cerise, collagène vegan. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 6.5,
           "allergens": {
             "gluten": "not_declared",

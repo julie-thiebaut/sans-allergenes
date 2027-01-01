@@ -6,6 +6,50 @@
       "category": "Burgers",
       "dishes": [
         {
+          "id": "burgerking-master-rosti-cantal-de-noel",
+          "name": "Master Rösti Cantal de Noël",
+          "price": 13.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le seul repas de Noël qui ne vous demandera pas de rester assis pendant 6 heures ! Pour les fêtes, découvrez le Master Rösti Cantal de Noël : une viande grillée à la flamme, deux tranches de Cantal, une galette de pomme de terre au cheddar, des oignons fondants et des oignons croustillants accompagnés de sa sauce cuisinée arôme truffe et d'une sauce crémeuse à l'oignon, le tout dans un pain brioché moelleux."
+        },
+        {
+          "id": "burgerking-master-poulet-cantal-noel",
+          "name": "Master Poulet Cantal Noël",
+          "price": 11.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le seul repas de Noël qui ne vous demandera pas de rester assis pendant 6 heures ! Pour les fêtes, découvrez le Master Poulet Cantal de Noël : un poulet 100% issu de filets enrobé d'une panure ultra croustillante, deux tranches de Cantal, des oignons fondants et des oignons croustillants accompagnés de sa sauce cuisinée arôme truffe et d'une sauce crémeuse à l'oignon, le tout dans un pain brioché moelleux."
+        },
+        {
           "id": "burgerking-master-poulet-raclette-fumee",
           "name": "Master Poulet Raclette Fumée",
           "price": 10.5,
@@ -742,7 +786,7 @@
         {
           "id": "burgerking-nuggets-caviar",
           "name": "Nuggets & Caviar",
-          "price": 19.9,
+          "price": 14.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1482,40 +1526,18 @@
       "category": "Desserts & Boissons",
       "dishes": [
         {
-          "id": "burgerking-ice-burger-de-noel",
-          "name": "Ice Burger de Noël",
-          "price": 3.95,
+          "id": "burgerking-ice-burger-au-nutella",
+          "name": "Ice Burger au Nutella®",
+          "price": 3.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Découvrez l'ICE BURGER de Noël, une onctueuse glace saveur vanille accompagnée d’un nappage saveur Biscuit de Noël et d’éclats de biscuit St Michel®, le tout dans un généreux pain brioché chaud !"
-        },
-        {
-          "id": "burgerking-extra-king-fusion-de-noel",
-          "name": "Extra King Fusion de Noël",
-          "price": 5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
             "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "may_contain",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "may_contain",
@@ -1523,7 +1545,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Une onctueuse glace saveur vanille accompagnée d’un savoureux nappage saveur Biscuit de Noël et d’éclats de galettes St Michel®, le tout surmonté d’un délicieux Petit bonhomme de Noël !"
+          "description": "Découvrez le dessert glacé iconique Burger King : l’ICE BURGER associant du pain brioché avec de la glace saveur vanille, du Nutella® et des noisettes caramélisées !"
         },
         {
           "id": "burgerking-extra-king-fusion-dubai-style",
@@ -2408,7 +2430,7 @@
         {
           "id": "burgerking-vittel-50cl",
           "name": "Vittel® (50cl)",
-          "price": 3.1,
+          "price": 3.4,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2514,6 +2536,28 @@
             "mollusques": "not_declared"
           },
           "description": "Envie d’une gorgée de bonne humeur ? Laissez-vous tenter par notre délicieux Cappuccino Gourmand Caramel avec du lait C’est qui le Patron ?!®, de la crème fouettée et du nappage caramel."
+        },
+        {
+          "id": "burgerking-expresso",
+          "name": "Expresso",
+          "price": 1.5,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Envie d'une gorgée de bonne humeur ? Laissez-vous tenter par nos cafés ou nos thés."
         },
         {
           "id": "burgerking-cafe-allonge",
@@ -2690,28 +2734,6 @@
             "mollusques": "not_declared"
           },
           "description": "Un yaourt à boire à l'arôme naturel de fraise"
-        },
-        {
-          "id": "burgerking-boisson-de-noel-au-cacao",
-          "name": "Boisson de Noël au Cacao",
-          "price": 2.6,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Laissez-vous tenter par notre délicieuse boisson au cacao, sublimée par de la crème fouettée, des éclats de galettes St Michel® et un onctueux nappage saveur Biscuit de Noël !"
         },
         {
           "id": "burgerking-pommes-a-croquer-c-est-qui-le-patron",

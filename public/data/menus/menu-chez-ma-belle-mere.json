@@ -99,14 +99,58 @@
       "category": "Entrées",
       "dishes": [
         {
-          "id": "chez-ma-belle-mere-poireaux-vinaigrette",
-          "name": "Poireaux vinaigrette",
-          "description": "Vinaigrette à la graine de moutarde à l'ancienne.",
-          "price": 9,
+          "id": "chez-ma-belle-mere-tournedos-de-saumon",
+          "name": "Tournedos de saumon",
+          "description": "Fondue de poireaux et bisque de homard.",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chez-ma-belle-mere-rillettes-de-sardines",
+          "name": "Rillettes de sardines",
+          "description": "Pain toasté.",
+          "price": 7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "chez-ma-belle-mere-oeuf-mayonnaise",
+          "name": "Œuf mayonnaise",
+          "description": "Mesclun de salade aux 3 graines, chips de lard.",
+          "price": 8,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -115,7 +159,7 @@
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -278,28 +322,6 @@
     {
       "category": "Salades",
       "dishes": [
-        {
-          "id": "chez-ma-belle-mere-salade-orientale-comme-un-couscous",
-          "name": "Salade orientale, comme un couscous",
-          "description": "Boulgour au curry, légumes au cumin (carotte, courgette, patate douce, betterave Chioggia, pois chiche, maïs, fève) et raisins secs.",
-          "price": 16,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "chez-ma-belle-mere-salade-chinoise",
           "name": "Salade chinoise",
@@ -536,10 +558,10 @@
         {
           "id": "chez-ma-belle-mere-aubergine-rotie-a-la-provencale",
           "name": "Aubergine rôtie à la provençale",
-          "description": "Feta et noisettes torréfiées, salade de boulgour.",
+          "description": "Feta et noisettes torréfiées, salade de pousses d'épinards.",
           "price": 19,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",

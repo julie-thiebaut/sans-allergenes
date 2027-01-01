@@ -8,7 +8,7 @@
         {
           "id": "nomilk-cote-sale-oeufs-brouilles-au-comte",
           "name": "Œufs brouillés au comté",
-          "description": "Fromage frais, poêlée de champignons, salade, pain grillé.",
+          "description": "Fromage frais, poêlée de champignons, salade, pain au levain toasté.",
           "price": 12.5,
           "allergens": {
             "gluten": "present",
@@ -38,32 +38,7 @@
         {
           "id": "nomilk-douceurs-bowl-noisette",
           "name": "Bowl noisette",
-          "description": "Yaourt végétal, purée de noisette, granola maison, fruits de saison.",
-          "price": 6,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
-          "id": "nomilk-douceurs-overnight-oats",
-          "name": "Overnight oats",
-          "description": "Préparé la veille au soir pour le lendemain matin.",
+          "description": "Yaourt végétal, purée de noisette, fruits de saison, noisettes.",
           "price": 6,
           "allergens": {
             "gluten": "present",
@@ -163,6 +138,27 @@
       "category": "Pâtisseries",
       "dishes": [
         {
+          "id": "nomilk-patisseries-banana-bread-toaste-puree-de-noisettes",
+          "name": "Banana bread toasté, purée de noisettes",
+          "price": 5.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "nomilk-patisseries-cookie-cake-aux-pepites-de-chocolat",
           "name": "Cookie cake aux pépites de chocolat",
           "price": 3.5,
@@ -185,51 +181,6 @@
           "tags": [
             "vegan"
           ]
-        },
-        {
-          "id": "nomilk-patisseries-pumpkin-crumble-cake",
-          "name": "Pumpkin crumble cake",
-          "price": 5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
-          "id": "nomilk-patisseries-banana-bread",
-          "name": "Banana bread",
-          "price": 5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
         }
       ]
     }

@@ -6,79 +6,36 @@
       "category": "En ce moment",
       "dishes": [
         {
-          "id": "bomaye-pain-chaud-fourre",
-          "name": "PAIN CHAUD FOURRÉ",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Inspiration de nos burgers mais en version sucré.",
-          "price": 5.9
-        },
-        {
-          "id": "bomaye-mikates-nappage-topping",
-          "name": "MIKATES + Nappage + Toppings",
+          "id": "bomaye-le-yasuke",
+          "name": "LE YASUKE · AVEC FRITES",
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Inspiré par la recette de la mère de Laurent - RDC. Ingrédients : Petite faim : 6 beignets, Grosse faim: 6 beignets, On partage : 9 beignets."
-        },
-        {
-          "id": "bomaye-nuggets-maison",
-          "name": "Nuggets maison",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Nuggets maison avec du poulet mariné 48h.",
-          "price": 3.9
-        },
-        {
-          "id": "bomaye-spicy-wrap",
-          "name": "Spicy wrap",
-          "allergens": {
-            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Burger afro-jap · Bomaye x Chef Nabil. Ingrédients : Bun brioché au charbon, Wagyu 100 g aux épices dibi de Côte d'Ivoire, grillé façon yakiniku, Cheddar maturé, Feuille de shiso, Shiitaké noisette, Sauce umami, chou rouge, mayo coco & teriyaki, Ketchup à l'hibiscus du Sénégal, Pili-pili du Congo.",
+          "price": 24.9
+        },
+        {
+          "id": "bomaye-bowl-yasuke",
+          "name": "BOWL YASUKE",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
@@ -89,11 +46,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Inspiré de l’amour du piment du continent africain."
+          "description": "Bowl japo-africain · Bomaye x Chef Nabil. Ingrédients : Poulet braisé aux épices dibi, Riz cassé épicé, Alloco, Patate douce rôtie, Sauce umami (chou rouge, mayo coco & teriyaki), Ketchup à l'hibiscus piquant du Sénégal, Shiitaké noisette.",
+          "price": 16.9
         },
         {
-          "id": "bomaye-champion-ile-de-france-2026",
-          "name": "CHAMPION ILE DE FRANCE 2026",
+          "id": "bomaye-peanut-punch",
+          "name": "PEANUT PUNCH",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -101,7 +59,7 @@
             "poisson": "not_declared",
             "arachides": "present",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -110,7 +68,8 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Inspiré de l'Afrique de l'Ouest. Ingrédients : Bun brioché, Banane plantain smashée, Cheddar maturé, Sauce ketchup au bissap, Steak black angus maturé, Sauce mafé (cacahuète, tomate), Pickliz haïtien (chou, carotte, oignons, citron), Poivre de Penja (Cameroun), Cacahuète torréfiée (Togo)."
+          "description": "Inspiré de la Jamaïque · Collab Alie x Bomaye. Ingrédients : Cacahuète torréfiée, Lait de coco, Noix de muscade, Vanille.",
+          "price": 7
         }
       ]
     },
@@ -159,7 +118,7 @@
             "mollusques": "not_declared"
           },
           "description": "Inspiré par le poulet Yassa - Sénégal. Ingrédients : Bun brioché, Poulet mariné dans 10 épices et frit, Sauce aux oignons et yassa (citron, moutarde), Cheddar infusé au poivre de Penja, Mesclun.",
-          "price": 11.9
+          "price": 12.9
         },
         {
           "id": "bomaye-babi-la-douce",
@@ -248,6 +207,50 @@
           },
           "description": "Les codes d’un cheeseburger avec un ketchup au bissap. Ingrédients : Bun maison brioché, Steak Black Angus*, Ketchup au bissap, Cheddar mature.",
           "price": 12.9
+        },
+        {
+          "id": "bomaye-spicy-wrap",
+          "name": "SPICY WRAP",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Inspiré de l’amour du piment du continent africain.",
+          "price": 11.9
+        },
+        {
+          "id": "bomaye-champion-ile-de-france-2026",
+          "name": "CHAMPION D'ÎLE-DE-FRANCE 2026",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Inspiré de l'Afrique de l'Ouest. Ingrédients : Bun brioché, Banane plantain smashée, Cheddar maturé, Sauce ketchup au bissap, Steak black angus maturé, Sauce mafé (cacahuète, tomate), Pickliz haïtien (chou, carotte, oignons, citron), Poivre de Penja (Cameroun), Cacahuète torréfiée (Togo).",
+          "price": 14.9
         }
       ]
     },
@@ -424,7 +427,7 @@
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -510,6 +513,28 @@
           },
           "description": "Inspiré de notre recherche des meilleures frites. Ingrédients : Frites maison.",
           "price": 4.9
+        },
+        {
+          "id": "bomaye-nuggets-maison",
+          "name": "NUGGETS MAISON",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Nuggets maison avec du poulet mariné 48h.",
+          "price": 3.9
         },
         {
           "id": "bomaye-salade",
@@ -630,121 +655,6 @@
           },
           "description": "Prononcé “Gouje Gouje”, ceci est un gâteau traditionnel malgache. Ingrédients : Vanille, Cannelle, Lait, Sésame, Noix de coco.",
           "price": 6.9
-        }
-      ]
-    },
-    {
-      "category": "Boisson",
-      "dishes": [
-        {
-          "id": "bomaye-bissap-maison",
-          "name": "BISSAP RECETTE MAISON",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Bissap recette original Bomaye. Ingrédients : Fleur d’hibiscus, Menthe, Vanille, Fleur d’orangers.",
-          "price": 5
-        },
-        {
-          "id": "bomaye-bissap-maison-fizz",
-          "name": "BISSAP MAISON FIZZ",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Bissap maison pétillante. Ingrédients : Fleur d’hibiscus, Menthe, Vanille, Fleur d’orangers, Des bulles.",
-          "price": 6
-        },
-        {
-          "id": "bomaye-just-de-gingembre-doux-maison",
-          "name": "JUS DE GINGEMBRE DOUX RECETTE MAISON",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Boisson recette original bomaye. Ingrédients : Gingembre frais, Ananas.",
-          "price": 5
-        },
-        {
-          "id": "bomaye-bissap-recette-maison-1-litre-12eu",
-          "name": "BISSAP RECETTE MAISON 1 LITRE",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Bissap recette original Bomaye. Ingrédients : Fleur d’hibiscus, Menthe, Vanille, Fleur d’orangers.",
-          "price": 12
-        },
-        {
-          "id": "bomaye-just-de-gingembre-doux-recette-maison-1-litre-12eu",
-          "name": "JUS DE GINGEMBRE DOUX RECETTE MAISON 1 LITRE",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Boisson recette original bomaye. Ingrédients : Gingembre frais, Ananas.",
-          "price": 12
         }
       ]
     }

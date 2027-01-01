@@ -28,8 +28,8 @@
           }
         },
         {
-          "id": "halle-aux-grains-maigre-de-ligne-marine-en-copeaux-tendres",
-          "name": "Maigre de ligne mariné en copeaux tendres",
+          "id": "halle-aux-grains-sama-de-ligne-de-saint-jean-de-luz-marine",
+          "name": "Sama de ligne de Saint-Jean-de-Luz mariné",
           "description": "Tel un beurre blanc au malt de blé torréfié, niac blé et cardamome.",
           "price": 29,
           "allergens": {
@@ -50,19 +50,19 @@
           }
         },
         {
-          "id": "halle-aux-grains-poulpe-de-galice-juste-raidi",
-          "name": "Poulpe de Galice juste raidi",
-          "description": "Polenta au chanvre et beurre citronné, touches de piment et ail confit.",
+          "id": "halle-aux-grains-poulpe-de-galice-laque-de-langoustines",
+          "name": "Poulpe de Galice laqué de langoustines",
+          "description": "Chou rave et ajo blanco de macadamia, grué de cacao et touches de persil.",
           "price": 33,
           "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
+            "gluten": "present",
+            "crustaces": "present",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -99,9 +99,9 @@
       "category": "Plats",
       "dishes": [
         {
-          "id": "halle-aux-grains-gnocchis-d-heliantis-poches-dans-un-beurre-noisette",
-          "name": "Gnocchis d'héliantis pochés dans un beurre noisette",
-          "description": "Chicorée, millet et huile d'estragon, tour de moulin aux épices chaudes.",
+          "id": "halle-aux-grains-cannelloni-de-celeri-rave-d-ile-de-france",
+          "name": "Cannelloni de céleri rave d'Île-de-France",
+          "description": "Juste farcis de champignons, noisette et truffe noire, extrait de vin blanc et boulgour de blé.",
           "price": 37,
           "allergens": {
             "gluten": "present",
@@ -111,7 +111,7 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -121,9 +121,9 @@
           }
         },
         {
-          "id": "halle-aux-grains-lieu-jaune-de-ligne-de-saint-jean-de-luz-poele",
-          "name": "Lieu jaune de ligne de Saint-Jean-de-Luz poêlé",
-          "description": "Chou pointu du Perche et algue kombu, niac amarante et poivre vert.",
+          "id": "halle-aux-grains-saint-jacques-des-cotes-normandes-dorees",
+          "name": "Saint-Jacques des côtes normandes dorées",
+          "description": "Jus réduit au gingembre et chou pointu, niac amarante et poivre blanc.",
           "price": 45,
           "allergens": {
             "gluten": "not_declared",
@@ -167,7 +167,7 @@
         {
           "id": "halle-aux-grains-piece-de-cerf-de-l-aveyron-rotie-au-four",
           "name": "Pièce de cerf de l'Aveyron rôtie au four",
-          "description": "Riz vénéré et légumes racines, tour de moulin poivré.",
+          "description": "Purée de coing et échalote confite, niac genièvre et tournesol.",
           "price": 49,
           "allergens": {
             "gluten": "present",
@@ -378,9 +378,9 @@
           }
         },
         {
-          "id": "halle-aux-grains-tarte-fine-aux-champignons-de-l-automne",
-          "name": "Tarte fine aux champignons de l'automne",
-          "description": "Fromage de Laguiole et pâte de noix, touche d'herbes fraîches.",
+          "id": "halle-aux-grains-tarte-fine-au-celeri-rave",
+          "name": "Tarte fine au céleri-rave",
+          "description": "Confit et rôti à l'huile de noisette, gomasio de noisettes et poivre blanc.",
           "price": 19,
           "allergens": {
             "gluten": "present",
@@ -390,8 +390,8 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "present",
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
@@ -484,28 +484,6 @@
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "halle-aux-grains-flan",
-          "name": "Flan",
-          "description": "Praliné à la graine de courge, la part.",
-          "price": 8,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",

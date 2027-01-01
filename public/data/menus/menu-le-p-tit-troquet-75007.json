@@ -6,35 +6,14 @@
       "category": "ENTREES A LA CARTE",
       "dishes": [
         {
-          "id": "zenchef-1187836-oeuf-parfait-puree-de-courge-butternut-champignons-de-saison",
-          "name": "ŒUF PARFAIT, PURÉE DE COURGE BUTTERNUT, CHAMPIGNONS DE SAISON, ÉMULSION DE PECCORINO",
-          "price": 16,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1187837-pate-en-croute-d-automne-biche-veau-cochon-fermier",
-          "name": "PÂTÉ EN CROÛTE D’AUTOMNE, BICHE, VEAU, COCHON FERMIER",
+          "id": "zenchef-1187836-poisson-marine-selon-arrivage-avocat-vinaigrette-agrumes-gin",
+          "name": "POISSON MARINÉ (selon arrivage), AVOCAT, VINAIGRETTE AGRUMES GINGEMBRE, TARAMA",
           "price": 18,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
-            "poisson": "not_declared",
+            "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
@@ -48,29 +27,29 @@
           }
         },
         {
-          "id": "zenchef-1261401-tartare-de-st-jacques-leche-de-tigre-liveche-kiwi-radis-red-",
-          "name": "TARTARE DE ST JACQUES, LECHE DE TIGRE LIVÈCHE KIWI, RADIS RED ET GREEN MEAT",
-          "price": 19,
+          "id": "zenchef-1187837-cremeux-de-petits-epeautres-st-jacques-confiture-d-algue-nor",
+          "name": "CRÉMEUX DE PETITS ÉPEAUTRES, ST JACQUES, CONFITURE D’ALGUE NORI, JUS YUZU KOSHO",
+          "price": 20,
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "present"
           }
         },
         {
-          "id": "zenchef-1187838-soupe-a-l-oignon-gratinee-au-comte-et-beaufort",
-          "name": "SOUPE À L’OIGNON GRATINÉE AU COMTÉ ET BEAUFORT",
+          "id": "zenchef-1261401-coques-puree-de-cresson-choux-fleurs-crunchy-panko-persil-bo",
+          "name": "COQUES, PURÉE DE CRESSON, CHOUX FLEURS, CRUNCHY PANKO PERSIL, BOUILLON COQUILLAGES",
           "price": 16,
           "allergens": {
             "gluten": "present",
@@ -84,14 +63,35 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        },
+        {
+          "id": "zenchef-1187838-veloute-de-topinambours-boudin-blanc-siphon-pomme-de-terre-f",
+          "name": "VELOUTÉ DE TOPINAMBOURS, BOUDIN BLANC, SIPHON POMME DE TERRE FUMÉE, NOISETTES",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
         },
         {
-          "id": "zenchef-800511-foie-gras-de-canard-des-landes-mi-cuit-chutney-raisins-et-fi",
-          "name": "FOIE GRAS DE CANARD DES LANDES MI-CUIT, CHUTNEY RAISINS ET FIGUES",
+          "id": "zenchef-800511-foie-gras-de-canard-des-landes-mi-cuit-chutney-poire",
+          "name": "FOIE GRAS DE CANARD DES LANDES MI-CUIT, CHUTNEY POIRE",
           "price": 25,
           "allergens": {
             "gluten": "not_declared",
@@ -108,7 +108,8 @@
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "(+9€) dans les menus Déjeuner"
         }
       ]
     },
@@ -116,34 +117,13 @@
       "category": "PLATS A LA CARTE",
       "dishes": [
         {
-          "id": "zenchef-1187839-chou-farci-embeurree-de-chou-jus-de-cuisson",
-          "name": "CHOU FARCI, EMBEURRÉE DE CHOU, JUS DE CUISSON",
+          "id": "zenchef-1187839-volaille-de-challans-sauce-poulette-presse-de-pomme-de-terre",
+          "name": "VOLAILLE DE CHALLANS, SAUCE POULETTE, PRESSÉ DE POMME DE TERRE, SHITAKÉ",
           "price": 26,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-465462-magret-de-canard-aux-kumquats-celeri-rave-laque-au-miso-blan",
-          "name": "MAGRET DE CANARD AUX KUMQUATS, CÉLERI RAVE LAQUÉ AU MISO BLANC, PURÉE DE PATATE DOUCE",
-          "price": 28,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -158,8 +138,29 @@
           }
         },
         {
-          "id": "zenchef-1399448-aile-de-raie-a-la-grenobloise-pomme-de-terre-vapeur",
-          "name": "AILE DE RAIE À LA GRENOBLOISE, POMME DE TERRE VAPEUR",
+          "id": "zenchef-465462-pave-de-biche-sauce-poivrade-flan-de-celeri-rave-marrons",
+          "name": "PAVÉ DE BICHE SAUCE POIVRADE, FLAN DE CÉLERI RAVE, MARRONS",
+          "price": 28,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1399448-lotte-lieu-jaune-bouillon-d-une-caldeirada-legumes-du-moment",
+          "name": "LOTTE, LIEU JAUNE, BOUILLON D’UNE CALDEIRADA, LÉGUMES DU MOMENT",
           "price": 28,
           "allergens": {
             "gluten": "not_declared",
@@ -168,7 +169,7 @@
             "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -179,8 +180,8 @@
           }
         },
         {
-          "id": "zenchef-1399449-filet-de-boeuf-sauce-au-foie-gras-poelee-de-girolles",
-          "name": "FILET DE BŒUF SAUCE AU FOIE GRAS, POÊLÉE DE GIROLLES",
+          "id": "zenchef-1399449-filet-de-boeuf-sauce-au-foie-gras",
+          "name": "FILET DE BŒUF SAUCE AU FOIE GRAS",
           "price": 34,
           "allergens": {
             "gluten": "present",
@@ -200,9 +201,50 @@
           }
         },
         {
+          "id": "zenchef-1512936-filet-de-boeuf-rossini",
+          "name": "FILET DE BŒUF ROSSINI",
+          "price": 40,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1512937-escalope-de-foie-gras-poelee-confit-de-raisins-muscat-reduct",
+          "name": "ESCALOPE DE FOIE GRAS POÊLÉE, CONFIT DE RAISINS MUSCAT, RÉDUCTION DE PORTO",
+          "price": 35,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "zenchef-1306186-piece-de-boeuf-black-angus-sauce-bordelaise-confit-d-echalot",
           "name": "PIÈCE DE BŒUF BLACK ANGUS, SAUCE BORDELAISE, CONFIT D’ÉCHALOTES",
-          "price": 26,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -219,7 +261,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Option sans gluten : sauce au bleu"
+          "description": "Servie uniquement dans les menus Déjeuner Option sans gluten : sauce au bleu"
         },
         {
           "id": "zenchef-1270521-l-incontournable-boeuf-bourguignon",
@@ -270,11 +312,11 @@
           "description": "Cantal, saint-nectaire et fourme d'Ambert. Pain sans gluten sur demande."
         },
         {
-          "id": "zenchef-1187844-baba-au-rhum-ananas-confit-ganache-montee-vanille",
-          "name": "BABA AU RHUM, ANANAS CONFIT, GANACHE MONTÉE VANILLE",
+          "id": "zenchef-1187844-creme-de-marron-dans-l-esprit-d-un-mont-blanc-myrtilles-conf",
+          "name": "CRÈME DE MARRON (dans l’esprit d’un Mont Blanc), MYRTILLES CONFITES",
           "price": 14,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
@@ -291,11 +333,11 @@
           }
         },
         {
-          "id": "zenchef-1261402-tarte-fine-caramelisee-aux-pommes-caramel-beurre-sale-glace-",
-          "name": "TARTE FINE CARAMELISÉE AUX POMMES, CARAMEL BEURRE SALÉ, GLACE VANILLE",
-          "price": 13,
+          "id": "zenchef-1261402-vacherin-aux-agrumes",
+          "name": "VACHERIN AUX AGRUMES",
+          "price": 14,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
@@ -309,7 +351,8 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Meringue, confit d’orange sanguine, sorbet mandarine, crème fouettée, suprêmes d’agrumes"
         },
         {
           "id": "zenchef-1452204-mi-cuit-au-chocolat-glace-nougat-crumble-de-speculoos",

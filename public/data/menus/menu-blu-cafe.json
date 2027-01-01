@@ -3,12 +3,12 @@
   "restaurantId": "blu-cafe-75002",
   "categories": [
     {
-      "category": "Salades",
+      "category": "Salads",
       "dishes": [
         {
           "id": "blucafe-creamy-burrata",
           "name": "Creamy Burrata",
-          "description": "Carpaccio de tomates, huile E.V.O et basilic",
+          "description": "Carpaccio de tomates, burrata, huile d’olive extra vierge et basilic",
           "price": 13,
           "allergens": {
             "gluten": "not_declared",
@@ -28,32 +28,10 @@
           }
         },
         {
-          "id": "blucafe-nicoise-salad",
-          "name": "Niçoise salad",
-          "description": "Tomates coeur de boeuf, anchois, thon, concombres, haricots verts, olives, oeuf dur et poivrons verts",
-          "price": 14,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-cobb-salad",
-          "name": "Cobb salad",
-          "description": "Salade, Poulet, bacon, oeuf, roquefort, tomate et concombre",
-          "price": 14,
+          "name": "Cobb Salad",
+          "description": "Salade, poulet, bacon, œuf, roquefort, tomate et concombre",
+          "price": 16,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -72,10 +50,10 @@
           }
         },
         {
-          "id": "blucafe-cesar-salad",
-          "name": "Cesar salad",
-          "description": "Salade romaine, poulet, parmesan, croutons et sauce césar",
-          "price": 14,
+          "id": "blucafe-caesar-salad",
+          "name": "Caesar Salad",
+          "description": "Salade romaine, poulet, parmesan, croûtons et sauce Caesar",
+          "price": 16,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -94,53 +72,9 @@
           }
         },
         {
-          "id": "blucafe-hummus-shrimps",
-          "name": "Hummus & Shrimps",
-          "description": "Hummus et crevettes juste saisies",
-          "price": 19,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "present",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "blucafe-tuna-rocket",
-          "name": "Tuna rocket",
-          "description": "Carpaccio de thon fumé, roquette et huile d’olive citron",
-          "price": 19,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-jamon-pata-negra",
-          "name": "Jamón pata negra",
-          "description": "Bellotta cinco jotas 80gr, Pan con tomate et piment padrón",
+          "name": "Jamón Pata Negra",
+          "description": "Bellota Cinco Jotas 80 g, pan con tomate et piment padrón",
           "price": 32,
           "allergens": {
             "gluten": "present",
@@ -162,12 +96,12 @@
       ]
     },
     {
-      "category": "Sando",
+      "category": "Sandos",
       "dishes": [
         {
           "id": "blucafe-tamago-sando",
-          "name": "Tamago sando",
-          "description": "Sando aux oeufs bio et mayonnaise japonaise",
+          "name": "Tamago Sando",
+          "description": "Sando aux œufs bio et mayonnaise japonaise",
           "price": 12,
           "allergens": {
             "gluten": "present",
@@ -187,31 +121,9 @@
           }
         },
         {
-          "id": "blucafe-roast-honey-tofu",
-          "name": "Roast Honey Tofu",
-          "description": "Tofu rôti au miel, sésame et soja, spicy mayonnaise et pickles de concombres",
-          "price": 14,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-tuna-mayo-sando",
           "name": "Tuna Mayo Sando",
-          "description": "Ventrêche de thon, tomates et mayonnaise Japonaise",
+          "description": "Ventrêche de thon, tomates et mayonnaise japonaise",
           "price": 15,
           "allergens": {
             "gluten": "present",
@@ -233,83 +145,12 @@
       ]
     },
     {
-      "category": "Smashed Croissants",
-      "dishes": [
-        {
-          "id": "blucafe-ham-cheese",
-          "name": "Ham & Cheese",
-          "description": "Jambon cuit prince de Paris et comté 30 mois",
-          "price": 12,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        },
-        {
-          "id": "blucafe-truffle-mortadella",
-          "name": "Truffle Mortadella",
-          "description": "Stracciatella et Mortadella à la truffe noire",
-          "price": 19,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        },
-        {
-          "id": "blucafe-wagyu-cecina-caviar",
-          "name": "Wagyu Cecina & Caviar",
-          "description": "Cecina de Wagyu, roquette, sauce burrata et caviar de sologne",
-          "price": 26,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        }
-      ]
-    },
-    {
       "category": "Bagels",
       "dishes": [
         {
           "id": "blucafe-salmon-avocado-bagel",
           "name": "Salmon Avocado Bagel",
-          "description": "saumon fumé, avocat, cream cheese à l’aneth et pickels d’oignons rouge",
+          "description": "Saumon fumé, avocat, cream cheese à l’aneth et pickles d’oignons rouges",
           "price": 18,
           "allergens": {
             "gluten": "present",
@@ -331,7 +172,7 @@
         {
           "id": "blucafe-pastrami-bagel",
           "name": "Pastrami Bagel",
-          "description": "Pastrami, moutarde de miel, pickels maison, laitue et cheddar",
+          "description": "Pastrami, moutarde au miel, pickles maison, laitue et cheddar",
           "price": 19,
           "allergens": {
             "gluten": "present",
@@ -353,7 +194,7 @@
         {
           "id": "blucafe-turkey-bagel",
           "name": "Turkey Bagel",
-          "description": "Dinde rôtie, laitue, tomates, gruyère, oignons crispy et sauce Barbecue",
+          "description": "Dinde rôtie, laitue, tomates, gruyère, oignons crispy et sauce barbecue",
           "price": 17,
           "allergens": {
             "gluten": "present",
@@ -380,30 +221,8 @@
         {
           "id": "blucafe-croque-madame-truffe",
           "name": "Croque Madame Truffe",
-          "description": "Jambon cuit prince de Paris, oeuf comté A.O.P 30 mois, truffe noire, petite salade composée",
+          "description": "Jambon cuit Prince de Paris, œuf, comté AOP 30 mois, truffe noire, petite salade composée",
           "price": 19,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        },
-        {
-          "id": "blucafe-original-pancakes",
-          "name": "Original Pancakes",
-          "description": "Pancakes maison, sirop d’érable et fruits rouges",
-          "price": 10,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -429,7 +248,7 @@
         {
           "id": "blucafe-avocado-toast",
           "name": "Avocado Toast",
-          "description": "Pain nordique toasté, avocat, oeuf bio, cream cheese et oignons rouges",
+          "description": "Pain nordique toasté, avocat, œuf bio, cream cheese et oignons rouges",
           "price": 13,
           "allergens": {
             "gluten": "present",
@@ -451,7 +270,7 @@
         {
           "id": "blucafe-egg-muffin",
           "name": "Egg Muffin",
-          "description": "Muffin anglais, cheddar, oeuf, sauce big mac maison",
+          "description": "Muffin anglais, cheddar, œuf bio, sauce Big Mac maison",
           "price": 8,
           "allergens": {
             "gluten": "present",
@@ -473,7 +292,6 @@
         {
           "id": "blucafe-supplement-bacon",
           "name": "Supplément bacon",
-          "price": 5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -494,7 +312,6 @@
         {
           "id": "blucafe-supplement-saumon-fume",
           "name": "Supplément saumon fumé",
-          "price": 5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -515,7 +332,6 @@
         {
           "id": "blucafe-supplement-avocat",
           "name": "Supplément avocat",
-          "price": 4,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -583,28 +399,6 @@
           }
         },
         {
-          "id": "blucafe-strawberry-fruits-sando",
-          "name": "Strawberry Fruits Sando",
-          "description": "Crème legère à la vanille fraises et coulis maison",
-          "price": 8,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-greek-yogurt",
           "name": "Greek Yogurt",
           "description": "Yaourt grec, myrtilles, granola et miel des montagnes",
@@ -627,9 +421,9 @@
           }
         },
         {
-          "id": "blucafe-nolita-cannoli-s",
-          "name": "Nolita Cannoli’s",
-          "description": "Cannoli pistaches del Bronte et crème pâtissière",
+          "id": "blucafe-nolita-cannoli",
+          "name": "Nolita Cannoli",
+          "description": "Cannoli pistaches de Bronte et crème pâtissière",
           "price": 8,
           "allergens": {
             "gluten": "present",
@@ -649,31 +443,9 @@
           }
         },
         {
-          "id": "blucafe-dubai-panna-cotta",
-          "name": "Dubai Panna cotta",
-          "description": "Pannacotta à la pistache et sauce au chocolat lait",
-          "price": 12,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-blu-cheesecake",
           "name": "Blu Cheesecake",
-          "description": "Cheesecake myrtilles, spirulline et coulis fraise – Yuzu",
+          "description": "Cheesecake myrtilles, spiruline et coulis fraise-yuzu",
           "price": 12,
           "allergens": {
             "gluten": "present",
@@ -693,25 +465,25 @@
           }
         },
         {
-          "id": "blucafe-red-fruits-salad",
-          "name": "Red Fruits Salad",
-          "description": "Fraises et framboises Extra glace vanille + 4€",
-          "price": 12,
+          "id": "blucafe-original-pancakes",
+          "name": "Original Pancakes",
+          "description": "Pancakes maison, sirop d’érable et fruits rouges",
+          "price": 10,
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
-            "mollusques": "not_declared"
+            "mollusques": "present"
           }
         }
       ]
@@ -722,7 +494,7 @@
         {
           "id": "blucafe-affogato-al-caffe",
           "name": "Affogato al Caffè",
-          "description": "Glace vanille Bourbon, arrosée d’un shot d’espresso",
+          "description": "Glace vanille Bourbon arrosée d’un shot d’espresso",
           "price": 10,
           "allergens": {
             "gluten": "not_declared",
@@ -742,31 +514,9 @@
           }
         },
         {
-          "id": "blucafe-fruttini-citron",
-          "name": "Fruttini Citron",
-          "description": "Citron glacé maison Fruttini",
-          "price": 15,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-sundae",
           "name": "Sundae",
-          "description": "Glace fleur de lait turbinée minute, • Chocolat/ Oreo • Fraise/ Speculos • Caramel/ cacahuètes",
+          "description": "Glace fior di latte turbinée minute — chocolat & Oreo, fraise & spéculoos ou caramel & cacahuètes",
           "price": 12,
           "allergens": {
             "gluten": "present",
@@ -965,7 +715,7 @@
         },
         {
           "id": "blucafe-biscoff-salted-caramel-matcha-latte",
-          "name": "Biscoff Salted Caramel matcha latte",
+          "name": "Biscoff Salted Caramel Matcha latte",
           "price": 8,
           "allergens": {
             "gluten": "present",
@@ -1032,8 +782,8 @@
           }
         },
         {
-          "id": "blucafe-shot-ginger-lemon-4cl",
-          "name": "Shot Ginger lemon 4cl",
+          "id": "blucafe-ginger-lemon-shot-4cl",
+          "name": "Ginger Lemon Shot 4cl",
           "price": 6,
           "allergens": {
             "gluten": "not_declared",
@@ -1103,7 +853,7 @@
       "dishes": [
         {
           "id": "blucafe-iced-strawberry-matcha-latte",
-          "name": "Iced strawberry Matcha Latte",
+          "name": "Iced Strawberry Matcha Latte",
           "price": 8,
           "allergens": {
             "gluten": "not_declared",
@@ -1144,48 +894,6 @@
           }
         },
         {
-          "id": "blucafe-iced-mango-roast-rice-foam-matcha",
-          "name": "Iced Mango Roast Rice Foam Matcha",
-          "price": 9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "blucafe-iced-strawberry-tiramisu-matcha",
-          "name": "Iced Strawberry Tiramisu Matcha",
-          "price": 9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-iced-lychee-coco-cloud-matcha",
           "name": "Iced Lychee Coco Cloud Matcha",
           "price": 8,
@@ -1208,7 +916,7 @@
         },
         {
           "id": "blucafe-iced-rose-ube-coco-cloud",
-          "name": "Iced Rose ube Coco Cloud",
+          "name": "Iced Rose Ube Coco Cloud",
           "price": 8,
           "allergens": {
             "gluten": "not_declared",
@@ -1279,7 +987,7 @@
         {
           "id": "blucafe-blu-original-smoothie",
           "name": "Blu Original Smoothie",
-          "description": "Ananas, avocat, banane, collagène, Spiruline, miel, crème de coco",
+          "description": "Ananas, avocat, banane, collagène, spiruline, miel, crème de coco",
           "price": 12,
           "allergens": {
             "gluten": "not_declared",
@@ -1301,7 +1009,7 @@
         {
           "id": "blucafe-glow-berries",
           "name": "Glow Berries",
-          "description": "Fraises, Kiwi, myrtilles et collagène",
+          "description": "Fraises, kiwi, myrtilles et collagène",
           "price": 12,
           "allergens": {
             "gluten": "not_declared",
@@ -1323,7 +1031,6 @@
         {
           "id": "blucafe-supplement-collagene",
           "name": "Supplément collagène",
-          "price": 2,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1344,7 +1051,6 @@
         {
           "id": "blucafe-supplement-proteine",
           "name": "Supplément protéine",
-          "price": 2,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1411,7 +1117,7 @@
         },
         {
           "id": "blucafe-gianduja-fluffy-cafe-latte",
-          "name": "Gianduja fluffy café Latte",
+          "name": "Gianduja fluffy café latte",
           "price": 7,
           "allergens": {
             "gluten": "not_declared",
@@ -1432,7 +1138,7 @@
         },
         {
           "id": "blucafe-pistachio-einspanner-cafe-latte",
-          "name": "Pistachio Einspänner café Latte",
+          "name": "Pistachio Einspänner café latte",
           "price": 8,
           "allergens": {
             "gluten": "not_declared",
@@ -1474,7 +1180,7 @@
         },
         {
           "id": "blucafe-dubai-chocolate-cafe-latte",
-          "name": "Dubai chocolate café latte",
+          "name": "Dubaï chocolate café latte",
           "price": 8,
           "allergens": {
             "gluten": "present",
@@ -1494,9 +1200,9 @@
           }
         },
         {
-          "id": "blucafe-nutella-oreo-latte-only-for-kids",
-          "name": "Nutella Oreo latte only for kids",
-          "price": 6,
+          "id": "blucafe-nutella-oreo-latte",
+          "name": "Nutella Oreo latte",
+          "price": 8,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1538,8 +1244,7 @@
         {
           "id": "blucafe-supplement-lait-vegetal",
           "name": "Supplément lait végétal",
-          "description": "(coco-amandes-avoine)",
-          "price": 1,
+          "description": "(coco, amande, avoine)",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1560,7 +1265,6 @@
         {
           "id": "blucafe-supplement-shot-espresso",
           "name": "Supplément shot espresso",
-          "price": 3,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1647,27 +1351,6 @@
           }
         },
         {
-          "id": "blucafe-greek-caffe-frappe",
-          "name": "Greek Caffé Frappé",
-          "price": 6,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "blucafe-cortado",
           "name": "Cortado",
           "price": 6,
@@ -1691,7 +1374,7 @@
         {
           "id": "blucafe-cappuccino",
           "name": "Cappuccino",
-          "price": 6,
+          "price": 7,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1712,7 +1395,7 @@
         {
           "id": "blucafe-flat-white",
           "name": "Flat white",
-          "price": 6,
+          "price": 7,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1752,8 +1435,8 @@
           }
         },
         {
-          "id": "blucafe-chocolat-viennois",
-          "name": "Chocolat Viennois",
+          "id": "blucafe-viennese-chocolate",
+          "name": "Viennese chocolate",
           "price": 8,
           "allergens": {
             "gluten": "not_declared",
