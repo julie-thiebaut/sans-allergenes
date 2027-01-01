@@ -3,6 +3,698 @@
   "restaurantId": "mcdonalds-lyon-gabriel-peri-69007",
   "categories": [
     {
+      "category": "Nos burgers",
+      "dishes": [
+        {
+          "id": "mcdonalds-280-original",
+          "name": "280™ Original",
+          "price": 8.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-fish-new-york",
+          "name": "Fish New York",
+          "price": 6.4,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-double-fish-new-york",
+          "name": "Double Fish New York",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-mcextreme-1-steak-hache",
+          "name": "McExtreme - 1 Steak haché",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-mcextreme-2-steaks-haches",
+          "name": "McExtreme - 2 Steaks hachés",
+          "price": 12.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-4-chicken-mcnuggets",
+          "name": "4 Chicken McNuggets™",
+          "price": 4.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-6-chicken-mcnuggets",
+          "name": "6 Chicken McNuggets™",
+          "price": 6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-9-chicken-mcnuggets",
+          "name": "9 Chicken McNuggets™",
+          "price": 7.4,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-mcwrap-veggie",
+          "name": "McWrap® Veggie",
+          "price": 6.6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "mcdonalds-p-tit-wrap-ranch-veggie",
+          "name": "P'tit Wrap Ranch Veggie",
+          "price": 2.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "mcdonalds-4-veggie-mcplant-nuggets",
+          "name": "4 Veggie McPlant® Nuggets",
+          "price": 4.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "mcdonalds-6-veggie-mcplant-nuggets",
+          "name": "6 Veggie McPlant® Nuggets",
+          "price": 6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "mcdonalds-9-veggie-mcplant-nuggets",
+          "name": "9 Veggie McPlant® Nuggets",
+          "price": 7.4,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "mcdonalds-big-tasty-1-steak-hache",
+          "name": "Big Tasty™ - 1 Steak Haché",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-big-tasty-2-steaks-haches",
+          "name": "Big Tasty™ - 2 Steaks Hachés",
+          "price": 10.4,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-cbo",
+          "name": "CBO™",
+          "price": 8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-royal-deluxe",
+          "name": "Royal™ Deluxe",
+          "price": 7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-royal-bacon",
+          "name": "Royal™ Bacon",
+          "price": 7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-royal-cheese",
+          "name": "Royal Cheese™",
+          "price": 7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-mcchicken",
+          "name": "McChicken™",
+          "price": 5.4,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-mcwrap-poulet-bacon-new-york",
+          "name": "McWrap™ Poulet Bacon & New York",
+          "price": 6.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-double-filet-o-fish",
+          "name": "Double Filet-O-Fish™",
+          "price": 6.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-filet-o-fish",
+          "name": "Filet-O-Fish™",
+          "price": 5.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-mcfish",
+          "name": "McFish™",
+          "price": 2.75,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-p-tit-wrap-ranch",
+          "name": "P'tit Wrap Ranch",
+          "price": 2.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-hamburger",
+          "name": "Hamburger",
+          "price": 2.75,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-cheeseburger",
+          "name": "Cheeseburger",
+          "price": 3.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-double-cheeseburger",
+          "name": "Double Cheeseburger",
+          "price": 4.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-egg-bacon-mcmuffin",
+          "name": "Egg & Bacon McMuffin®",
+          "price": 3.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-egg-cheese-mcmuffin",
+          "name": "Egg & Cheese McMuffin®",
+          "price": 3.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-croque-mcdo",
+          "name": "Croque McDo™",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-20-chicken-mcnuggets",
+          "name": "20 Chicken McNuggets™",
+          "price": 13,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
       "category": "Nos salades",
       "dishes": [
         {
@@ -205,354 +897,6 @@
       "category": "Petite faim",
       "dishes": [
         {
-          "id": "mcdonalds-p-tit-wrap-ranch",
-          "name": "P'tit Wrap Ranch",
-          "price": 2.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-p-tit-wrap-ranch-veggie",
-          "name": "P'tit Wrap Ranch Veggie",
-          "price": 2.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "mcdonalds-croque-mcdo",
-          "name": "Croque McDo™",
-          "price": 3.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-double-cheeseburger",
-          "name": "Double Cheeseburger",
-          "price": 4.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-cheeseburger",
-          "name": "Cheeseburger",
-          "price": 3.7,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-hamburger",
-          "name": "Hamburger",
-          "price": 2.75,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-mcfish",
-          "name": "McFish™",
-          "price": 2.75,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-4-chicken-mcnuggets",
-          "name": "4 Chicken McNuggets™",
-          "price": 4.1,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-6-chicken-mcnuggets",
-          "name": "6 Chicken McNuggets™",
-          "price": 6,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-9-chicken-mcnuggets",
-          "name": "9 Chicken McNuggets™",
-          "price": 7.4,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-4-veggie-mcplant-nuggets",
-          "name": "4 Veggie McPlant® Nuggets",
-          "price": 4.1,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "mcdonalds-6-veggie-mcplant-nuggets",
-          "name": "6 Veggie McPlant® Nuggets",
-          "price": 6,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "mcdonalds-9-veggie-mcplant-nuggets",
-          "name": "9 Veggie McPlant® Nuggets",
-          "price": 7.4,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "mcdonalds-egg-bacon-mcmuffin",
-          "name": "Egg & Bacon McMuffin®",
-          "price": 3.8,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-egg-cheese-mcmuffin",
-          "name": "Egg & Cheese McMuffin®",
-          "price": 3.3,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-p-tites-tomates",
-          "name": "P'tites Tomates",
-          "price": 1.8,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "mcdonalds-apple-pie",
           "name": "Apple Pie",
           "price": 2.5,
@@ -731,8 +1075,8 @@
       "category": "McCafé",
       "dishes": [
         {
-          "id": "mcdonalds-ristretto",
-          "name": "Ristretto",
+          "id": "mcdonalds-ristretto-3cl",
+          "name": "Ristretto 3cL",
           "price": 1.5,
           "allergens": {
             "gluten": "not_declared",
@@ -752,8 +1096,8 @@
           }
         },
         {
-          "id": "mcdonalds-espresso",
-          "name": "Espresso",
+          "id": "mcdonalds-espresso-4-5cl",
+          "name": "Espresso 4,5cL",
           "price": 1.5,
           "allergens": {
             "gluten": "not_declared",
@@ -773,8 +1117,8 @@
           }
         },
         {
-          "id": "mcdonalds-double-espresso",
-          "name": "Double Espresso",
+          "id": "mcdonalds-double-espresso-6cl",
+          "name": "Double Espresso 6cL",
           "price": 2.5,
           "allergens": {
             "gluten": "not_declared",
@@ -794,8 +1138,8 @@
           }
         },
         {
-          "id": "mcdonalds-cafe-allonge",
-          "name": "Café Allongé",
+          "id": "mcdonalds-cafe-allonge-18cl",
+          "name": "Café Allongé 18cL",
           "price": 2.1,
           "allergens": {
             "gluten": "not_declared",
@@ -815,8 +1159,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-cafe-allonge",
-          "name": "Grand Café Allongé",
+          "id": "mcdonalds-cafe-allonge-30cl",
+          "name": "Café Allongé 30cL",
           "price": 2.3,
           "allergens": {
             "gluten": "not_declared",
@@ -836,8 +1180,8 @@
           }
         },
         {
-          "id": "mcdonalds-cafe-latte",
-          "name": "Café Latte",
+          "id": "mcdonalds-cafe-latte-24cl",
+          "name": "Café Latte 24cL",
           "price": 2.6,
           "allergens": {
             "gluten": "not_declared",
@@ -857,8 +1201,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-cafe-latte",
-          "name": "Grand Café Latte",
+          "id": "mcdonalds-cafe-latte-33cl",
+          "name": "Café Latte 33cL",
           "price": 3.2,
           "allergens": {
             "gluten": "not_declared",
@@ -878,8 +1222,8 @@
           }
         },
         {
-          "id": "mcdonalds-cappuccino",
-          "name": "Cappuccino",
+          "id": "mcdonalds-cappuccino-18cl",
+          "name": "Cappuccino 18cL",
           "price": 2.9,
           "allergens": {
             "gluten": "not_declared",
@@ -899,8 +1243,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-cappuccino",
-          "name": "Grand Cappuccino",
+          "id": "mcdonalds-cappuccino-25-5cl",
+          "name": "Cappuccino 25,5cL",
           "price": 3.8,
           "allergens": {
             "gluten": "not_declared",
@@ -920,8 +1264,8 @@
           }
         },
         {
-          "id": "mcdonalds-cafe-latte-gourmand",
-          "name": "Café Latte Gourmand",
+          "id": "mcdonalds-cafe-latte-gourmand-18cl",
+          "name": "Café Latte Gourmand 18cL",
           "price": 3.3,
           "allergens": {
             "gluten": "not_declared",
@@ -941,8 +1285,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-cafe-latte-gourmand",
-          "name": "Grand Café Latte Gourmand",
+          "id": "mcdonalds-cafe-latte-gourmand-33cl",
+          "name": "Café Latte Gourmand 33cL",
           "price": 3.9,
           "allergens": {
             "gluten": "not_declared",
@@ -962,8 +1306,8 @@
           }
         },
         {
-          "id": "mcdonalds-chocolat-chaud",
-          "name": "Chocolat Chaud",
+          "id": "mcdonalds-chocolat-chaud-20cl",
+          "name": "Chocolat Chaud 20cL",
           "price": 3,
           "allergens": {
             "gluten": "present",
@@ -983,8 +1327,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-chocolat-chaud",
-          "name": "Grand Chocolat Chaud",
+          "id": "mcdonalds-chocolat-chaud-30cl",
+          "name": "Chocolat Chaud 30cL",
           "price": 3.8,
           "allergens": {
             "gluten": "present",
@@ -1004,8 +1348,8 @@
           }
         },
         {
-          "id": "mcdonalds-chocolat-chaud-gourmand",
-          "name": "Chocolat Chaud Gourmand",
+          "id": "mcdonalds-chocolat-chaud-gourmand-20cl",
+          "name": "Chocolat Chaud Gourmand 20cL",
           "price": 3.7,
           "allergens": {
             "gluten": "present",
@@ -1025,8 +1369,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-chocolat-chaud-gourmand",
-          "name": "Grand Chocolat Chaud Gourmand",
+          "id": "mcdonalds-chocolat-chaud-gourmand-30cl",
+          "name": "Chocolat Chaud Gourmand 30cL",
           "price": 4.5,
           "allergens": {
             "gluten": "present",
@@ -1600,27 +1944,6 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
-        },
-        {
-          "id": "mcdonalds-20-chicken-mcnuggets",
-          "name": "20 Chicken McNuggets™",
-          "price": 13,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
         }
       ]
     },
@@ -1642,30 +1965,6 @@
             "fruits_a_coque": "not_declared",
             "celeri": "present",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "mcdonalds-mcwrap-veggie",
-          "name": "McWrap® Veggie",
-          "price": 6.6,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
