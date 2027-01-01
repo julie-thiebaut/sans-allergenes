@@ -806,6 +806,28 @@
       "category": "Snacks & Sauces",
       "dishes": [
         {
+          "id": "burgerking-nuggets-caviar",
+          "name": "Nuggets & Caviar",
+          "price": 14.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Les nuggets les plus chics de votre repas de Noël ! Des nuggets croustillants, une sauce à la ciboulette et... une boite de 10 grammes de Caviar Astara (oui oui, vraiment)."
+        },
+        {
           "id": "burgerking-king-chicken-bacon",
           "name": "King Chicken Bacon",
           "price": 3.5,
@@ -1290,28 +1312,6 @@
           "description": "Sauce BBQ"
         },
         {
-          "id": "burgerking-spicy-andalouse",
-          "name": "Spicy Andalouse",
-          "price": 0.4,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Une sauce aux saveurs relevées."
-        },
-        {
           "id": "burgerking-sauce-1954",
           "name": "Sauce 1954",
           "price": 0.4,
@@ -1471,6 +1471,28 @@
       "category": "Salades",
       "dishes": [
         {
+          "id": "burgerking-caesar-chicken-bowl",
+          "name": "Caesar Chicken Bowl",
+          "price": 8.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un mélange de salades, un poulet croustillant, des pâtes cuisinées à l’ail et au basilic et du Grana Padano (contient de la présure)."
+        },
+        {
           "id": "burgerking-petite-salade",
           "name": "Petite salade",
           "price": 2.95,
@@ -1611,7 +1633,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Une glace onctueuse saveur vanille accompagnée d'un nappage pistache (avec des morceaux de kadaïf), d'un nappage chocolat, des éclats de gaufrettes et gaufrettes chocolatées croustillantes signées KitKat®, le tout surmonté de 2 barres Kit Kat® !"
+          "description": "Une glace onctueuse saveur vanille accompagnée d'un nappage pistache (avec des morceaux de kadaïf), d'un nappage chocolat, des éclats de gaufrettes et gaufrettes chocolatées croustillantes signées KitKat®, le tout surmonté de 2 barres KitKat® !"
         },
         {
           "id": "burgerking-king-fusion-praline",
@@ -1658,28 +1680,6 @@
           "description": "Une glace onctueuse saveur vanille accompagnée d'un nappage pistache (avec des morceaux de kadaïf), d'un nappage chocolat, des éclats de gaufrettes et gaufrettes chocolatées croustillantes signées KitKat®."
         },
         {
-          "id": "burgerking-king-fusion-snickers",
-          "name": "King Fusion Snickers®",
-          "price": 4.1,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "may_contain",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Une onctueuse glace saveur vanille, un délicieux nappage caramel, des éclats de cacahuète et de SNICKERS®"
-        },
-        {
           "id": "burgerking-king-fusion-au-nutella",
           "name": "King Fusion Au Nutella®",
           "price": 4.4,
@@ -1700,6 +1700,28 @@
             "mollusques": "not_declared"
           },
           "description": "Tout le plaisir du Nutella® accompagné de notre glace saveur vanille et d'éclats de noisettes caramélisées !"
+        },
+        {
+          "id": "burgerking-king-fusion-snickers",
+          "name": "King Fusion Snickers®",
+          "price": 4.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une onctueuse glace saveur vanille, un délicieux nappage caramel, des éclats de cacahuète et de SNICKERS®"
         },
         {
           "id": "burgerking-king-sundae-caramel",
@@ -1832,72 +1854,6 @@
             "mollusques": "not_declared"
           },
           "description": "Une onctueuse glace saveur vanille en format mini !"
-        },
-        {
-          "id": "burgerking-creamy-shake-chocolate",
-          "name": "Creamy Shake Chocolate",
-          "price": 3.6,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Découvrez toute la gourmandise du Shake Crunchy Chocolate ! Un milkshake au chocolat recouvert d'une onctueuse crème fouettée et de délicieux éclats de noisettes !"
-        },
-        {
-          "id": "burgerking-petit-shake-vanille",
-          "name": "Petit Shake Vanille",
-          "price": 2.5,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Vanille, myrtille ou chocolat, les Petits Shakes vous feront fondre de plaisir !"
-        },
-        {
-          "id": "burgerking-creamy-shake-salted-caramel",
-          "name": "Creamy Shake Salted Caramel",
-          "price": 3.6,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Découvrez toute la gourmandise du Creamy Shake Salted Caramel ! Un milkshake au caramel recouvert d'une onctueuse crème fouettée et de délicieux éclats de noisettes !"
         },
         {
           "id": "burgerking-muffin-chocolat-noisette",
@@ -2054,72 +2010,6 @@
           "description": "Red Bull Ice Edition au goût extraordinaire de mûre et de vanille, avec une note givrée d'eucalyptus."
         },
         {
-          "id": "burgerking-coca-cola-cherry-zero-sucres-25cl",
-          "name": "Coca-Cola® Cherry Zéro Sucres (25cl)",
-          "price": 2.4,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Etanche ta soif avec un Coca-Cola® Cherry zéro sucres Cherry - saveur cerise !"
-        },
-        {
-          "id": "burgerking-coca-cola-cherry-zero-sucres-40cl",
-          "name": "Coca-Cola® Cherry Zéro Sucres (40cl)",
-          "price": 3,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Etanche ta soif avec un Coca-Cola® Cherry zéro sucres Cherry - saveur cerise !"
-        },
-        {
-          "id": "burgerking-coca-cola-cherry-zero-sucres-50cl",
-          "name": "Coca-Cola® Cherry Zéro Sucres (50cl)",
-          "price": 3.4,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Etanche ta soif avec un Coca-Cola® Cherry zéro sucres Cherry - saveur cerise !"
-        },
-        {
           "id": "burgerking-coca-cola-zero-sucres-25cl",
           "name": "Coca-Cola Zéro Sucres® (25cl)",
           "price": 2.4,
@@ -2186,6 +2076,204 @@
           "description": "Etanche ta soif avec un Coca-Cola sans sucre® !"
         },
         {
+          "id": "burgerking-coca-cola-25cl",
+          "name": "Coca-Cola® (25cl)",
+          "price": 2.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Etanche ta soif avec un Coca-Cola® !"
+        },
+        {
+          "id": "burgerking-coca-cola-40cl",
+          "name": "Coca-Cola® (40cl)",
+          "price": 3,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Etanche ta soif avec un Coca-Cola® !"
+        },
+        {
+          "id": "burgerking-coca-cola-50cl",
+          "name": "Coca-Cola® (50cl)",
+          "price": 3.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Etanche ta soif avec un Coca-Cola® !"
+        },
+        {
+          "id": "burgerking-coca-cola-cherry-zero-sucres-25cl",
+          "name": "Coca-Cola® Cherry Zéro Sucres (25cl)",
+          "price": 2.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Etanche ta soif avec un Coca-Cola® Cherry zéro sucres Cherry - saveur cerise !"
+        },
+        {
+          "id": "burgerking-coca-cola-cherry-zero-sucres-40cl",
+          "name": "Coca-Cola® Cherry Zéro Sucres (40cl)",
+          "price": 3,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Etanche ta soif avec un Coca-Cola® Cherry zéro sucres Cherry - saveur cerise !"
+        },
+        {
+          "id": "burgerking-coca-cola-cherry-zero-sucres-50cl",
+          "name": "Coca-Cola® Cherry Zéro Sucres (50cl)",
+          "price": 3.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Etanche ta soif avec un Coca-Cola® Cherry zéro sucres Cherry - saveur cerise !"
+        },
+        {
+          "id": "burgerking-fuze-tea-peche-hibiscus-25cl",
+          "name": "Fuze Tea Pêche Hibiscus (25cl)",
+          "price": 2.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Avec Fuze Tea, dégustez une savoureuse et unique fusion de saveurs délicieusement rafraîchissantes"
+        },
+        {
+          "id": "burgerking-fuze-tea-peche-hibiscus-40cl",
+          "name": "Fuze Tea Pêche Hibiscus (40cl)",
+          "price": 3,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Avec Fuze Tea, dégustez une savoureuse et unique fusion de saveurs délicieusement rafraîchissantes"
+        },
+        {
+          "id": "burgerking-fuze-tea-peche-hibiscus-50cl",
+          "name": "Fuze Tea Pêche Hibiscus (50cl)",
+          "price": 3.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Avec Fuze Tea, dégustez une savoureuse et unique fusion de saveurs délicieusement rafraîchissantes"
+        },
+        {
           "id": "burgerking-fanta-gout-original-sans-sucres-25cl",
           "name": "Fanta® Goût Original sans sucres (25cl)",
           "price": 2.4,
@@ -2250,6 +2338,72 @@
             "mollusques": "not_declared"
           },
           "description": "Profitez du goût fruité et rafraichissant de Fanta Orange, avec zéro sucres ajoutés. © 2019 The Coca-Cola Company. Fanta est une marque déposée de The Coca-Cola Company. *contient une source de phénylalanine"
+        },
+        {
+          "id": "burgerking-oasis-tropical-25cl",
+          "name": "Oasis Tropical (25cl)",
+          "price": 2.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "La boisson rafraîchissante au bon goût de fruits tropicaux !"
+        },
+        {
+          "id": "burgerking-oasis-tropical-40cl",
+          "name": "Oasis Tropical (40cl)",
+          "price": 3,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "La boisson rafraîchissante au bon goût de fruits tropicaux !"
+        },
+        {
+          "id": "burgerking-oasis-tropical-50cl",
+          "name": "Oasis Tropical (50cl)",
+          "price": 3.4,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "La boisson rafraîchissante au bon goût de fruits tropicaux !"
         },
         {
           "id": "burgerking-sprite-gout-original-sans-sucres-25cl",
@@ -2384,138 +2538,6 @@
           "description": "Perrier® 33cl"
         },
         {
-          "id": "burgerking-coca-cola-25cl",
-          "name": "Coca-Cola® (25cl)",
-          "price": 2.4,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Etanche ta soif avec un Coca-Cola® !"
-        },
-        {
-          "id": "burgerking-coca-cola-40cl",
-          "name": "Coca-Cola® (40cl)",
-          "price": 3,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Etanche ta soif avec un Coca-Cola® !"
-        },
-        {
-          "id": "burgerking-coca-cola-50cl",
-          "name": "Coca-Cola® (50cl)",
-          "price": 3.4,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Etanche ta soif avec un Coca-Cola® !"
-        },
-        {
-          "id": "burgerking-fuze-tea-peche-hibiscus-25cl",
-          "name": "Fuze Tea Pêche Hibiscus (25cl)",
-          "price": 2.4,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Avec Fuze Tea, dégustez une savoureuse et unique fusion de saveurs délicieusement rafraîchissantes"
-        },
-        {
-          "id": "burgerking-fuze-tea-peche-hibiscus-40cl",
-          "name": "Fuze Tea Pêche Hibiscus (40cl)",
-          "price": 3,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Avec Fuze Tea, dégustez une savoureuse et unique fusion de saveurs délicieusement rafraîchissantes"
-        },
-        {
-          "id": "burgerking-fuze-tea-peche-hibiscus-50cl",
-          "name": "Fuze Tea Pêche Hibiscus (50cl)",
-          "price": 3.4,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "may_contain",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Avec Fuze Tea, dégustez une savoureuse et unique fusion de saveurs délicieusement rafraîchissantes"
-        },
-        {
           "id": "burgerking-nectar-de-pommes-c-est-qui-le-patron-20cl",
           "name": "Nectar de pommes C'est qui le Patron ?! (20CL)",
           "price": 2.4,
@@ -2536,50 +2558,6 @@
             "mollusques": "not_declared"
           },
           "description": "Envie d'un moment fruité ? Laissez-vous tenter par un délicieux nectar de pomme signé c'est qui le patron ?!, engagé et plein de saveur."
-        },
-        {
-          "id": "burgerking-cafe-latte",
-          "name": "Café Latté",
-          "price": 2.5,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Envie d’une gorgée de bonne humeur ? Laissez-vous tenter par notre délicieux Café Latté avec du lait C’est qui le Patron ?!®."
-        },
-        {
-          "id": "burgerking-cappuccino-gourmand-caramel",
-          "name": "Cappuccino Gourmand Caramel",
-          "price": 2.75,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Envie d’une gorgée de bonne humeur ? Laissez-vous tenter par notre délicieux Cappuccino Gourmand Caramel avec du lait C’est qui le Patron ?!®, de la crème fouettée et du nappage caramel."
         },
         {
           "id": "burgerking-expresso",
@@ -2626,28 +2604,6 @@
           "description": "Envie d'une gorgée de bonne humeur ? Laissez-vous tenter par nos cafés ou nos thés."
         },
         {
-          "id": "burgerking-cafe-latte-gourmand-caramel",
-          "name": "Café Latte Gourmand Caramel",
-          "price": 2.75,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Envie d’une gorgée de bonne humeur ? Laissez-vous tenter par notre délicieux Café Latte Gourmand Caramel avec du lait C’est qui le Patron ?!®, de la crème fouettée et du nappage caramel."
-        },
-        {
           "id": "burgerking-double-expresso",
           "name": "Double expresso",
           "price": 2.1,
@@ -2668,28 +2624,6 @@
             "mollusques": "not_declared"
           },
           "description": "Envie d'une gorgée de bonne humeur ? Laissez-vous tenter par nos cafés ou nos thés."
-        },
-        {
-          "id": "burgerking-cappuccino",
-          "name": "Cappuccino",
-          "price": 2.5,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Envie d’une gorgée de bonne humeur ? Laissez-vous tenter par un délicieux cappuccino avec du lait C’est qui le Patron ?!®."
         },
         {
           "id": "burgerking-the-earl-grey",
@@ -2780,26 +2714,26 @@
           "description": "Un yaourt à boire à l'arôme naturel de fraise"
         },
         {
-          "id": "burgerking-boisson-de-noel-au-cacao",
-          "name": "Boisson de Noël au Cacao",
-          "price": 2.75,
+          "id": "burgerking-pommes-a-croquer-c-est-qui-le-patron",
+          "name": "Pommes à croquer C'est qui le Patron ?!",
+          "price": 2,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "may_contain",
+            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Laissez-vous tenter par notre délicieuse boisson au cacao, sublimée par de la crème fouettée, des éclats de galettes St Michel® et un onctueux nappage saveur Biscuit de Noël !"
+          "description": "Envie d’un moment fruité ? Laissez-vous tenter par de délicieuses pommes à croquer C’est Qui Le Patron ?!, cultivées avec soin et pleines de saveur !"
         }
       ]
     }

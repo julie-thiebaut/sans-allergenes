@@ -3,7 +3,7 @@
   "restaurantId": "chickens-king-belleville-75010",
   "categories": [
     {
-      "category": "CHICKEN (à la carte)",
+      "category": "Chicken à la carte",
       "dishes": [
         {
           "id": "chickensking-poulet-tenders",
@@ -132,27 +132,6 @@
           "description": "Cuisse de poulet frite, servie avec des sauces."
         },
         {
-          "id": "chickensking-poulet-king-box-2-tenders-3-wings",
-          "name": "King Box 2 tenders + 3 wings",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "2 tenders + 3 wings, boîte mélange."
-        },
-        {
           "id": "chickensking-poulet-chicken-mixte-box",
           "name": "Chicken Mixte Box",
           "allergens": {
@@ -176,7 +155,7 @@
       ]
     },
     {
-      "category": "BURGERS (à la carte)",
+      "category": "Burgers & Wraps à la carte",
       "dishes": [
         {
           "id": "chickensking-burgers-bacon-chicken",
@@ -200,8 +179,8 @@
           "description": "Pain brioché, 2 tenders de poulet croustillants, bacon de bœuf, cheddar, salade iceberg, sauce CK Mayo et sauce Smoky."
         },
         {
-          "id": "chickensking-burgers-filet-burger",
-          "name": "Filet Burger",
+          "id": "chickensking-burgers-classic-king",
+          "name": "Classic King",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -221,8 +200,8 @@
           "description": "Pain sésame, 2 tenders de poulet croustillants, cheddar, salade iceberg, sauce CK Mayo."
         },
         {
-          "id": "chickensking-burgers-tikka-burger",
-          "name": "Tikka Burger",
+          "id": "chickensking-burgers-tikka-king",
+          "name": "Tikka King",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -242,8 +221,8 @@
           "description": "Pain brioché, poulet tikka grillé, cheddar, tomates, salade iceberg, sauce CK Mayo."
         },
         {
-          "id": "chickensking-burgers-poulet-steak",
-          "name": "Poulet Steak",
+          "id": "chickensking-burgers-crispy-king",
+          "name": "Crispy King",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -284,8 +263,8 @@
           "description": "Pain brioché, 2 steaks de bœuf 113 g, 2 tranches de cheddar, bacon de bœuf, salade iceberg, tomates, oignons, sauce CK Biggi et sauce Smoky."
         },
         {
-          "id": "chickensking-burgers-empire-fillet",
-          "name": "Empire Fillet",
+          "id": "chickensking-burgers-empire-filet",
+          "name": "Empire Filet",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -410,8 +389,8 @@
           "description": "Pain brioché, poulet curry grillé, cheddar, salade iceberg, sauce CK Mayo."
         },
         {
-          "id": "chickensking-burgers-veg-burger-100-veg",
-          "name": "Veg Burger « 100 % veg »",
+          "id": "chickensking-burgers-veggie-king",
+          "name": "Veggie King",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -499,7 +478,7 @@
       ]
     },
     {
-      "category": "KING \"Desserts\"",
+      "category": "King Desserts",
       "dishes": [
         {
           "id": "chickensking-desserts-tarte-au-daim",

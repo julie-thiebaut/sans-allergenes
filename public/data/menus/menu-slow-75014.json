@@ -3,7 +3,7 @@
   "restaurantId": "slow-75014",
   "categories": [
     {
-      "category": "Entrées",
+      "category": "Carte Slow Décembre 2026 - Entrées",
       "dishes": [
         {
           "id": "zenchef-1348373-veloute-de-poireaux",
@@ -56,9 +56,39 @@
           ]
         },
         {
-          "id": "zenchef-1252537-beignets-de-chou-fleur",
-          "name": "Beignets de chou fleur",
-          "price": 9,
+          "id": "zenchef-1252537-karaage-d-enoki",
+          "name": "Karaage d'enoki",
+          "price": 11,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Champignon enoki frit dans un appareil gourmand de lait d’avoine et d’épices, servi avec une délicieuse sauce safranée et échalotes.",
+          "tags": [
+            "vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Carte Slow Décembre 2026 - Plats",
+      "dishes": [
+        {
+          "id": "zenchef-1257559-steak-de-pois-chiche-et-quinoa",
+          "name": "Steak de pois chiche et quinoa",
+          "price": 16.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -75,19 +105,39 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Chou fleur frit dans un appareil fait de lait d’avoine, d’épices et de farine sans gluten, sauce verte au tofu soyeux, coriandre et persil, pickles d’oignon rouge.",
+          "description": "Tofu fumé rôti et oignons caramélisés au sirop d’agave sur un steak de pois chiche et de quinoa, sauce façon tigre qui pleure au tamari et aux herbes parfumées, tombée d’épinards, chips de patate douce, ricotta de tofu et kaki rôtis.",
           "tags": [
             "vegan"
           ]
-        }
-      ]
-    },
-    {
-      "category": "Plats",
-      "dishes": [
+        },
         {
-          "id": "zenchef-1257559-polpette-a-la-bolognaise",
-          "name": "Polpette à la bolognaise",
+          "id": "zenchef-1252535-chou-farci-et-sa-sauce-gravy",
+          "name": "Chou farci et sa sauce gravy",
+          "price": 17,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Farce de duxelle de champignons et lentilles beluga, servi avec un écrasé de pomme de terre et des pleurotes grillées, sauce gravy vegan au vin rouge, émietté de châtaigne.",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "id": "zenchef-1252536-saucisse-puree-revisitee",
+          "name": "Saucisse purée revisitée",
           "price": 17,
           "allergens": {
             "gluten": "not_declared",
@@ -105,14 +155,14 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Des boulettes aux haricots blancs et tomates confites façon polpette dans une sauce bolognaise vegan gourmande, servies avec une crème de chou fleur, choux de bruxelles et panais rôtis, pickles d’oignon rouge.",
+          "description": "Saucisse d’haricots blancs, protéine de pois et tomates confites, sauce au poivre de Sichuan, purée de patate douce au gingembre, tombée d’épinards, chips de patate douce.",
           "tags": [
             "vegan"
           ]
         },
         {
-          "id": "zenchef-1252535-bourguignon-de-legumes",
-          "name": "Bourguignon de légumes",
+          "id": "zenchef-1252538-blanquette-vegetale",
+          "name": "Blanquette végétale",
           "price": 18,
           "allergens": {
             "gluten": "not_declared",
@@ -123,31 +173,6 @@
             "soja": "present",
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Revisité certes mais tout aussi réconfortant que l’original ! avec du tofu fumé, carottes, panais, shiitake mijotés au vin rouge, accompagné d’un écrasé de pomme de terre gourmand.",
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
-          "id": "zenchef-1252536-steak-de-quinoa-et-pois-chiche",
-          "name": "Steak de quinoa et pois chiche",
-          "price": 17,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -155,32 +180,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Steak de pois chiches et quinoa poêlé, pleurotes marinés dans une sauce façon tigre qui pleure au tamari et aux herbes parfumées, tombée d’épinards, ricotta de tofu et kaki rôtis.",
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
-          "id": "zenchef-1252538-mapo-tofu-revisite",
-          "name": "Mapo tofu revisité",
-          "price": 17,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un classique de la cuisine sichuanaise, avec du tofu frit et ses légumes dans une sauce façon mapo tofu légèrement relevée, avec un riz thaï au lait de coco citron vert, pak choi vapeur, chips de racine de lotus.",
+          "description": "Une blanquette revisitée de carottes, shiitake, poireaux, filet végétal fumé dans une sauce crémeuse glacée au vin blanc, choux de bruxelles frits, accompagné d’un riz vénéré aux tomates confites.",
           "tags": [
             "vegan"
           ]
@@ -205,12 +205,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Accompagné d’un écrasé de pomme de terre, tombée d’épinards, choux de bruxelles rôtis, vierge d’herbes parfumées et câpres, pickles d’oignon rouge."
+          "description": "Accompagné d’une purée de patate douce au gingembre, tombée d’épinards, choux de bruxelles frits, vierge d’herbes parfumées et câpres, pickles d’oignon rouge."
         }
       ]
     },
     {
-      "category": "Desserts",
+      "category": "Carte Slow Décembre 2026 - Desserts",
       "dishes": [
         {
           "id": "zenchef-1252539-riz-au-lait-noisettes",
@@ -238,8 +238,8 @@
           ]
         },
         {
-          "id": "zenchef-1252541-brownie-choco-matcha",
-          "name": "Brownie choco matcha",
+          "id": "zenchef-1252541-pain-d-epices-gourmand",
+          "name": "Pain d'épices gourmand",
           "price": 11,
           "allergens": {
             "gluten": "not_declared",
@@ -257,7 +257,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Fait de chocolat et pois chiche, oui oui vous avez bien lu ! mais tout aussi bon qu’un vrai brownie, accompagné de son caramel et cacahuètes façon snickers, siphon au matcha.",
+          "description": "Servi avec une crème diplomate à la vanille vegan, poire nashi pochée au jus de pomme, déjà bientôt un classique pour les fêtes de fin d’année !",
           "tags": [
             "vegan"
           ]

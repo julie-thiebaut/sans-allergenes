@@ -31,8 +31,8 @@
           "description": "grillé, crème persillade, hollandaise au pamplemousse, jaune d’oeuf confit (supplément de 3€ pour une version non végétarienne avec poutargue) (lait via la sauce ; poisson via la poutargue ; peut être retiré ou cuit : gluten, lait, moutarde, poisson)"
         },
         {
-          "id": "didon-tomate-ananas",
-          "name": "Tomate ananas",
+          "id": "didon-courge-jack-be-little-vegan-sans-gluten",
+          "name": "Courge Jack Be Little (végan, sans gluten)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -43,17 +43,14 @@
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "present",
-            "moutarde": "not_declared",
+            "moutarde": "present",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
           "price": 22,
-          "tags": [
-            "vegan"
-          ],
-          "description": "grillée, céleri, cornichons, gel Worcestershire, granité Bloody Mary, poudre de tomate"
+          "description": "rôtie et farcie, céleri-rave, agrumes, livèche, graines de courge, sauce de céleri réduite et façon soupe à l’oignon"
         },
         {
           "id": "didon-gambas",
@@ -173,8 +170,8 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "price": 45,
-          "description": "en filet, mini légumes racines, pickles de navet, groseille, jus de gibier (céleri via la sauce ; sulfites via la sauce et le condiment). Format : portion 45 / à partager 90."
+          "price": 57,
+          "description": "en filet, mini légumes racines, pickles de navet, groseille, jus de gibier (céleri via la sauce ; sulfites via la sauce et le condiment). Format : portion 57 / à partager 114."
         },
         {
           "id": "didon-onglet-de-boeuf",
@@ -241,6 +238,28 @@
           },
           "price": 129,
           "description": "épaule grillée à partager, confite aux épices, chimichurri à la menthe (gluten via l'huile d'épices ; peut être retiré ou cuit : gluten). Format : à partager 129."
+        },
+        {
+          "id": "didon-canette",
+          "name": "Canette",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "price": 39,
+          "description": "filet grillé, carottes fanes, daïkon, gel orange sanguine, jus aux cinq épices (gluten, soja, céleri et sésame via la sauce). Format : portion 39 / à partager 76."
         },
         {
           "id": "didon-daurade",
@@ -382,7 +401,7 @@
             "mollusques": "not_declared"
           },
           "price": 18,
-          "description": "Tomme aux fleurs et herbes, Mothais sur feuille, figue en deux façons, roquette, noisette (fruits à coque : noix ; peut être retiré ou cuit : fruits à coque). Format : 18 / 32."
+          "description": "Tomme aux fleurs et herbes, Mothais sur feuille, figue en deux façons, roquette, noisette (fruits à coque : noisette ; peut être retiré ou cuit : fruits à coque). Format : 18 / 32."
         },
         {
           "id": "didon-poire-vegan-et-sans-gluten",
@@ -407,8 +426,8 @@
           "description": "caramélisée, chou-fleur au macis en deux textures, gingembre, pain d’épices, granola (soja via le pain ; fruits à coque via le granola ; sulfites via le gel ; peut être retiré ou cuit : soja, fruits à coque, sulfites)"
         },
         {
-          "id": "didon-framboise",
-          "name": "Framboise",
+          "id": "didon-baba",
+          "name": "Baba",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -421,12 +440,12 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
           "price": 19,
-          "description": "en tartelette, crème parfait glacé au thé de fruits de bois, praliné amandes, voile pomme framboise"
+          "description": "au Calvados, déclinaisons de Granny Smith, gingembre, pistaches torréfiées, chantilly à la vanille (fruits à coque : pistache ; sulfites via le Calvados ; peut être retiré ou cuit : fruits à coque)"
         },
         {
           "id": "didon-chocolat",

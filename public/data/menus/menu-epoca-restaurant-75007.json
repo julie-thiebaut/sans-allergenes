@@ -3,12 +3,12 @@
   "restaurantId": "epoca-restaurant-75007",
   "categories": [
     {
-      "category": "CICCHETTI APERITIVI",
+      "category": "entrée",
       "dishes": [
         {
-          "id": "zenchef-1210883-bruschetta",
-          "name": "BRUSCHETTA",
-          "price": 7,
+          "id": "zenchef-1210883-duo-de-bruschetta",
+          "name": "Duo de bruschetta",
+          "price": 13,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -25,12 +25,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Coeur de burrata, abricots caramélisés, condiments, balsamique"
+          "description": "Bruschetta a la creme d'artichaut & ricotta olives et menthe fraîche"
         },
         {
           "id": "zenchef-1210884-acquadelle",
-          "name": "ACQUADELLE",
-          "price": 6,
+          "name": "Acquadelle",
+          "price": 9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -48,12 +48,29 @@
             "mollusques": "not_declared"
           },
           "description": "Friture de petits poissons fait minute"
-        }
-      ]
-    },
-    {
-      "category": "entrée",
-      "dishes": [
+        },
+        {
+          "id": "zenchef-1210886-risotto-croustillant",
+          "name": "Risotto croustillant",
+          "price": 14,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Risotto au safran croustillant, crudo de thon mariné"
+        },
         {
           "id": "zenchef-1158891-vitello-tonnato",
           "name": "Vitello tonnato",
@@ -79,7 +96,7 @@
         {
           "id": "zenchef-1158888-polpette-di-mamma-silvana",
           "name": "Polpette di mamma Silvana",
-          "price": 14,
+          "price": 13,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -119,71 +136,6 @@
             "mollusques": "not_declared"
           },
           "description": "Artichauts frits, spécialité Romaine"
-        },
-        {
-          "id": "zenchef-1210886-scampi",
-          "name": "Scampi",
-          "price": 18,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Langoustines crues marinées au citron et poivre de Timut"
-        },
-        {
-          "id": "zenchef-1381716-beignets-de-mozzarella-di-bufala",
-          "name": "Beignets de Mozzarella di Bufala",
-          "price": 13,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1381717-gnocchi-alla-romana",
-          "name": "Gnocchi alla romana",
-          "price": 13,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Gnocchi de semoule a la romaine, sauce au pecorino crémeux"
         }
       ]
     },
@@ -193,7 +145,7 @@
         {
           "id": "zenchef-1158894-rigatoni-cacio-pepe",
           "name": "Rigatoni Cacio & Pepe",
-          "price": 21,
+          "price": 20,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -215,7 +167,7 @@
         {
           "id": "zenchef-1158896-tagliatelle-alla-bolognese",
           "name": "Tagliatelle alla Bolognese",
-          "price": 24,
+          "price": 25,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -235,9 +187,30 @@
           "description": "Tagliatelle aux oeufs, Sauce bolognese de veau et boeuf"
         },
         {
-          "id": "zenchef-1158897-linguine-di-angelo",
-          "name": "Linguine di Angelo",
-          "price": 40,
+          "id": "zenchef-1381719-lasagne-aux-cepes",
+          "name": "Lasagne aux cepes",
+          "price": 26,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1158897-linguine-al-sugo-di-branzino",
+          "name": "Linguine al sugo di branzino",
+          "price": 27,
           "allergens": {
             "gluten": "present",
             "crustaces": "present",
@@ -254,12 +227,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Linguine enrobé d'une bisque d'homard, homard grillé, et poutargue Memmi"
+          "description": "Linguine al dente, sauce au bar juste saisi et tomates cerises de Sardaigne"
         },
         {
-          "id": "zenchef-1210887-linguine-citron-gambas",
-          "name": "Linguine/citron/gambas",
-          "price": 26,
+          "id": "zenchef-1210888-risotto-alla-milanese",
+          "name": "Risotto alla Milanese",
+          "price": 30,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -276,11 +249,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Linguine au citron et tartare de gambas"
+          "description": "Riz au safran, joue de boeuf confite"
         },
         {
-          "id": "zenchef-1210888-risotto-aux-asperges-et-graines-de-tournesol-torrefiees",
-          "name": "Risotto aux asperges et graines de tournesol torréfiées",
+          "id": "zenchef-1210887-spaghetti-meatballs",
+          "name": "Spaghetti meatballs",
           "price": 24,
           "allergens": {
             "gluten": "not_declared",
@@ -297,29 +270,8 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1381719-lasagne-primavera",
-          "name": "Lasagne primavera",
-          "price": 23,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
           },
-          "description": "Bechamel, Grana Padano, légumes de saison"
+          "description": "Spaghetti, sauce tomates confites de Sardaigne, boulettes de veau et boeuf"
         }
       ]
     },
@@ -327,30 +279,9 @@
       "category": "MARE & MONTI",
       "dishes": [
         {
-          "id": "zenchef-1158905-aiguillette-baronne-d-argentine-jus-de-viande-corse-puree-de",
-          "name": "Aiguillette Baronne d’Argentine, jus de viande corsé, purée de pomme de terre",
+          "id": "zenchef-1171084-thon-rouge-mi-cuit-lentilles-vierge-citron-capres",
+          "name": "Thon rouge mi-cuit, lentilles, vierge citron & capres",
           "price": 26,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1171084-thon-en-croute-de-pistache-caponata-de-legumes-a-la-sicilien",
-          "name": "Thon en croûte de pistache, caponata de légumes à la Sicilienne",
-          "price": 27,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -369,31 +300,9 @@
           }
         },
         {
-          "id": "zenchef-1210889-poulpe-laque-a-l-encre-de-seiche",
-          "name": "Poulpe laqué à l’encre de seiche",
-          "price": 28,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Purée de pois chiche au romarin et puntarelle sautée"
-        },
-        {
-          "id": "zenchef-1349658-supreme-de-poulet-baby-brocolis-creme-de-betteraves",
-          "name": "Suprême de poulet, baby brocolis, crême de betteraves",
-          "price": 23,
+          "id": "zenchef-1210889-poulpe-a-la-plancha-polenta-cremeuse-zestes-d-orange",
+          "name": "Poulpe a la plancha, polenta crémeuse, zestes d'orange",
+          "price": 29,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -410,12 +319,118 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "zenchef-1349658-ossobuco-confit-24h-puree-de-pommes-de-terre",
+          "name": "Ossobuco confit 24h, purée de pommes de terre",
+          "price": 23,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Ossobuco de legende!"
+        },
+        {
+          "id": "zenchef-1158905-tagliata-de-boeuf-d-argentine-mini-brocolis-croquant-et-jus-",
+          "name": "Tagliata de boeuf d'argentine, mini brocolis croquant et jus de viande corsé",
+          "price": 26,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
     {
       "category": "dessert",
       "dishes": [
+        {
+          "id": "zenchef-1158911-torta-tenerina-glace-fior-di-latte-de-bufala",
+          "name": "Torta tenerina, glace fior di latte de Bufala",
+          "price": 13,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1158912-millefeuille-cremeux-mascarpone-vanille-pistache-et-oranges",
+          "name": "Millefeuille, crémeux mascarpone & vanille, pistache et oranges",
+          "price": 14,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1210891-pavlova-mangue-fruit-de-la-passion",
+          "name": "Pavlova mangue & fruit de la passion",
+          "price": 13,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "zenchef-1158907-tiramisu-au-cafe-lavazza",
           "name": "Tiramisú au café Lavazza",
@@ -439,9 +454,9 @@
           "description": "Notre tiramisu au bon goût du café Lavazza"
         },
         {
-          "id": "zenchef-1158911-peche-pochee-caramel-amaretto-glace-fior-di-latte-di-buffala",
-          "name": "Pêche pochée, caramel, amaretto, glace fior di latte di buffala",
-          "price": 14,
+          "id": "zenchef-1518829-affogato-a-la-glace-noisette",
+          "name": "Affogato a la glace noisette",
+          "price": 11,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -450,49 +465,6 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1158912-millefoglie",
-          "name": "MILLEFOGLIE",
-          "price": 12,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Millefeuille minute a la vanille bourbon et compote de cerises"
-        },
-        {
-          "id": "zenchef-1210891-pavlova-aux-fraises-mousse-a-la-vanille-et-sorbet-grenade",
-          "name": "Pavlova aux fraises, mousse à la vanille et sorbet grenade",
-          "price": 13,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",

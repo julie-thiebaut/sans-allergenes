@@ -3,15 +3,12 @@
   "restaurantId": "pret-a-manger-91-boulevard-haussmann-75008",
   "categories": [
     {
-      "category": "Desserts",
+      "category": "Nos favoris de Noël",
       "dishes": [
         {
-          "id": "pret-mangue-citron-vert",
-          "name": "Mangue & Citron Vert",
-          "description": "Fruits frais découpés, prêts à déguster.",
-          "tags": [
-            "vegetarien"
-          ],
+          "id": "pret-toasted-marshmallow-latte",
+          "name": "Toasted Marshmallow Latte",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop de Marshmallow grillé servi avec une délicieuse crème fouettée. Absolument irrésistible ! Une édition (très très) limitée de Noël. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -19,7 +16,7 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -29,6 +26,116 @@
             "mollusques": "not_declared"
           }
         },
+        {
+          "id": "pret-toasted-marshmallow-latte-glace",
+          "name": "Toasted Marshmallow Latte Glacé",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop de Marshmallow grillé servi avec une délicieuse crème fouettée, en version glacée. Une édition (très très) limitée de Noël. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toasted-marshmallow-lait-chocolate",
+          "name": "Toasted Marshmallow Lait Chocolaté",
+          "description": "Un lait bio chaud mélangé avec une poudre de chocolat de haute qualité, délicatement parfumé au sirop de marshmallow toasté et couronné d’une crème fouettée aérienne saupoudrée d'une légère touche de chocolat. Une recette ultra-gourmande, réconfortante et résolument festive. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toasted-marshmallow-lait-chocolate-glace",
+          "name": "Toasted Marshmallow Lait Chocolaté Glacé",
+          "description": "Un lait bio froid mélangé avec une poudre de chocolat de haute qualité, délicatement parfumé au sirop de marshmallow toasté et couronné d’une crème fouettée aérienne saupoudrée d'une légère touche de chocolat, servi glacé. Une recette ultra-gourmande, réconfortante et résolument festive. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-gingerbread-latte",
+          "name": "Gingerbread Latte",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop saveur pain d'épices servi avec une crème fouettée saupoudrée de cannelle. Une édition (très très) limitée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-gingerbread-latte-glace",
+          "name": "Gingerbread Latte Glacé",
+          "description": "Notre latte à base d'espresso bio 100% arabica et de lait bio chauffé à la vapeur aromatisé au sirop saveur pain d'épices et servi avec une crème fouettée saupoudrée de cannelle. Une édition (très très) limitée, en version glacée. Toutes nos spécialités à base de lait bio demi-écrémé peuvent être préparées à partir de lait bio écrémé ou avec une alternative végétale bio soja, coco ou avoine. Boisson disponible dans une sélection de restaurants.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "dishes": [
         {
           "id": "pret-banane",
           "name": "Banane",
@@ -77,204 +184,36 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-mangue-citron-vert",
+          "name": "Mangue & Citron Vert",
+          "description": "Fruits frais découpés, prêts à déguster.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
     {
       "category": "Pains, Pâtisseries & Snacks",
       "dishes": [
-        {
-          "id": "pret-pastel-de-nata",
-          "name": "Pastel de Nata",
-          "description": "Une petite douceur traditionnelle de la cuisine portugaise, à la crème aux œufs plein air.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-pain-aux-raisins",
-          "name": "Pain aux raisins",
-          "description": "Un pain aux raisins cuit sur place et digne des meilleures pâtisseries.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-pain-au-chocolat",
-          "name": "Pain au chocolat",
-          "description": "Un pain au chocolat cuit sur place à la perfection et digne des meilleures boulangeries.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-croissant-au-beurre",
-          "name": "Croissant au beurre",
-          "description": "Notre croissant au beurre est cuit sur place.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-croissant-aux-amandes",
-          "name": "Croissant aux Amandes",
-          "description": "Un croissant saupoudré d'amandes effilées.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-croissant-au-chocolat",
-          "name": "Croissant au chocolat",
-          "description": "Notre recette de croissant au chocolat a été élaborée par une équipe de chefs pâtissiers de génie en France avec de la farine française, du bon beurre et le meilleur cacao du monde. Parfaitement feuilletés, ils sont cuits à la perfection dans nos restaurants.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-roule-a-la-cannelle",
-          "name": "Roulé à la cannelle",
-          "description": "Une viennoiserie préparée avec une pâte feuilletée généreusement garnie de beurre parfumé à la cannelle et saupoudrée de sucre roux.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-canele-de-bordeaux",
-          "name": "Canelé de Bordeaux",
-          "description": "Notre canelé est une spécialité du Bordelais. Un délicieux petit gâteau aromatisé au rhum et à la vanille.",
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "pret-barre-pop-corn",
           "name": "Barre Pop-Corn",
@@ -544,6 +483,198 @@
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pastel-de-nata",
+          "name": "Pastel de Nata",
+          "description": "Une petite douceur traditionnelle de la cuisine portugaise, à la crème aux œufs plein air.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pain-aux-raisins",
+          "name": "Pain aux raisins",
+          "description": "Un pain aux raisins cuit sur place et digne des meilleures pâtisseries.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pain-au-chocolat",
+          "name": "Pain au chocolat",
+          "description": "Un pain au chocolat cuit sur place à la perfection et digne des meilleures boulangeries.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-croissant-au-beurre",
+          "name": "Croissant au beurre",
+          "description": "Notre croissant au beurre est cuit sur place.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-croissant-aux-amandes",
+          "name": "Croissant aux Amandes",
+          "description": "Un croissant saupoudré d'amandes effilées.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-croissant-au-chocolat",
+          "name": "Croissant au chocolat",
+          "description": "Notre recette de croissant au chocolat a été élaborée par une équipe de chefs pâtissiers de génie en France avec de la farine française, du bon beurre et le meilleur cacao du monde. Parfaitement feuilletés, ils sont cuits à la perfection dans nos restaurants.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-roule-a-la-cannelle",
+          "name": "Roulé à la cannelle",
+          "description": "Une viennoiserie préparée avec une pâte feuilletée généreusement garnie de beurre parfumé à la cannelle et saupoudrée de sucre roux.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-canele-de-bordeaux",
+          "name": "Canelé de Bordeaux",
+          "description": "Notre canelé est une spécialité du Bordelais. Un délicieux petit gâteau aromatisé au rhum et à la vanille.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -1468,6 +1599,10 @@
           "id": "pret-smoothie-fruits-rouges",
           "name": "Smoothie Fruits Rouges",
           "description": "Notre smoothie gourmand à la fraise, à la myrtille et à la framboise. (250 ml)",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1510,6 +1645,10 @@
           "id": "pret-jus-orange-fraise",
           "name": "Jus Orange & Fraise",
           "description": "Un mélange gourmand orange-fraise. (250 ml)",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1531,27 +1670,6 @@
           "id": "pret-jus-d-orange",
           "name": "Jus d'orange",
           "description": "Pur jus d'orange. (250 ml)",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pret-jus-carotte-orange-gingembre",
-          "name": "Jus Carotte, Orange & Gingembre",
-          "description": "250ml de jus de carotte réveillé par des notes de gingembre dans une nouvelle recette améliorée. Stabilisé à froid par haute pression pour préserver toutes les qualités des fruits !",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

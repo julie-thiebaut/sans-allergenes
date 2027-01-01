@@ -6,6 +6,28 @@
       "category": "Burgers",
       "dishes": [
         {
+          "id": "burgerking-master-poulet-cantal-noel",
+          "name": "Master Poulet Cantal Noël",
+          "price": 11.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le seul repas de Noël qui ne vous demandera pas de rester assis pendant 6 heures ! Pour les fêtes, découvrez le Master Poulet Cantal de Noël : un poulet 100% issu de filets enrobé d'une panure ultra croustillante, deux tranches de Cantal, des oignons fondants et des oignons croustillants accompagnés de sa sauce cuisinée arôme truffe et d'une sauce crémeuse à l'oignon, le tout dans un pain brioché moelleux."
+        },
+        {
           "id": "burgerking-master-brie-rosti",
           "name": "Master Brie Rösti",
           "price": 13.5,
@@ -48,28 +70,6 @@
             "mollusques": "not_declared"
           },
           "description": "Le seul repas de Noël qui ne vous demandera pas de rester assis pendant 6 heures ! Pour les fêtes, découvrez le Master Brie : une viande grillée à la flamme, deux tranches de brie, des oignons fondants et des oignons croustillants accompagnés de sa sauce saveur truffe, poivrée, le tout dans un pain brioché moelleux."
-        },
-        {
-          "id": "burgerking-master-poulet-brie-bacon",
-          "name": "Master Poulet Brie Bacon",
-          "price": 11.1,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Le seul repas de Noël qui ne vous demandera pas de rester assis pendant 6 heures ! Pour les fêtes, découvrez le Master Poulet Brie Bacon : un poulet 100 % issu de filets, enrobé d’une panure ultra croustillante, deux tranches de brie, des tranches de bacon fumé, des oignons fondants et des oignons croustillants accompagnés de sa sauce au sirop d’érable, le tout dans un pain brioché moelleux."
         },
         {
           "id": "burgerking-master-poulet-raclette-fumee",
@@ -808,7 +808,7 @@
         {
           "id": "burgerking-nuggets-caviar",
           "name": "Nuggets & Caviar",
-          "price": 19.9,
+          "price": 14.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1592,72 +1592,6 @@
       "category": "Desserts & Boissons",
       "dishes": [
         {
-          "id": "burgerking-ice-burger-de-noel",
-          "name": "Ice Burger de Noël",
-          "price": 3.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Découvrez l'ICE BURGER de Noël, une onctueuse glace saveur vanille accompagnée d’un nappage saveur Biscuit de Noël et d’éclats de biscuit St Michel®, le tout dans un généreux pain brioché chaud !"
-        },
-        {
-          "id": "burgerking-ice-burger-au-nutella",
-          "name": "Ice Burger au Nutella®",
-          "price": 3.95,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Découvrez le dessert glacé iconique Burger King : l’ICE BURGER associant du pain brioché avec de la glace saveur vanille, du Nutella® et des noisettes caramélisées !"
-        },
-        {
-          "id": "burgerking-extra-king-fusion-de-noel",
-          "name": "Extra King Fusion de Noël",
-          "price": 4.85,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Une onctueuse glace saveur vanille accompagnée d’un savoureux nappage saveur Biscuit de Noël et d’éclats de galettes St Michel®, le tout surmonté d’un délicieux Petit bonhomme de Noël !"
-        },
-        {
           "id": "burgerking-extra-king-fusion-dubai-style",
           "name": "Extra King Fusion Dubaï Style",
           "price": 5.2,
@@ -1722,28 +1656,6 @@
             "mollusques": "not_declared"
           },
           "description": "Une glace onctueuse saveur vanille accompagnée d'un nappage pistache (avec des morceaux de kadaïf), d'un nappage chocolat, des éclats de gaufrettes et gaufrettes chocolatées croustillantes signées KitKat®."
-        },
-        {
-          "id": "burgerking-king-fusion-au-nutella",
-          "name": "King Fusion Au Nutella®",
-          "price": 4.3,
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Tout le plaisir du Nutella® accompagné de notre glace saveur vanille et d'éclats de noisettes caramélisées !"
         },
         {
           "id": "burgerking-king-fusion-snickers",
@@ -2778,28 +2690,6 @@
             "mollusques": "not_declared"
           },
           "description": "Laissez-vous tenter par notre délicieuse boisson au cacao, sublimée par de la crème fouettée, des éclats de galettes St Michel® et un onctueux nappage saveur Biscuit de Noël !"
-        },
-        {
-          "id": "burgerking-pommes-a-croquer-c-est-qui-le-patron",
-          "name": "Pommes à croquer C'est qui le Patron ?!",
-          "price": 2,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Envie d’un moment fruité ? Laissez-vous tenter par de délicieuses pommes à croquer C’est Qui Le Patron ?!, cultivées avec soin et pleines de saveur !"
         }
       ]
     }

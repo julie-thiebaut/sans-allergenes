@@ -171,27 +171,6 @@
           "description": "Boisson à base de lait chocolatée saveur caramel au beurre, topping mousse au chocolat et poudre de cacao."
         },
         {
-          "id": "starbucks-hot-choco-muffin",
-          "name": "Hot Choco Muffin",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Muffin au chocolat fourré d'une garniture au chocolat , nappé d'un glaçage au chocolat et d'une sauce au chocolat et garni de guimauves"
-        },
-        {
           "id": "starbucks-matcha-cherry-muffin",
           "name": "Matcha Cherry Muffin",
           "allergens": {
@@ -905,79 +884,11 @@
       ]
     },
     {
-      "category": "Sandwiches",
-      "dishes": [
-        {
-          "id": "starbucks-chicken-cajun-toastie",
-          "name": "Chicken cajun Toastie",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "present",
-            "poisson": "may_contain",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "present",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "may_contain"
-          },
-          "description": "Façon \"croque-monsieur\" gratiné au fromage et poulet façon cajun"
-        },
-        {
-          "id": "starbucks-mini-dinde",
-          "name": "Mini dinde",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "present",
-            "poisson": "may_contain",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "may_contain",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "may_contain"
-          },
-          "description": "Pain brioché avec fromage et jambon de dinde (sans porc)"
-        },
-        {
-          "id": "starbucks-sandwich-tomates-mozzarella",
-          "name": "Sandwich Tomates & Mozzarella",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "may_contain",
-            "poisson": "may_contain",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "present",
-            "sesame": "may_contain",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "may_contain"
-          },
-          "description": "Pain spécial garni de tomates séchées, mozzarella et huile d'olive au basilic"
-        }
-      ]
-    },
-    {
       "category": "Breakfast Sandwich",
       "dishes": [
         {
-          "id": "starbucks-egg-bacon-muffin-130g",
-          "name": "Egg & bacon muffin 130g",
+          "id": "starbucks-egg-bacon-muffin",
+          "name": "Egg & Bacon muffin",
           "allergens": {
             "gluten": "present",
             "crustaces": "may_contain",
@@ -993,35 +904,34 @@
             "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "starbucks-egg-and-avocado-muffin",
+          "name": "Egg and avocado muffin",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
           },
-          "description": "Pain à muffin, œuf frit, poitrine de porc fumé et ciboulette"
+          "description": "Pain à muffin, oeufs brouillés, avocat"
         }
       ]
     },
     {
       "category": "Pâtisseries",
       "dishes": [
-        {
-          "id": "starbucks-birthday-cakepop",
-          "name": "Birthday Cakepop",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cake vanille, biscuit, enrobage fraise et décor chocolate blanc"
-        },
         {
           "id": "starbucks-cookie-and-cream-cakepop",
           "name": "Cookie And Cream Cakepop",
@@ -1042,6 +952,27 @@
             "mollusques": "not_declared"
           },
           "description": "Cake vanille, biscuit \"cookie and cream\" enrobage chocolat blanc"
+        },
+        {
+          "id": "starbucks-birthday-cakepop",
+          "name": "Birthday Cakepop",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Cake vanille, biscuit, enrobage fraise et décor chocolate blanc"
         }
       ]
     },
@@ -1093,37 +1024,11 @@
       ]
     },
     {
-      "category": "Cookies",
-      "dishes": [
-        {
-          "id": "starbucks-cookie-pepites",
-          "name": "Cookie pépites",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Biscuit rond aux pépites de chocolat, cuit sur place"
-        }
-      ]
-    },
-    {
       "category": "Donuts",
       "dishes": [
         {
-          "id": "starbucks-sugar-donut",
-          "name": "Sugar Donut",
+          "id": "starbucks-donut-blanc",
+          "name": "Donut Blanc",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1140,7 +1045,27 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Beignet avec glaçage au sucre"
+          "description": "Beignet recouvert d’un glaçage marbré blanc et noir"
+        },
+        {
+          "id": "starbucks-donut-au-sucre",
+          "name": "Donut au Sucre",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -1195,8 +1120,28 @@
       "category": "Eau & Jus",
       "dishes": [
         {
-          "id": "starbucks-apple-juice",
-          "name": "Apple Juice",
+          "id": "starbucks-jus-d-orange-33-cl",
+          "name": "Jus d'orange (33 cl)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "starbucks-jus-de-pomme-33-cl",
+          "name": "Jus de pomme (33 cl)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1281,6 +1226,58 @@
             "mollusques": "not_declared"
           },
           "description": "Gaufres hollandaises au beurre fourrées de caramel onctueux"
+        }
+      ]
+    },
+    {
+      "category": "Sandwiches",
+      "dishes": [
+        {
+          "id": "starbucks-sandwich-tomates-mozzarella",
+          "name": "Sandwich Tomates & Mozzarella",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          },
+          "description": "Pain spécial garni de tomates séchées, mozzarella et huile d'olive au basilic"
+        }
+      ]
+    },
+    {
+      "category": "Cookies",
+      "dishes": [
+        {
+          "id": "starbucks-cookie-pepites",
+          "name": "Cookie pépites",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit rond aux pépites de chocolat, cuit sur place"
         }
       ]
     }

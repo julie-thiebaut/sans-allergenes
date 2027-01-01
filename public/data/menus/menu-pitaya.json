@@ -1033,48 +1033,6 @@
       "category": "Desserts",
       "dishes": [
         {
-          "id": "pitaya-cookie-cacahuetes-choco-piment",
-          "name": "COOKIE CACAHUÈTES CHOCO PIMENT",
-          "description": "Un cookie spécialement conçu par LA FABRIQUE À COOKIES ultra gourmand aux cacahuètes, chocolat blanc et une pointe de piment.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pitaya-creme-glacee-cacahuete",
-          "name": "CRÈME GLACÉE CACAHUÈTE",
-          "description": "Une crème glacée artisanale élaborée en France aromatisée à la pâte de cacahuète et éclats de cacahuète. Allergènes : arachides et lait. Traces : gluten, oeuf, soja, fruits à coque, céleri, moutarde, sésame, sulfites et lupin.",
-          "allergens": {
-            "gluten": "may_contain",
-            "crustaces": "not_declared",
-            "oeufs": "may_contain",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "may_contain",
-            "sulfites": "may_contain",
-            "lupin": "may_contain",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "pitaya-nems-mango-sticky-rice",
           "name": "NEMS MANGO STICKY RICE",
           "description": "Le dessert iconique thaï : un nem croustillant renfermant un coeur de riz gluant et de mangue fondante.",
@@ -1090,6 +1048,90 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pitaya-mango-coco-chia",
+          "name": "MANGO COCO CHIA",
+          "description": "Morceaux de mangue, mélange de graines de chia coco, coulis fruits exotiques.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pitaya-salade-de-mangue",
+          "name": "SALADE DE MANGUE",
+          "description": "Des morceaux de mangue accompagnés d'un délicieux coulis de fruits exotiques. Fraîcheur et gourmandise assurée.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pitaya-crunchy-mango-coco-chia",
+          "name": "CRUNCHY MANGO COCO CHIA",
+          "description": "Muesli au chocolat croquant, morceaux de mangue, mélange de graines de chia coco, coulis fruits exotiques.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "not_declared",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pitaya-crunchy-coco-chia",
+          "name": "CRUNCHY COCO CHIA",
+          "description": "Muesli au chocolat croquant, mélange de graines de chia coco, coulis fruits rouges.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "not_declared",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1159,9 +1201,9 @@
           }
         },
         {
-          "id": "pitaya-salade-de-mangue",
-          "name": "SALADE DE MANGUE",
-          "description": "Des morceaux de mangue accompagnés d'un délicieux coulis de fruits exotiques. Fraîcheur et gourmandise assurée.",
+          "id": "pitaya-sundae-vanille-caramel",
+          "name": "SUNDAE VANILLE CARAMEL",
+          "description": "Glace vanille avec sauce au caramel, aromatisée et nougatine.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1169,74 +1211,11 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pitaya-mango-coco-chia",
-          "name": "MANGO COCO CHIA",
-          "description": "Morceaux de mangue, mélange de graines de chia coco, coulis fruits exotiques.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pitaya-crunchy-mango-coco-chia",
-          "name": "CRUNCHY MANGO COCO CHIA",
-          "description": "Muesli au chocolat croquant, morceaux de mangue, mélange de graines de chia coco, coulis fruits exotiques.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "may_contain",
-            "lait": "not_declared",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pitaya-crunchy-coco-chia",
-          "name": "CRUNCHY COCO CHIA",
-          "description": "Muesli au chocolat croquant, mélange de graines de chia coco, coulis fruits rouges.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "may_contain",
-            "lait": "not_declared",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1297,48 +1276,6 @@
             "soja": "may_contain",
             "lait": "present",
             "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pitaya-sundae-vanille-caramel",
-          "name": "SUNDAE VANILLE CARAMEL",
-          "description": "Glace vanille avec sauce au caramel, aromatisée et nougatine.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "pitaya-donuts-classic",
-          "name": "DONUTS CLASSIC",
-          "description": "Un donut moelleux au sucre.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1422,6 +1359,48 @@
             "arachides": "not_declared",
             "soja": "may_contain",
             "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pitaya-creme-glacee-cacahuete",
+          "name": "CRÈME GLACÉE CACAHUÈTE",
+          "description": "Une crème glacée artisanale élaborée en France aromatisée à la pâte de cacahuète et éclats de cacahuète. Allergènes : arachides et lait. Traces : gluten, oeuf, soja, fruits à coque, céleri, moutarde, sésame, sulfites et lupin.",
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "may_contain",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pitaya-donuts-classic",
+          "name": "DONUTS CLASSIC",
+          "description": "Un donut moelleux au sucre.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
             "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
             "moutarde": "not_declared",

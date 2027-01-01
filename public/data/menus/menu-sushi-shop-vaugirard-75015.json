@@ -3,8 +3,30 @@
   "restaurantId": "sushi-shop-vaugirard-75015",
   "categories": [
     {
-      "category": "LA SIGNATURE BOX EST DE RETOUR",
+      "category": "À LA HAUTEUR DE VOS REPAS DE FÊTES",
       "dishes": [
+        {
+          "id": "sushishop-salmon-roll-tartufata",
+          "name": "Salmon Roll Tartufata",
+          "description": "6 pièces. Riz, Cream cheese à la sauce tartufata et ciboulette enroulés de saumon",
+          "price": 8.2,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "sushishop-signature-box",
           "name": "Signature Box",
@@ -13,6 +35,50 @@
           "allergens": {
             "gluten": "present",
             "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-california-salmon-aburi-roll",
+          "name": "California Salmon Aburi Roll",
+          "description": "8 pièces. Saumon, Saumon snacké, Cream cheese, Ciboulette, 7 épices, Sésame",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-box-for-two",
+          "name": "Box for Two",
+          "description": "50 pièces. 2 Sushi Saumon, 2 Sushi Saumon Teriyaki, 2 Sushi Thon, 6 Maki Cheese Avocat, 6 Maki Salmon Roll, 8 California Saumon Avocat, 8 California Chicken Curry, 8 Spring Saumon Avocat, 8 Spring Thon Cuit Avocat",
+          "price": 45,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "present",
             "arachides": "not_declared",
@@ -79,20 +145,20 @@
         {
           "id": "sushishop-salmon-classic",
           "name": "Salmon Classic",
-          "description": "10 pièces. 4 Sushi Saumon, 3 Sushi Salmon Cheese, 3 Sushi Saumon Teriyaki",
+          "description": "10 pièces. 10 Sushi Saumon",
           "price": 17.5,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "present",
             "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -169,8 +235,8 @@
         },
         {
           "id": "sushishop-kenko-mix",
-          "name": "KENKO Mix",
-          "description": "22 pièces. 6 Maki KENKO Cheese Avocat, 8 California KENKO Saumon Avocat, 8 California KENKO Thon Cuit Avocat",
+          "name": "Kenko Mix",
+          "description": "22 pièces. 6 Maki Kenko Cheese Avocat, 8 California Kenko Saumon Avocat, 8 California Kenko Thon Cuit Avocat",
           "price": 17.9,
           "allergens": {
             "gluten": "not_declared",
@@ -354,50 +420,6 @@
       "category": "SUSHI SHOP x ADRIEN CACHOT",
       "dishes": [
         {
-          "id": "sushishop-box-adrien-cachot",
-          "name": "Box Adrien Cachot",
-          "description": "22 pièces. 2 Sushi Crevette Koshou, 2 Tulip Kuro Edamame, 6 Maki Maguro Cacahuète Wasabi, 6 California Saba Moutarde, 3 California Kimchicken, 3 Spring Crevette Nanban",
-          "price": 26.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "present",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "present",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        },
-        {
-          "id": "sushishop-california-kimchicken",
-          "name": "California Kimchicken",
-          "description": "6 pièces. Poulet pané, Copeaux de Parmesan AOP, Kimchi, Pickles de carotte, Mayonnaise épicée, Sésame",
-          "price": 7.2,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "sushishop-maki-maguro-cacahuete-wasabi",
           "name": "Maki Maguro Cacahuète Wasabi",
           "description": "6 pièces. Thon, Beurre de cacahuète, Wasabi, Miso blanc, Cacahuète",
@@ -486,6 +508,72 @@
           }
         },
         {
+          "id": "sushishop-mochi-glace-ichigo-piment",
+          "name": "Mochi Glacé Ichigo Piment",
+          "description": "Sorbet plein fruit artisanal à la fraise et au piment d'Espelette, Fourrage fraise, Pâte de riz",
+          "price": 2.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-box-adrien-cachot",
+          "name": "Box Adrien Cachot",
+          "description": "22 pièces. 2 Sushi Crevette Koshou, 2 Tulip Kuro Edamame, 6 Maki Maguro Cacahuète Wasabi, 6 California Saba Moutarde, 3 California Kimchicken, 3 Spring Crevette Nanban",
+          "price": 26.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        },
+        {
+          "id": "sushishop-california-kimchicken",
+          "name": "California Kimchicken",
+          "description": "6 pièces. Poulet pané, Copeaux de Parmesan AOP, Kimchi, Pickles de carotte, Mayonnaise épicée, Sésame",
+          "price": 7.2,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "sushishop-tulip-kuro-edamame",
           "name": "Tulip Kuro Edamame",
           "description": "2 pièces. Edamame, Encre de seiche, Wasabi au yuzukosho, Mayonnaise au citron vert",
@@ -530,28 +618,6 @@
           }
         },
         {
-          "id": "sushishop-mochi-glace-ichigo-piment",
-          "name": "Mochi Glacé Ichigo Piment",
-          "description": "Sorbet plein fruit artisanal à la fraise et au piment d'Espelette, Fourrage fraise, Pâte de riz",
-          "price": 2.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "sushishop-mochi-glace-saveur-popcorn-caramel",
           "name": "Mochi Glacé Saveur Popcorn Caramel",
           "description": "Crème glacée saveur popcorn, Caramel au beurre salé, Pâte de riz",
@@ -578,28 +644,6 @@
     {
       "category": "BOX A PARTAGER",
       "dishes": [
-        {
-          "id": "sushishop-box-for-two",
-          "name": "Box for Two",
-          "description": "50 pièces. 2 Sushi Saumon, 2 Sushi Saumon Teriyaki, 2 Sushi Thon, 6 Maki Cheese Avocat, 6 Maki Salmon Roll, 8 California Saumon Avocat, 8 California Chicken Curry, 8 Spring Saumon Avocat, 8 Spring Thon Cuit Avocat",
-          "price": 45,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "sushishop-box-for-two-gourmet",
           "name": "Box for Two Gourmet",
@@ -628,8 +672,8 @@
       "category": "​​ SIGNATURE",
       "dishes": [
         {
-          "id": "sushishop-signature-nordic-flame-roll",
-          "name": "Signature Nordic Flame Roll",
+          "id": "sushishop-signature-nordic-flame",
+          "name": "Signature Nordic Flame",
           "description": "8 pièces. Dessus : saumon snacké, ciboulette, piment vert, 7 épices, sésame noir et blanc, A l'intérieur : saumon, avocat, concombre, aneth, cream cheese",
           "price": 11.9,
           "allergens": {
@@ -721,6 +765,28 @@
       "category": "CALIFORNIA",
       "dishes": [
         {
+          "id": "sushishop-california-kenko-saumon-avocat",
+          "name": "California Kenko Saumon Avocat",
+          "description": "8 pièces. Riz Kenko, Saumon, Avocat, Sésame noir et blanc",
+          "price": 6.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "sushishop-california-chicken-curry",
           "name": "California Chicken Curry",
           "description": "8 pièces. Poulet pané, Oignons frits, Oignons rouge, Mayonnaise au curry",
@@ -765,31 +831,9 @@
           }
         },
         {
-          "id": "sushishop-california-salmon-aburi-roll",
-          "name": "California Salmon Aburi Roll",
-          "description": "8 pièces. Saumon, Saumon snacké, Cream cheese, Ciboulette, 7 épices, Sésame",
-          "price": 7.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "sushishop-california-kenko-poulet-cajun",
-          "name": "California KENKO Poulet Cajun",
-          "description": "8 pièces. Avocat, Poulet, Riz KENKO, Mayonnaise cajun",
+          "name": "California Kenko Poulet Cajun",
+          "description": "8 pièces. Avocat, Poulet, Riz Kenko, Mayonnaise cajun",
           "price": 6.9,
           "allergens": {
             "gluten": "not_declared",
@@ -901,8 +945,8 @@
         },
         {
           "id": "sushishop-california-kenko-thon-cuit-avocat",
-          "name": "California KENKO Thon Cuit Avocat",
-          "description": "8 pièces. Riz KENKO, Thon cuit, Avocat, Sésame noir et blanc",
+          "name": "California Kenko Thon Cuit Avocat",
+          "description": "8 pièces. Riz Kenko, Thon cuit, Avocat, Sésame noir et blanc",
           "price": 6.8,
           "allergens": {
             "gluten": "not_declared",
@@ -1018,9 +1062,9 @@
           }
         },
         {
-          "id": "sushishop-maki-kenko-avocat-cheese",
-          "name": "Maki KENKO Avocat Cheese",
-          "description": "6 pièces. Riz KENKO, Cream cheese, Avocat",
+          "id": "sushishop-maki-kenko-cheese-avocat",
+          "name": "Maki Kenko Cheese Avocat",
+          "description": "6 pièces. Riz Kenko, Cream cheese, Avocat",
           "price": 5,
           "allergens": {
             "gluten": "not_declared",
@@ -1174,28 +1218,6 @@
             "celeri": "present",
             "moutarde": "present",
             "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-spring-daurade-basilimon",
-          "name": "Spring Daurade Basilimon",
-          "description": "8 pièces. Daurade, Pomme verte, Laitue, Basilic, Mayonnaise citron vert, Gel citron vert, Shiso cress vert",
-          "price": 7.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "not_declared",
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1390,6 +1412,212 @@
       ]
     },
     {
+      "category": "GAMME CHAUDE",
+      "dishes": [
+        {
+          "id": "sushishop-curry-thai-rouge-poulet",
+          "name": "Curry Thaï Rouge Poulet",
+          "description": "Poulet, Riz, Curry rouge, Sauce lait de coco, Pâte de curry rouge, Carottes, Courgettes, Chou, Oignons rouges, Champignons, Poivrons rouges, Coriandre, Piments rouges",
+          "price": 15.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-curry-poulet-katsu",
+          "name": "Curry Poulet Katsu",
+          "description": "Poulet katsu, Curry japonais, 7 épices, Ciboulette, Riz vinaigré",
+          "price": 14.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-yakisoba-saumon",
+          "name": "Yakisoba Saumon",
+          "description": "Nouilles de blé sautées aux légumes, Saumon, Chou blanc, Carotte, Brocolis, Chataigne d'eau, Edamame, Asperge, Pois gourmand, Poivron rouge, Champignons shiitake, Sauce Teriyaki, Ciboulette ciselée, Sésame",
+          "price": 14.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-gyoza-poulet",
+          "name": "Gyoza Poulet",
+          "description": "3 pièces. Poulet, Chou, Oignon, Ail, Gingembre mariné, Sauce soja, Pâte à raviole chinoise",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-curry-crevettes-tempura",
+          "name": "Curry Crevettes Tempura",
+          "description": "Crevettes Tempura, Curry japonais, 7 épices, Ciboulette, Riz vinaigré",
+          "price": 14.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-yakisoba-poulet-katsu",
+          "name": "Yakisoba Poulet Katsu",
+          "description": "Nouilles de blé sautées aux légumes, Poulet katsu, Chou blanc, Carotte, Brocolis, Chataigne d'eau, Edamame, Asperge, Pois gourmand, Poivron rouge, Champignons shiitake, Sauce Teriyaki, Ciboulette ciselée",
+          "price": 14.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-yakisoba-crevettes-tempura",
+          "name": "Yakisoba Crevettes Tempura",
+          "description": "Nouilles de blé sautées aux légumes, Crevettes Tempura, Chou blanc, Carotte, Brocolis, Chataigne d'eau, Edamame, Asperge, Pois gourmand, Poivron rouge, Champignons shiitake, Sauce Teriyaki, Ciboulette ciselée, Sésame",
+          "price": 14.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-gyoza-legumes",
+          "name": "Gyoza Légumes",
+          "description": "3 pièces. Chou, Pois, Edamame, Carotte, Radis blanc, Epinard en poudre, Sauce soja, Pâte à raviole chinoise",
+          "price": 4.9,
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-yakitori-poulet",
+          "name": "Yakitori Poulet",
+          "description": "2 pièces. Poulet, Sauce Teriyaki, Ciboulette",
+          "price": 5.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
       "category": "BOWLS",
       "dishes": [
         {
@@ -1552,195 +1780,11 @@
       ]
     },
     {
-      "category": "GAMME CHAUDE",
-      "dishes": [
-        {
-          "id": "sushishop-curry-thai-rouge-poulet",
-          "name": "Curry Thaï Rouge Poulet",
-          "description": "Poulet, Riz, Curry rouge, Sauce lait de coco, Pâte de curry rouge, Carottes, Courgettes, Chou, Oignons rouges, Champignons, Poivrons rouges, Coriandre, Piments rouges",
-          "price": 15.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-yakisoba-saumon",
-          "name": "Yakisoba Saumon",
-          "description": "Nouilles de blé sautées aux légumes, Saumon, Chou blanc, Carotte, Brocolis, Chataigne d'eau, Edamame, Asperge, Pois gourmand, Poivron rouge, Champignons shiitake, Sauce Teriyaki, Ciboulette ciselée, Sésame",
-          "price": 14.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-gyoza-poulet",
-          "name": "Gyoza Poulet",
-          "description": "3 pièces. Poulet, Chou, Oignon, Ail, Gingembre mariné, Sauce soja, Pâte à raviole chinoise",
-          "price": 4.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-yakisoba-poulet-katsu",
-          "name": "Yakisoba Poulet Katsu",
-          "description": "Nouilles de blé sautées aux légumes, Poulet katsu, Chou blanc, Carotte, Brocolis, Chataigne d'eau, Edamame, Asperge, Pois gourmand, Poivron rouge, Champignons shiitake, Sauce Teriyaki, Ciboulette ciselée",
-          "price": 14.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-yakisoba-crevettes-tempura",
-          "name": "Yakisoba Crevettes Tempura",
-          "description": "Nouilles de blé sautées aux légumes, Crevettes Tempura, Chou blanc, Carotte, Brocolis, Chataigne d'eau, Edamame, Asperge, Pois gourmand, Poivron rouge, Champignons shiitake, Sauce Teriyaki, Ciboulette ciselée, Sésame",
-          "price": 14.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "present",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-gyoza-legumes",
-          "name": "Gyoza Légumes",
-          "description": "3 pièces. Chou, Pois, Edamame, Carotte, Radis blanc, Epinard en poudre, Sauce soja, Pâte à raviole chinoise",
-          "price": 4.9,
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-yakitori-poulet",
-          "name": "Yakitori Poulet",
-          "description": "2 pièces. Poulet, Sauce Teriyaki, Ciboulette",
-          "price": 5.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-yakitori-boeuf-fromage",
-          "name": "Yakitori Bœuf Fromage",
-          "description": "2 pièces. Boeuf, Fromage, Ciboulette, Sauce Teriyaki",
-          "price": 5.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
       "category": "ACCOMPAGNEMENTS",
       "dishes": [
         {
           "id": "sushishop-riz-kenko",
-          "name": "Riz KENKO",
+          "name": "Riz Kenko",
           "description": "Riz blanc, Préparation vinaigrée à base de graine de chia",
           "price": 3.2,
           "allergens": {
@@ -1754,7 +1798,7 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1809,52 +1853,6 @@
           }
         },
         {
-          "id": "sushishop-soupe-miso",
-          "name": "Soupe Miso",
-          "price": 3.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-coleslaw-wasabi",
-          "name": "Coleslaw Wasabi",
-          "description": "Carotte, Chou blanc, Mayonnaise wasabi, Sésame wasabi",
-          "price": 3.7,
-          "tags": [
-            "vegetarien"
-          ],
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "sushishop-edamame",
           "name": "Edamame",
           "price": 4.9,
@@ -1903,6 +1901,52 @@
           }
         },
         {
+          "id": "sushishop-soupe-miso",
+          "name": "Soupe Miso",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-coleslaw-wasabi",
+          "name": "Coleslaw Wasabi",
+          "description": "Carotte, Chou blanc, Mayonnaise wasabi, Sésame wasabi",
+          "price": 3.7,
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "sushishop-salade-de-carottes-aux-agrumes",
           "name": "Salade de Carottes aux Agrumes",
           "price": 3.7,
@@ -1932,8 +1976,8 @@
       "category": "SNACKS",
       "dishes": [
         {
-          "id": "sushishop-trio-sauces-toppings-tokyo-fusion",
-          "name": "Trio Sauces & Toppings - Tokyo Fusion",
+          "id": "sushishop-trio-sauces-et-toppings-tokyo-fusion",
+          "name": "Trio Sauces et Toppings - Tokyo Fusion",
           "description": "Crispy onions, Mayonnaise Teriyaki, Mayonnaise wasabi",
           "price": 2.9,
           "allergens": {
@@ -1954,8 +1998,8 @@
           }
         },
         {
-          "id": "sushishop-trio-sauces-toppings-spicy-crunch",
-          "name": "Trio Sauces & Toppings -Spicy Crunch",
+          "id": "sushishop-trio-sauces-et-toppings-spicy-crunch",
+          "name": "Trio Sauces et Toppings - Spicy Crunch",
           "description": "Doritos, Sauce Sweet Chili, Mayonnaise épicée",
           "price": 2.9,
           "allergens": {
@@ -2049,6 +2093,28 @@
           }
         },
         {
+          "id": "sushishop-mochi-cremeux-ganache-chocolat",
+          "name": "Mochi Crémeux Ganache Chocolat",
+          "description": "2 pièces",
+          "price": 5.2,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "sushishop-moelleux-au-chocolat",
           "name": "Moelleux au Chocolat",
           "price": 4.9,
@@ -2064,6 +2130,75 @@
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-mochi-glace-mangue",
+          "name": "Mochi Glacé Mangue",
+          "price": 2.9,
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-ananas-frais",
+          "name": "Ananas Frais",
+          "price": 4.9,
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-mochi-glace-pistache",
+          "name": "Mochi Glacé Pistache",
+          "price": 2.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -2101,6 +2236,27 @@
     {
       "category": "BOISSONS",
       "dishes": [
+        {
+          "id": "sushishop-koko-kombucha-framboise-hibiscus-25cl",
+          "name": "KOKO Kombucha Framboise Hibiscus 25cl",
+          "price": 3.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "sushishop-sake-sho-chiku-bai-15-vol-18cl",
           "name": "Saké Sho Chiku Bai (15%vol) 18cl.",

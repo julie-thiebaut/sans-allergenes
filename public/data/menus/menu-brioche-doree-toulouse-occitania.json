@@ -144,6 +144,26 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "briochedoree-briochette-au-sucre",
+          "name": "Briochette au sucre",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -193,27 +213,6 @@
           "description": "Du pain toasté surmonté de mozzarella gratinée, du poulet croustillant enrobé de corn flakes, une sauce légèrement épicée et des jeunes pousses d’épinards pour la fraîcheur. Un toasté chaud, réconfortant et savoureux."
         },
         {
-          "id": "briochedoree-toaste-smoky-bacon",
-          "name": "Toasté smoky bacon",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un ciabatta croustillant garni de provolone fumé fondant et de bacon crispy, accompagné de chou rouge croquant. Les sauces barbecue et goût grillé viennent relever l’ensemble pour une recette généreuse et savoureuse aux notes fumées, parfaite pour une pause chaude et gourmande."
-        },
-        {
           "id": "briochedoree-toaste-grilled-cheese",
           "name": "Toasté grilled cheese",
           "allergens": {
@@ -233,27 +232,6 @@
             "mollusques": "not_declared"
           },
           "description": "Un ciabatta croustillant garni de mozzarella fondante et de galettes de pomme de terre dorées et généreuses. La sauce cheddar oignon apporte une touche crémeuse, relevée par la sauce grill et le croquant des oignons frits. Une recette réconfortante et ultra-gourmande, parfaite pour une pause chaude et savoureuse."
-        },
-        {
-          "id": "briochedoree-wrap-saumon-avocat",
-          "name": "Wrap saumon avocat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Une tortilla enroulée autour de saumon fumé et d'avocat crémeux, relevée d'un trait de sauce soja. Le concombre et la roquette apportent du croquant et une belle légèreté à l'ensemble."
         },
         {
           "id": "briochedoree-l-authentique-jambon-sec-roquette",
@@ -277,27 +255,6 @@
           "description": "Du jambon sec d'origine France, de la roquette poivrée et une touche d'huile d'olive sur un pain signature"
         },
         {
-          "id": "briochedoree-club-brioche-bacon-raclette",
-          "name": "Club brioché bacon raclette",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Entre deux tranches de brioche moelleuse, du bacon crispy, de la raclette fondante et une sauce cheddar réconfortante pour un club généreux et gourmand."
-        },
-        {
           "id": "briochedoree-club-brioche-pastrami-cheddar",
           "name": "Club brioché pastrami cheddar",
           "allergens": {
@@ -319,8 +276,8 @@
           "description": "Une brioche moelleuse garnie de pastrami de bœuf, de chou rouge croquant et de roquette, relevée par des cornichons aigres-doux et une sauce cheddar onctueuse et légèrement épicée"
         },
         {
-          "id": "briochedoree-club-brioche-chakchouka",
-          "name": "Club brioché chakchouka",
+          "id": "briochedoree-authentique-poulet-crudites",
+          "name": "Authentique poulet crudités",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -328,16 +285,16 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Une brioche moelleuse garnie de poivrons cuisinés, de roquette et d’œufs durs, sublimée par une mayonnaise allégée pour une touche de douceur et d’onctuosité."
+          "description": "Une baguette dorée et moelleuse, du poulet savoureux et des crudités croquantes. Un sandwich authentique et frais à chaque bouchée."
         },
         {
           "id": "briochedoree-authentique-thon-crudites",
@@ -379,6 +336,69 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "briochedoree-toaste-smoky-bacon",
+          "name": "Toasté smoky bacon",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un ciabatta croustillant garni de provolone fumé fondant et de bacon crispy, accompagné de chou rouge croquant. Les sauces barbecue et goût grillé viennent relever l’ensemble pour une recette généreuse et savoureuse aux notes fumées, parfaite pour une pause chaude et gourmande."
+        },
+        {
+          "id": "briochedoree-club-brioche-bacon-raclette",
+          "name": "Club brioché bacon raclette",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Entre deux tranches de brioche moelleuse, du bacon crispy, de la raclette fondante et une sauce cheddar réconfortante pour un club généreux et gourmand."
+        },
+        {
+          "id": "briochedoree-club-brioche-chakchouka",
+          "name": "Club brioché chakchouka",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une brioche moelleuse garnie de poivrons cuisinés, de roquette et d’œufs durs, sublimée par une mayonnaise allégée pour une touche de douceur et d’onctuosité."
         },
         {
           "id": "briochedoree-mini-jambon-emmental",
@@ -446,47 +466,6 @@
       "category": "Salades et quiches",
       "dishes": [
         {
-          "id": "briochedoree-salade-caesar-crispy",
-          "name": "Salade Caesar crispy",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "briochedoree-salade-saumon-avocat",
-          "name": "Salade saumon avocat",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Du saumon fumé et de l'avocat crémeux posés sur un lit de salade, relevés d'une touche de coriandre. La ricotta apporte une belle douceur à cette salade légère et savoureuse."
-        },
-        {
           "id": "briochedoree-quiche-lorraine",
           "name": "Quiche lorraine",
           "allergens": {
@@ -548,6 +527,47 @@
             "mollusques": "not_declared"
           },
           "description": "Le grand classique revisité avec deux tranches de brioche : jambon, fromage fondu et béchamel crémeuse pour une pause réconfortante et gourmande."
+        },
+        {
+          "id": "briochedoree-salade-caesar-crispy",
+          "name": "Salade Caesar crispy",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-salade-saumon-avocat",
+          "name": "Salade saumon avocat",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Du saumon fumé et de l'avocat crémeux posés sur un lit de salade, relevés d'une touche de coriandre. La ricotta apporte une belle douceur à cette salade légère et savoureuse."
         }
       ]
     },
@@ -657,57 +677,15 @@
           "description": "Un beignet doré et moelleux, délicatement sucré, garni d’un Nutella® fondant et généreux. Un moment de pur plaisir à savourer à chaque bouchée."
         },
         {
-          "id": "briochedoree-fleur-de-croissant-au-nutella",
-          "name": "Fleur de croissant au Nutella®",
+          "id": "briochedoree-beignet-framboise",
+          "name": "Beignet framboise",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Des mini croissants dorés façonnés en fleur, généreusement garnis de Nutella et parsemés d'éclats de noisettes croquants. Une viennoiserie originale et gourmande, aussi belle à regarder qu'à déguster."
-        },
-        {
-          "id": "briochedoree-fleur-de-croissant-pistache",
-          "name": "Fleur de croissant pistache",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Des mini croissants dorés façonnés en fleur, généreusement garnis d'une crème pistache onctueuse et d'éclats de pistache pour le croquant. Une viennoiserie originale et gourmande, aussi belle à regarder qu'à déguster."
-        },
-        {
-          "id": "briochedoree-fleur-de-croissant-cookie",
-          "name": "Fleur de croissant cookie",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -717,7 +695,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Des mini-croissants en forme de fleur garnis d’une pâte à cookie mi-cuite et ultra fondante. Une viennoiserie originale et réconfortante, aussi belle à regarder qu’à déguster."
+          "description": "Un beignet doré et moelleux, généreusement garni d’une confiture de framboise fondante et acidulée. Une bouchée fruitée et irrésistible."
         },
         {
           "id": "briochedoree-ultra-cookie-choco-bueno",
@@ -841,66 +819,6 @@
           }
         },
         {
-          "id": "briochedoree-tartelette-aux-framboises",
-          "name": "Tartelette aux Framboises",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "briochedoree-tartelette-myrtilles",
-          "name": "Tartelette myrtilles",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "briochedoree-tartelette-citron-meringuee",
-          "name": "Tartelette citron meringuée",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "briochedoree-tarte-poire-chocolat",
           "name": "Tarte poire-chocolat",
           "allergens": {
@@ -912,26 +830,6 @@
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "briochedoree-tartelette-chocolat-banane",
-          "name": "Tartelette chocolat-banane",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1021,26 +919,6 @@
           }
         },
         {
-          "id": "briochedoree-graines-de-chia",
-          "name": "Graines de chia",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "briochedoree-crepe-nature",
           "name": "Crêpe nature",
           "allergens": {
@@ -1092,6 +970,148 @@
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-fleur-de-croissant-au-nutella",
+          "name": "Fleur de croissant au Nutella®",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Des mini croissants dorés façonnés en fleur, généreusement garnis de Nutella et parsemés d'éclats de noisettes croquants. Une viennoiserie originale et gourmande, aussi belle à regarder qu'à déguster."
+        },
+        {
+          "id": "briochedoree-fleur-de-croissant-pistache",
+          "name": "Fleur de croissant pistache",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Des mini croissants dorés façonnés en fleur, généreusement garnis d'une crème pistache onctueuse et d'éclats de pistache pour le croquant. Une viennoiserie originale et gourmande, aussi belle à regarder qu'à déguster."
+        },
+        {
+          "id": "briochedoree-tartelette-aux-framboises",
+          "name": "Tartelette aux Framboises",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-tartelette-myrtilles",
+          "name": "Tartelette myrtilles",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-tartelette-citron-meringuee",
+          "name": "Tartelette citron meringuée",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-tartelette-chocolat-banane",
+          "name": "Tartelette chocolat-banane",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-graines-de-chia",
+          "name": "Graines de chia",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",

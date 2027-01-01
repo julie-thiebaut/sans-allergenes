@@ -162,13 +162,106 @@
       ]
     },
     {
-      "category": "Bûches",
+      "category": "Galettes des rois",
       "dishes": [
         {
-          "id": "neja-59800-buches-buche-la-noisette",
-          "name": "Bûche La Noisette",
-          "description": "Croustillant noisette, biscuit moelleux noisette, crémeux noisette, pâte à choux, praliné noisette, mousse légère noisette, chantilly noisette. 6 à 8 personnes.",
-          "price": 54,
+          "id": "neja-59800-galettes-des-rois-brioche-des-rois-a-la-mandarine-et-aux-chataignes",
+          "name": "Brioche des Rois à la mandarine et aux châtaignes",
+          "description": "Brioche moelleuse, crème d'amandes, mandarines confites, éclats de marrons glacés.",
+          "price": 26,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-galettes-des-rois-galette-frangipane-a-la-vanille-de-madagascar",
+          "name": "Galette frangipane à la vanille de Madagascar",
+          "description": "Feuilletage croustillant au beurre AOP Charentes-Poitou, frangipane à la vanille de Madagascar. 4 parts 24 €, 6 parts 34 €.",
+          "price": 24,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-galettes-des-rois-galette-frangipane-et-cacao",
+          "name": "Galette frangipane et cacao",
+          "description": "Feuilletage croustillant au beurre AOP Charentes-Poitou, frangipane à la vanille de Madagascar, éclats de cacao. 4 parts 24 €, 6 parts 34 €.",
+          "price": 24,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Gâteaux de partage",
+      "dishes": [
+        {
+          "id": "neja-59800-gateaux-de-partage-brioche-noisette-format-a-partager",
+          "name": "Brioche noisette, format à partager",
+          "description": "Pâte à brioche, praliné noisettes, noisettes torréfiées.",
+          "price": 18,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-gateaux-de-partage-entremets-noisette",
+          "name": "Entremets noisette",
+          "description": "Croustillant noisette, biscuit moelleux, crémeux noisette, noisettes torréfiées, mousse légère à la noisette fraîche, praliné intense à la noisette. 4 parts 32 €, 6 parts 46 €.",
+          "price": 32,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -187,10 +280,10 @@
           }
         },
         {
-          "id": "neja-59800-buches-buche-l-agrume",
-          "name": "Bûche L'Agrume",
-          "description": "Croustillant coco, meringue croustillante, confit de citron de Menton et mandarine, mousse coco, chantilly vanille de Madagascar, coco râpée. 6 à 8 personnes.",
-          "price": 49,
+          "id": "neja-59800-gateaux-de-partage-louise-de-bettignies-grand-format",
+          "name": "Louise de Bettignies, grand format",
+          "description": "Croustillant sarrasin, biscuit chocolat sans farine, praliné amandes et grué de cacao, mousse légère au chocolat, gel mucilage. 4 parts 36 €, 6 parts 50 €.",
+          "price": 36,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -209,12 +302,12 @@
           }
         },
         {
-          "id": "neja-59800-buches-buche-louise-de-bettignies",
-          "name": "Bûche Louise de Bettignies",
-          "description": "Croustillant sarrasin, biscuit moelleux sans gluten au cacao, crémeux mucilage, praliné au grué de cacao et amandes, mousse chocolat Manjari 64 %, gel mucilage. 6 à 8 personnes.",
-          "price": 56,
+          "id": "neja-59800-gateaux-de-partage-saint-honore-grand-format",
+          "name": "Saint-honoré, grand format",
+          "description": "Pâte feuilletée croustillante, choux caramélisés, crème légère à la vanille, gel vanille, crème montée à la vanille. 4 parts 32 €, 6 parts 46 €.",
+          "price": 32,
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "present",
@@ -222,6 +315,143 @@
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-gateaux-de-partage-madeleine-de-partage",
+          "name": "Madeleine de partage",
+          "description": "Madeleine au miel et vanille.",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Viennoiseries",
+      "dishes": [
+        {
+          "id": "neja-59800-viennoiseries-brioche-noisette",
+          "name": "Brioche noisette",
+          "description": "Pâte à brioche, praliné noisettes, noisettes torréfiées.",
+          "price": 5.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-viennoiseries-cinnamon-roll",
+          "name": "Cinnamon roll",
+          "description": "Pâte à brioche, garniture cannelle, glaçage croustillant.",
+          "price": 5.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-viennoiseries-madeleine",
+          "name": "Madeleine",
+          "description": "Madeleine au miel et vanille, glaçage fondant.",
+          "price": 2,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-viennoiseries-marbre",
+          "name": "Marbré",
+          "description": "Marbré vanille et chocolat, glaçage chocolat croustillant.",
+          "price": 2.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "neja-59800-viennoiseries-pain-suisse",
+          "name": "Pain suisse",
+          "description": "Pâte à croissant, crème pâtissière à la vanille de Madagascar, pépites de chocolat noir.",
+          "price": 5.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",

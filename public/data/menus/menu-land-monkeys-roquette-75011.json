@@ -3,31 +3,6 @@
   "restaurantId": "land-monkeys-roquette-75011",
   "categories": [
     {
-      "category": "Prix réduit(s)",
-      "dishes": [
-        {
-          "id": "land-monkeys-sandwich-fermier",
-          "name": "Sandwich Fermier",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
       "category": "Sandwichs",
       "dishes": [
         {
@@ -96,26 +71,6 @@
           }
         },
         {
-          "id": "land-monkeys-banana-bread",
-          "name": "Banana bread",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "may_contain",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "land-monkeys-brownie",
           "name": "Brownie",
           "allergens": {
@@ -138,6 +93,26 @@
         {
           "id": "land-monkeys-tarte-poire-choco",
           "name": "Tarte poire choco",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "may_contain",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "land-monkeys-banana-bread",
+          "name": "Banana bread",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -245,26 +220,6 @@
     {
       "category": "Viennoiseries & brioches",
       "dishes": [
-        {
-          "id": "land-monkeys-croissant",
-          "name": "Croissant",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "may_contain",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "land-monkeys-pain-au-chocolat",
           "name": "Pain au chocolat",
@@ -436,6 +391,26 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "land-monkeys-croissant",
+          "name": "Croissant",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "may_contain",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",

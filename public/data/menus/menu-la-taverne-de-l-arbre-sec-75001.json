@@ -6,9 +6,9 @@
       "category": "Entrées",
       "dishes": [
         {
-          "id": "zenchef-1137907-oeuf-mimosa",
-          "name": "Oeuf mimosa",
-          "price": 6,
+          "id": "zenchef-1137907-oeufs-mimosa-amandes-grillees",
+          "name": "Œufs mimosa, amandes grillées",
+          "price": 7,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -27,9 +27,9 @@
           }
         },
         {
-          "id": "zenchef-1137906-pimientos-de-padron-mayonnaise-epicee",
-          "name": "Pimientos de Padron, mayonnaise épicée",
-          "price": 9,
+          "id": "zenchef-1137906-pimientos-de-padron",
+          "name": "Pimientos de Padrón",
+          "price": 11,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -45,12 +45,13 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Mayonnaise fumée"
         },
         {
-          "id": "zenchef-1137908-soupe-a-l-oignon",
-          "name": "Soupe a l'oignon",
-          "price": 12,
+          "id": "zenchef-1137908-soupe-a-l-oignon-gratinee",
+          "name": "Soupe à l'oignon gratinée",
+          "price": 11,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -71,7 +72,7 @@
         {
           "id": "zenchef-1137909-croquettes-du-moment",
           "name": "Croquettes du moment",
-          "price": 8,
+          "price": 9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -90,29 +91,8 @@
           }
         },
         {
-          "id": "zenchef-1137910-camembert-roti-au-miel-et-croutons",
-          "name": "Camembert rôti au miel et croutons",
-          "price": 12,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1137927-crousti-de-gambas-x-4",
-          "name": "Crousti de gambas x 4",
+          "id": "zenchef-1137927-croustis-de-gambas-x4",
+          "name": "Croustis de gambas x4",
           "price": 14,
           "allergens": {
             "gluten": "not_declared",
@@ -129,11 +109,12 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Sauce thaï"
         },
         {
           "id": "zenchef-1137911-tataki-de-boeuf",
-          "name": "Tataki de boeuf",
+          "name": "Tataki de bœuf",
           "price": 14,
           "allergens": {
             "gluten": "not_declared",
@@ -151,11 +132,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "crème d'avocat, sauce ssamjung"
+          "description": "Crème d'avocat, sauce ssamjung, oignons frits, huile fumée"
         },
         {
           "id": "zenchef-1137913-frites-ou-salade",
-          "name": "Frites ou Salade",
+          "name": "Frites ou salade",
           "price": 6,
           "allergens": {
             "gluten": "not_declared",
@@ -173,6 +154,28 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "zenchef-1520064-tataki-de-thon",
+          "name": "Tataki de thon",
+          "price": 13,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Crème d'avocat, gingembre, sésame"
         }
       ]
     },
@@ -180,8 +183,8 @@
       "category": "Plats",
       "dishes": [
         {
-          "id": "zenchef-1137931-potimarron-rotis",
-          "name": "Potimarron rôtis",
+          "id": "zenchef-1137929-salade-caesar",
+          "name": "Salade Caesar",
           "price": 18,
           "allergens": {
             "gluten": "not_declared",
@@ -199,12 +202,12 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "mousseline de châtaigne, pesto d' herbe, salade trévise"
+          "description": "Poulet croustillant, sucrine, parmesan, œufs durs, anchois, sauce césar"
         },
         {
-          "id": "zenchef-1137929-caesar",
-          "name": "Caesar",
-          "price": 18,
+          "id": "zenchef-1245447-salade-biquette",
+          "name": "Salade Biquette",
+          "price": 19,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -221,32 +224,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Poulet croustillant, sucrine, parmesan, œuf dur, anchois, sauce césar"
-        },
-        {
-          "id": "zenchef-1245448-fish-and-chips",
-          "name": "Fish and chips",
-          "price": 22,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
+          "description": "Pomme, miel, croustillant de chèvre, pignons de pin, croûtons, mesclun, tomates cerises, lard fumé"
         },
         {
           "id": "zenchef-1137914-tartare-de-boeuf",
-          "name": "Tartare de boeuf",
+          "name": "Tartare de bœuf",
           "price": 21,
           "allergens": {
             "gluten": "not_declared",
@@ -264,11 +246,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "frites et salade"
+          "description": "Frites et salade"
         },
         {
-          "id": "zenchef-1137916-burger-de-la-taverne",
-          "name": "Burger de la Taverne",
+          "id": "zenchef-1137916-burger-de-la-taverne-boeuf-vbf-150-g-ou-poulet",
+          "name": "Burger de la Taverne, bœuf VBF 150 g ou poulet",
           "price": 20,
           "allergens": {
             "gluten": "present",
@@ -286,7 +268,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Boeuf VBF 150gr, St nectaire, tomate, sucrine, oignons confits, oignons frit, lard fumée, sauce mayonnaise/moutarde à l’ancienne"
+          "description": "Saint-Nectaire, tomate, sucrine, oignons confits, oignons frits, lard fumé, sauce mayonnaise, frites et salade"
         },
         {
           "id": "zenchef-1137915-piece-du-boucher-selon-arrivage",
@@ -307,11 +289,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "sauce poivre, frites, salade"
+          "description": "Frites et salade, sauce poivre"
         },
         {
-          "id": "zenchef-1137917-supreme-de-poulet",
-          "name": "Suprême de poulet",
+          "id": "zenchef-1137917-supreme-de-poulet-jaune",
+          "name": "Suprême de poulet jaune",
           "price": 21,
           "allergens": {
             "gluten": "not_declared",
@@ -329,17 +311,17 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Ecrasé de pomme de terre aux herbes"
+          "description": "Écrasé de pomme de terre aux herbes, jus maison"
         },
         {
-          "id": "zenchef-1137930-poulpe-grille",
-          "name": "Poulpe grillé",
-          "price": 29,
+          "id": "zenchef-1520065-patate-douce-rotie",
+          "name": "Patate douce rôtie",
+          "price": 18,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
-            "poisson": "present",
+            "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
@@ -349,9 +331,31 @@
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
-            "mollusques": "present"
+            "mollusques": "not_declared"
           },
-          "description": "crème de maïs, grenade, coriandre, poivrons marinés"
+          "description": "Yaourt au curry, gingembre, salade de pousses d'épinard, amandes grillées, pickles d'oignons rouges"
+        },
+        {
+          "id": "zenchef-1520066-mi-cuit-de-saumon",
+          "name": "Mi-cuit de saumon",
+          "price": 24,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Mousseline de potimarron, carotte vitelotte, crème d'ail"
         }
       ]
     },
@@ -360,7 +364,7 @@
       "dishes": [
         {
           "id": "zenchef-1137933-tiramisu-speculoos",
-          "name": "Tiramisu speculoos",
+          "name": "Tiramisu spéculoos",
           "price": 10,
           "allergens": {
             "gluten": "not_declared",
@@ -380,8 +384,8 @@
           }
         },
         {
-          "id": "zenchef-1137923-brioche-facon-pain-perdu-glace-vanille",
-          "name": "Brioche façon pain perdu, glace vanille",
+          "id": "zenchef-1137923-brioche-facon-pain-perdu",
+          "name": "Brioche façon pain perdu",
           "price": 11,
           "allergens": {
             "gluten": "present",
@@ -398,11 +402,12 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Boule de glace vanille, caramel beurre salé"
         },
         {
-          "id": "zenchef-1137921-ananas-roti",
-          "name": "Ananas rôti",
+          "id": "zenchef-1137921-ananas-roti-maison",
+          "name": "Ananas rôti maison",
           "price": 7,
           "allergens": {
             "gluten": "not_declared",
@@ -420,11 +425,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Caramel beurre salé"
+          "description": "Caramel beurre salé, crème sucrée"
         },
         {
           "id": "zenchef-1137922-creme-brulee-vanille",
-          "name": "Crème brulée, vanille",
+          "name": "Crème brûlée vanille",
           "price": 9,
           "allergens": {
             "gluten": "not_declared",
@@ -444,29 +449,8 @@
           }
         },
         {
-          "id": "zenchef-1137920-mousse-au-chocolat",
-          "name": "Mousse au chocolat",
-          "price": 9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1137932-cafe-gourmand",
-          "name": "Café Gourmand",
+          "id": "zenchef-1137932-cafe-gourmand-1-en-formule",
+          "name": "Café gourmand",
           "price": 10,
           "allergens": {
             "gluten": "not_declared",
@@ -484,7 +468,119 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "(Menu supp 1€)"
+          "description": "On vous laisse la surprise ?"
+        },
+        {
+          "id": "zenchef-1520067-moelleux-au-chocolat",
+          "name": "Moelleux au chocolat",
+          "price": 10,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Crème anglaise, glace vanille"
+        }
+      ]
+    },
+    {
+      "category": "Nos planches",
+      "dishes": [
+        {
+          "id": "zenchef-1520068-planche-de-charcuterie",
+          "name": "Planche de charcuterie",
+          "price": 23,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1520070-planche-de-fromage",
+          "name": "Planche de fromage",
+          "price": 22,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1520071-planche-mixte",
+          "name": "Planche mixte",
+          "price": 29,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1520072-planche-de-tapas",
+          "name": "Planche de tapas",
+          "price": 38,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Croquettes du moment, pimientos, croustillants de poulet, croustillants de gambas"
         }
       ]
     }

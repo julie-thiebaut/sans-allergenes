@@ -192,27 +192,6 @@
           "description": "Du pain toasté croustillant, du jambon tendre et de la raclette fondante. Chaque bouchée chaude est un moment réconfortant et généreux."
         },
         {
-          "id": "briochedoree-toaste-poulet-cheddar-spicy",
-          "name": "Toasté poulet cheddar spicy",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Du pain toasté surmonté de mozzarella gratinée, du poulet croustillant enrobé de corn flakes, une sauce légèrement épicée et des jeunes pousses d’épinards pour la fraîcheur. Un toasté chaud, réconfortant et savoureux."
-        },
-        {
           "id": "briochedoree-toaste-smoky-bacon",
           "name": "Toasté smoky bacon",
           "allergens": {
@@ -274,6 +253,27 @@
             "mollusques": "not_declared"
           },
           "description": "Une tortilla généreusement garnie de falafels dorés, de caviar d'aubergines et d'une sauce pitta onctueuse."
+        },
+        {
+          "id": "briochedoree-wrap-saumon-avocat",
+          "name": "Wrap saumon avocat",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une tortilla enroulée autour de saumon fumé et d'avocat crémeux, relevée d'un trait de sauce soja. Le concombre et la roquette apportent du croquant et une belle légèreté à l'ensemble."
         },
         {
           "id": "briochedoree-wrap-vietnamien",
@@ -463,8 +463,8 @@
           }
         },
         {
-          "id": "briochedoree-bretzel",
-          "name": "Bretzel",
+          "id": "briochedoree-bretzel-fromage",
+          "name": "Bretzel fromage",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -483,8 +483,8 @@
           }
         },
         {
-          "id": "briochedoree-bretzel-fromage",
-          "name": "Bretzel fromage",
+          "id": "briochedoree-bretzel",
+          "name": "Bretzel",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1026,6 +1026,26 @@
           }
         },
         {
+          "id": "briochedoree-tarte-poire-chocolat",
+          "name": "Tarte poire-chocolat",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "briochedoree-tartelette-chocolat-banane",
           "name": "Tartelette chocolat-banane",
           "allergens": {
@@ -1035,6 +1055,26 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-tarte-aux-pommes",
+          "name": "Tarte aux pommes",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -1095,6 +1135,46 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-crepe-nature",
+          "name": "Crêpe nature",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "briochedoree-crepe-nutella",
+          "name": "Crêpe Nutella®",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "present",
             "celeri": "not_declared",

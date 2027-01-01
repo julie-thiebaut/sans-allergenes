@@ -487,6 +487,27 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "dunkin-oreo-cloud-latte-lait-demi-ecreme",
+          "name": "OREO CLOUD LATTE (lait demi-écrémé)",
+          "description": "Latte glacé à base d’espresso, de sirop saveur cookie et recouvert Cold Foam et de brisures d’Oreo®",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -903,27 +924,6 @@
       "category": "Donuts à l'unité",
       "dishes": [
         {
-          "id": "dunkin-bueno-magic",
-          "name": "BUENO MAGIC",
-          "description": "Donut garni d’une crème saveur noisettes et recouvert d’un glaçage saveur chocolat blanc et chocolat au lait",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "may_contain",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "dunkin-nutella-swirl",
           "name": "NUTELLA SWIRL",
           "description": "Donut garni de nutella, recouvert d’un glaçage au nutella et d’un tourbillon saveur chocolat blanc",
@@ -1008,9 +1008,9 @@
           }
         },
         {
-          "id": "dunkin-raspberry-jam",
-          "name": "RASPBERRY JAM",
-          "description": "Donut garni d’une préparation saveur framboise et saupoudré de sucre glace",
+          "id": "dunkin-choco-cronut",
+          "name": "CHOCO CRONUT",
+          "description": "Cronut recouvert d’un glaçage saveur chocolat et de biscuits crunchy saveur fruits rouges",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1018,8 +1018,29 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "present",
-            "lait": "may_contain",
+            "lait": "present",
             "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "dunkin-bueno-magic",
+          "name": "BUENO MAGIC",
+          "description": "Donut garni d’une crème saveur noisettes et recouvert d’un glaçage saveur chocolat blanc et chocolat au lait",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "may_contain",
             "sesame": "not_declared",
@@ -1045,157 +1066,6 @@
             "moutarde": "may_contain",
             "sesame": "not_declared",
             "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
-      "category": "Sandwichs",
-      "dishes": [
-        {
-          "id": "dunkin-tuna-melt",
-          "name": "TUNA MELT",
-          "description": "Pain au fromage gratiné garni de thon, mayonnaise, moutarde et de tranches de cheddar",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "may_contain",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-l-oriental",
-          "name": "L'ORIENTAL",
-          "description": "Bagel à la dinde grillée, cheddar, tomates confites, roquette et sauce algérienne",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "may_contain",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-croissant-dinde-fromage",
-          "name": "CROISSANT DINDE FROMAGE",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-l-italiano",
-          "name": "L’ITALIANO",
-          "description": "Bagel Sésame, Pastrami, Mayonnaise,Cornichons et Roquette.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "may_contain",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-le-frenchy",
-          "name": "LE FRENCHY",
-          "description": "Pain feuilleté garni de camembert, chutney d’oignons, roquette, éclats de noix et miel",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-le-western",
-          "name": "LE WESTERN",
-          "description": "Ciabatta garni de gouda, bacon de volaille, gouda,tomates confites, poivrons rôtis et roquette.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "may_contain",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-le-nordique",
-          "name": "LE NORDIQUE",
-          "description": "Bagel au saumon fumé, fromage frais, tomates confites et roquette",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "may_contain",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "present",
-            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -1240,26 +1110,6 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-croissant",
-          "name": "CROISSANT",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1380,6 +1230,26 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "dunkin-croissant",
+          "name": "CROISSANT",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1566,6 +1436,116 @@
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Sandwichs",
+      "dishes": [
+        {
+          "id": "dunkin-tuna-melt",
+          "name": "TUNA MELT",
+          "description": "Pain au fromage gratiné garni de thon, mayonnaise, moutarde et de tranches de cheddar",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "dunkin-l-oriental",
+          "name": "L'ORIENTAL",
+          "description": "Bagel à la dinde grillée, cheddar, tomates confites, roquette et sauce algérienne",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "dunkin-l-italiano",
+          "name": "L’ITALIANO",
+          "description": "Bagel Sésame, Pastrami, Mayonnaise,Cornichons et Roquette.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "dunkin-le-frenchy",
+          "name": "LE FRENCHY",
+          "description": "Pain feuilleté garni de camembert, chutney d’oignons, roquette, éclats de noix et miel",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "dunkin-le-western",
+          "name": "LE WESTERN",
+          "description": "Ciabatta garni de gouda, bacon de volaille, gouda,tomates confites, poivrons rôtis et roquette.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }

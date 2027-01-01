@@ -3,77 +3,6 @@
   "restaurantId": "wild-the-moon-demours",
   "categories": [
     {
-      "category": "Prix réduit(s)",
-      "dishes": [
-        {
-          "id": "wild-avocado-toast-pain-avec-gluten",
-          "name": "Avocado Toast (pain avec gluten)",
-          "description": "Pain aux graines, avocat, roquette, pickles, graines de chanvre et courge, sauce cajou",
-          "price": 8.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-avocado-toast-pain-sans-gluten",
-          "name": "Avocado Toast (pain sans gluten)",
-          "description": "Pain aux graines, avocat, roquette, pickles, graines de chanvre et courge, sauce cajou",
-          "price": 8.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-jack-s-bowl",
-          "name": "Jack’s Bowl",
-          "description": "Riz de konjac, beans n’tomatoes, coriandre, vegan meat, cacahuètes",
-          "price": 14.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "present",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        }
-      ]
-    },
-    {
       "category": "Salades & Savory",
       "dishes": [
         {
@@ -115,28 +44,6 @@
             "celeri": "present",
             "moutarde": "present",
             "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-lentil-bowl",
-          "name": "Lentil Bowl",
-          "description": "Lentille verte au balsamique, potimarron, carotte, oignon et sauce aux câpres, crème au paprika fumé, épinard et cranberry",
-          "price": 9.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "unknown"
@@ -405,50 +312,6 @@
       "category": "Smoothies",
       "dishes": [
         {
-          "id": "wild-drive-me-mango-lait-d-amande",
-          "name": "Drive Me Mango (lait d'amande)",
-          "description": "Mangue, graines de chia, citron vert, cardamome, datte, lait d’amande",
-          "price": 11.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
-          "id": "wild-drive-me-mango-lait-d-avoine",
-          "name": "Drive Me Mango (lait d'avoine)",
-          "description": "Mangue, graines de chia, citron vert, cardamome, datte, lait d’amande. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
-          "price": 11.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "unknown",
-            "oeufs": "unknown",
-            "poisson": "unknown",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "unknown"
-          }
-        },
-        {
           "id": "wild-dr-green-lait-d-amande",
           "name": "Dr Green (lait d'amande)",
           "description": "Menthe, kale, banane, herbe de blé, spiruline, chlorelle, lait d’amande",
@@ -535,17 +398,12 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
-        }
-      ]
-    },
-    {
-      "category": "Jus Cold-Pressed",
-      "dishes": [
+        },
         {
-          "id": "wild-keep-it-clean",
-          "name": "Keep it Clean",
-          "description": "Céleri, concombre, gingembre, citron, persil",
-          "price": 8.2,
+          "id": "wild-drive-me-mango-lait-d-amande",
+          "name": "Drive Me Mango (lait d'amande)",
+          "description": "Mangue, graines de chia, citron vert, cardamome, datte, lait d’amande",
+          "price": 11.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",
@@ -554,8 +412,8 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "unknown",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
@@ -564,10 +422,10 @@
           }
         },
         {
-          "id": "wild-better-than-botox",
-          "name": "Better than Botox",
-          "description": "Pomme, concombre, betterave, grenade, aloe vera. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
-          "price": 7.9,
+          "id": "wild-drive-me-mango-lait-d-avoine",
+          "name": "Drive Me Mango (lait d'avoine)",
+          "description": "Mangue, graines de chia, citron vert, cardamome, datte, lait d’amande. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 11.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",
@@ -584,7 +442,12 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
-        },
+        }
+      ]
+    },
+    {
+      "category": "Jus Cold-Pressed",
+      "dishes": [
         {
           "id": "wild-tummy-buddy",
           "name": "Tummy Buddy",
@@ -613,6 +476,28 @@
       "category": "Mylks",
       "dishes": [
         {
+          "id": "wild-hollyweed",
+          "name": "Hollyweed",
+          "description": "Ashwagandha, lait de cajou, fleur d’oranger, vanille",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
           "id": "wild-collagen-matcha-mylk",
           "name": "Collagen Matcha Mylk",
           "description": "Lait d’amande, matcha, collagène vegan, spiruline",
@@ -637,12 +522,12 @@
       ]
     },
     {
-      "category": "Eaux & Boissons",
+      "category": "Superhero Shots",
       "dishes": [
         {
-          "id": "wild-eau-petillante",
-          "name": "Eau Pétillante",
-          "description": "Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "id": "wild-gut-shot",
+          "name": "Gut Shot",
+          "description": "Vinaigre de cidre, citron, gingembre, eau filtrée. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 4.9,
           "allergens": {
             "gluten": "not_declared",
@@ -660,12 +545,17 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
-        },
+        }
+      ]
+    },
+    {
+      "category": "Eaux & Boissons",
+      "dishes": [
         {
-          "id": "wild-black-lemonade",
-          "name": "Black lemonade",
-          "description": "Charbon actif, vinaigre de cidre, érable, eau filtrée. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
-          "price": 6.5,
+          "id": "wild-eau-petillante",
+          "name": "Eau Pétillante",
+          "description": "Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 4.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "unknown",

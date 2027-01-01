@@ -6,6 +6,27 @@
       "category": "Sandwichs",
       "dishes": [
         {
+          "id": "la-mie-caline-sandwich-complet-thon",
+          "name": "Sandwich complet thon",
+          "description": "Une déjeunette croustillante garnie de thon, de rondelles de tomates, d’oeuf et de belles feuilles de salade, le tout sur un lit de sauce mayonnaise.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "la-mie-caline-sandwich-p-tit-creux-camembert-roquette",
           "name": "Sandwich p’tit creux camembert roquette",
           "description": "Un p’tit sandwich au camembert pour les p’tit creux (ou les grosses dalles si vous le prenez en complément d’une salade !)",
@@ -27,71 +48,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-extra-complet-poulet",
-          "name": "Sandwich extra complet poulet",
-          "description": "Une déjeunette croustillante garnie d’émincés de poulet, de fines tranches d’emmental, de rondelles de tomates, d’oeuf et de salade, le tout sur un lit de sauce mayonnaise.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-sandwich-extra-complet-thon",
-          "name": "Sandwich extra complet thon",
-          "description": "Une déjeunette croustillante garnie de thon, de rondelles de tomates, d’oeuf et de belles feuilles de salade, le tout sur un lit de sauce mayonnaise.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-sandwich-malin-ciabatta-poulet-curry",
-          "name": "Sandwich malin ciabatta poulet curry",
-          "description": "Ce pain ciabatta est agrémenté d’une délicieuse sauce curry et d’émincés de poulet, un air d’Orient dans votre sandwich ! A déguster chaud ou froid !",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-sandwich-extra-complet-jambon",
-          "name": "Sandwich extra complet jambon",
+          "id": "la-mie-caline-sandwich-complet-jambon",
+          "name": "Sandwich complet jambon",
           "description": "Une déjeunette croustillante garnie de jambon cuit supérieur, de fines tranches d’emmental, de rondelles de tomates, d’oeuf et de la salade, le tout sur un lit de sauce mayonnaise.",
           "allergens": {
             "gluten": "present",
@@ -111,8 +69,50 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-malin-poulet-moutarde",
-          "name": "Sandwich malin poulet moutarde",
+          "id": "la-mie-caline-sandwich-complet-poulet",
+          "name": "Sandwich complet poulet",
+          "description": "Une déjeunette croustillante garnie d’émincés de poulet, de fines tranches d’emmental, de rondelles de tomates, d’oeuf et de salade, le tout sur un lit de sauce mayonnaise.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-sandwich-ciabatta-poulet-curry",
+          "name": "Sandwich ciabatta poulet curry",
+          "description": "Ce pain ciabatta est agrémenté d’une délicieuse sauce curry et d’émincés de poulet, un air d’Orient dans votre sandwich ! A déguster chaud ou froid !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-sandwich-poulet-moutarde",
+          "name": "Sandwich poulet moutarde",
           "description": "Délicieuse déjeunette baguette garnie d’émincés de poulet et de sauce moutarde à l’ancienne et de salade.",
           "allergens": {
             "gluten": "present",
@@ -132,8 +132,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-malin-ciabatta-jambon-fromage",
-          "name": "Sandwich malin ciabatta jambon fromage",
+          "id": "la-mie-caline-sandwich-ciabatta-jambon-fromage",
+          "name": "Sandwich ciabatta jambon fromage",
           "description": "Ce pain ciabatta est légèrement beurré avec du beurre léger et généreusement garni de jambon cuit supérieur et d’emmental. A déguster chaud ou froid !",
           "allergens": {
             "gluten": "present",
@@ -153,8 +153,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-malin-jambon-emmental",
-          "name": "Sandwich malin jambon emmental",
+          "id": "la-mie-caline-sandwich-jambon-emmental",
+          "name": "Sandwich jambon emmental",
           "description": "Une déjeunette baguette blanche très croustillante garnie de jambon blanc supérieur et d’emmental et d’une fine couche de beurre léger.",
           "allergens": {
             "gluten": "present",
@@ -174,8 +174,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-malin-jambon",
-          "name": "Sandwich malin jambon",
+          "id": "la-mie-caline-sandwich-jambon",
+          "name": "Sandwich jambon",
           "description": "Une déjeunette baguette blanche très croustillante et légèrement tartinée de beurre léger accompagnée d’une belle tranche de jambon cuit supérieur.",
           "allergens": {
             "gluten": "present",
@@ -195,8 +195,71 @@
           }
         },
         {
-          "id": "la-mie-caline-club-sandwich-saumon",
-          "name": "Club sandwich saumon",
+          "id": "la-mie-caline-sandwich-wrap-poulet-caesar",
+          "name": "Sandwich wrap poulet caesar",
+          "description": "Tous les codes de la salade Caesar dans un format nomade pour une pause déjeuner gourmande. Galette de blé, sauce Caesar, tenders de poulet, tomate cerise, pecorino romano AOP, pointe de verdure.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-sandwich-wrap-tomate-mozzarella",
+          "name": "Sandwich wrap tomate mozzarella",
+          "description": "Une recette végétarienne fraîche et gourmande qui met en valeur l’accord intemporel tomate, mozzarella et pesto dans un format pratique à emporter. Galette de blé, fromage frais St Môret® et pesto, tomate, mozzarella, pointe de verdure.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-salade-little-italy",
+          "name": "Salade little italy",
+          "description": "Toute la gourmandise de l’Italie dans une salade mêlant textures croquantes, fromage de caractère et pinsa. Salade composée, mâche, lentilles cuisinées, noix de pécan, gorgonzola, bouchées de pain pinsa, oignon rouge.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-sandwich-club-saumon",
+          "name": "Sandwich club saumon",
           "description": "La base pour un déjeuner frais, pratique et savoureux ! Pain nordique, fromage frais St Môret®, saumon fumé, pointe de verdure.",
           "allergens": {
             "gluten": "present",
@@ -211,6 +274,27 @@
             "moutarde": "not_declared",
             "sesame": "present",
             "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-happy-hot-dog",
+          "name": "Happy hot dog",
+          "description": "Une véritable icône de la street food new-yorkaise revisitée façon La Mie Câline. Une recette gourmande avec un pain moelleux, une sauce moutarde au miel, une knax végétale* HappyVore®, de l’oignon frit, de la mozzarella pour le fondant et une sauce ketchup pickles Heinz®. * Saucisse végétale",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -237,8 +321,8 @@
           }
         },
         {
-          "id": "la-mie-caline-ptit-moelleux-pastrami-cheddar",
-          "name": "Ptit moelleux pastrami cheddar",
+          "id": "la-mie-caline-sandwich-ptit-moelleux-pastrami-cheddar",
+          "name": "Sandwich ptit moelleux pastrami cheddar",
           "description": "Toute la gourmandise du Moelleux Pastrami Cheddar dans un format plus compact, adapté au brunch, aux pauses et aux p’tits creux tout au long de la journée ! P’tit pain de mie, sauce moutarde au miel, pastrami, oignon rouge, cheddar, pointe de verdure.",
           "allergens": {
             "gluten": "present",
@@ -258,29 +342,8 @@
           }
         },
         {
-          "id": "la-mie-caline-extra-sandwich-mme-loik-jambon",
-          "name": "Extra sandwich mme loik jambon",
-          "description": "Un sandwich simple, bon et frais, idéal pour les beaux jours ! Une déjeunette Maïs, du fromage fouetté Mme Loïk échalotte et ciboulette, du jambon blanc, quelques lamelles de concombre et un peu de mâche pour la touche fraîcheur.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-club-sandwich-jambon-camembert",
-          "name": "Club sandwich jambon camembert",
+          "id": "la-mie-caline-sandwich-club-jambon-camembert",
+          "name": "Sandwich club jambon camembert",
           "description": "Notre délicieux pain Gaulois en base de notre sandwich Club made in La Mie Câline ! Un pain à la croûte bien craquante et une mie aérée au moelleux incomparable garni de généreuses lamelles de camambert, de jambon blanc et d’une pointe de beurre et de salade pour la touche fraîcheur. Ce sandwich est à déguster aussi bien chaud que froid !",
           "allergens": {
             "gluten": "present",
@@ -321,8 +384,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-extra-serrano-tomme-de-brebis",
-          "name": "Sandwich extra serrano tomme de brebis",
+          "id": "la-mie-caline-sandwich-serrano-tomme-de-brebis",
+          "name": "Sandwich serrano tomme de brebis",
           "description": "Une déjeunette aux graines de pavot associée à du serrano et à de la tomme de brebis : une valeur sûre !",
           "allergens": {
             "gluten": "present",
@@ -342,8 +405,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-extra-tomate-mozza",
-          "name": "Sandwich extra tomate mozza",
+          "id": "la-mie-caline-sandwich-tomate-mozza",
+          "name": "Sandwich tomate mozza",
           "description": "Déjeunette baguette et graines de pavot, mozzarella, tomates, pesto",
           "allergens": {
             "gluten": "present",
@@ -405,8 +468,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-extra-moelleux-poulet-curry-poivrons",
-          "name": "Sandwich extra moelleux poulet curry poivrons",
+          "id": "la-mie-caline-sandwich-moelleux-poulet-curry-poivrons",
+          "name": "Sandwich moelleux poulet curry poivrons",
           "description": "Une déjeunette pain de mie moelleuse, de la batavia, des émincés de poulet, de la sauce curry et des lanières de poivrons !",
           "allergens": {
             "gluten": "present",
@@ -426,8 +489,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-malin-thon",
-          "name": "Sandwich malin thon",
+          "id": "la-mie-caline-sandwich-thon",
+          "name": "Sandwich thon",
           "description": "Déjeunette baguette, sauce mayonnaise allégée, thon, salade.",
           "allergens": {
             "gluten": "present",
@@ -447,8 +510,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-malin-jambon-sec",
-          "name": "Sandwich malin jambon sec",
+          "id": "la-mie-caline-sandwich-jambon-sec",
+          "name": "Sandwich jambon sec",
           "description": "Un sandwich simple et efficace : pain, beurre, jambon sec, that’s it !",
           "allergens": {
             "gluten": "present",
@@ -468,8 +531,8 @@
           }
         },
         {
-          "id": "la-mie-caline-sandwich-malin-rosette",
-          "name": "Sandwich malin rosette",
+          "id": "la-mie-caline-sandwich-rosette",
+          "name": "Sandwich rosette",
           "description": "Déjeunette baguette, beurre léger, rosette, cornichons",
           "allergens": {
             "gluten": "present",
@@ -494,8 +557,8 @@
       "category": "Salades",
       "dishes": [
         {
-          "id": "la-mie-caline-salad-chic-ave-cesar",
-          "name": "Salad’ chic ave cesar",
+          "id": "la-mie-caline-salade-ave-cesar",
+          "name": "Salade ave cesar",
           "description": "La classique salade césar composée de poulet, œuf et huile d’olive. Quand l’appétit va, tout va !",
           "allergens": {
             "gluten": "present",
@@ -515,8 +578,8 @@
           }
         },
         {
-          "id": "la-mie-caline-salad-chic-poke-te-vas",
-          "name": "Salad’ chic poke te vas",
+          "id": "la-mie-caline-salade-poke-te-vas",
+          "name": "Salade poke te vas",
           "description": "Une salade inspirée du poke bowl Hawaïen qui ne mangue pas de pep’s",
           "allergens": {
             "gluten": "not_declared",
@@ -541,27 +604,6 @@
       "category": "Plats chauds",
       "dishes": [
         {
-          "id": "la-mie-caline-croque-poulet",
-          "name": "Croque poulet",
-          "description": "Du pain de mie généreusement garni d’émincés de poulet, de béchamel, d’oignons et de deux fromages fondant en bouche (emmental et mozzarella).",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "la-mie-caline-croque-chevre",
           "name": "Croque chevre",
           "description": "Du pain de mie, une béchamel au chèvre frais, un mélange emmental, mozzarella, basilic et une tranche de tomate pour une pause déjeuner tout en douceur.",
@@ -583,9 +625,9 @@
           }
         },
         {
-          "id": "la-mie-caline-pizza-aux-fromages",
-          "name": "Pizza aux fromages",
-          "description": "Pizza individuelle généreusement garnie de 4 fromages : chèvre, mozzarella, cheddar, emmental.",
+          "id": "la-mie-caline-croque-poulet",
+          "name": "Croque poulet",
+          "description": "Du pain de mie généreusement garni d’émincés de poulet, de béchamel, d’oignons et de deux fromages fondant en bouche (emmental et mozzarella).",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -625,13 +667,118 @@
           }
         },
         {
-          "id": "la-mie-caline-quiche-saumon-poireaux-nv",
-          "name": "Quiche saumon poireaux nv",
-          "description": "le contraste irrésistible entre la pâte feuilletée et l’appareil onctueux : œufs, crème, mozzarella fondante. Le tout agrémenté de morceaux de saumon et de poireaux.",
+          "id": "la-mie-caline-pizza-aux-fromages",
+          "name": "Pizza aux fromages",
+          "description": "Pizza individuelle généreusement garnie de 4 fromages : chèvre, mozzarella, cheddar, emmental.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-sandwich-croissant-little-italy",
+          "name": "Sandwich croissant little italy",
+          "description": "Une création savoureuse et élégante qui marie le croustillant d’un croissant aux graines à la subtilité de la truffe. Croissant aux graines, mayonnaise à la truffe, jambon blanc, provolone, pointe de verdure.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-pinsa-jambon-fromage",
+          "name": "Pinsa jambon fromage",
+          "description": "En plein dans la tendance, cette pinsa moelleuse servie chaude est le réconfort qu’il vous faut cet hiver. Pain Pinsa, sauce tomate, mozzarella, jambon blanc, tomate cerise, mélange herbes & épices.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-pinsa-poulet-epices-chimichurri",
+          "name": "Pinsa poulet epices chimichurri",
+          "description": "En plein dans la tendance, cette pinsa moelleuse servie chaude est le réconfort qu’il vous faut cet hiver. Pain Pinsa, fromage frais St Môret® et épices chimichurri, oignon rouge, émincé de poulet, mozzarella, poivron.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-pinsa-fromages-italiens",
+          "name": "Pinsa fromages italiens",
+          "description": "En plein dans la tendance, cette pinsa moelleuse servie chaude est le réconfort qu’il vous faut cet hiver. Pain Pinsa, fromage frais St Môret®, mozzarella, gorgonzola, pecorino romano AOP, huile d’olive.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-pizza-saumon",
+          "name": "Pizza saumon",
+          "description": "Une pizza raffinée aux saveurs marines. Pâte à pizza, sauce blanche à l’aneth, allumette de saumon fumé, mozzarella, ciboulette.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
             "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -646,8 +793,8 @@
           }
         },
         {
-          "id": "la-mie-caline-quiche-lorraine-nv",
-          "name": "Quiche lorraine nv",
+          "id": "la-mie-caline-quiche-lorraine",
+          "name": "Quiche lorraine",
           "description": "Une recette à la fois classique et authentique avec un contraste irrésistible entre la pâte feuilletée et un appareil onctueux : oeufs, crème, emmental, lardons.",
           "allergens": {
             "gluten": "present",
@@ -667,8 +814,29 @@
           }
         },
         {
-          "id": "la-mie-caline-calini-extra-steak-house",
-          "name": "Calini extra steak house",
+          "id": "la-mie-caline-quiche-saumon-poireaux",
+          "name": "Quiche saumon poireaux",
+          "description": "le contraste irrésistible entre la pâte feuilletée et l’appareil onctueux : œufs, crème, mozzarella fondante. Le tout agrémenté de morceaux de saumon et de poireaux.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-calini-steak-house",
+          "name": "Calini steak house",
           "description": "Le Câlini Steak House, c’est le goût du feu sans les flammes ! Un pain moelleux façon ciabatta, une sauce digne d’un western, du bœuf et du cheddar.",
           "allergens": {
             "gluten": "present",
@@ -688,8 +856,8 @@
           }
         },
         {
-          "id": "la-mie-caline-calini-extra-fromager",
-          "name": "Calini extra fromager",
+          "id": "la-mie-caline-calini-fromager",
+          "name": "Calini fromager",
           "description": "Ce qu’il te faut, c’est du fromage, du fondant et du coulant. 3 éléments présents dans ce Câlini Fromager avec son mélange généreux de Mozzarella, cheddar et bleu !",
           "allergens": {
             "gluten": "present",
@@ -777,27 +945,6 @@
           }
         },
         {
-          "id": "la-mie-caline-pain-bles-anciens",
-          "name": "Pain bles anciens",
-          "description": "Un pain élaboré avec des farines de blé, de seigle, de blé Khorasan, de sarrasin et d’épeautre, ainsi que du malt d’orge. Des variétés anciennes conférant un goût plus prononcé à ce pain de caractère ! Avec sa croute épaisse, sa mie grasse et alvéolée, il affiche par ailleurs une excellente conservation.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "la-mie-caline-la-mie-caline-graines",
           "name": "La mie caline graines",
           "description": "Notre incontournable baguette La Mie Câline déclinée en version aux graines : lin brun, soja tournesol, sarrasin, sésame… Avec des farines d’orge malté et de blé CRC. Une explosion de saveur !",
@@ -819,8 +966,29 @@
           }
         },
         {
-          "id": "la-mie-caline-pain-moelleux",
-          "name": "Pain moelleux",
+          "id": "la-mie-caline-pain-bles-anciens",
+          "name": "Pain bles anciens",
+          "description": "Un pain élaboré avec des farines de blé, de seigle, de blé Khorasan, de sarrasin et d’épeautre, ainsi que du malt d’orge. Des variétés anciennes conférant un goût plus prononcé à ce pain de caractère ! Avec sa croute épaisse, sa mie grasse et alvéolée, il affiche par ailleurs une excellente conservation.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-pain-de-mie",
+          "name": "Pain de mie",
           "description": "Une croûte dorée,, un coeur moelleux : le toast idéal. Ce pain polyvalent s’associera aussi bien avec du salé (foie gras, saumon fumé) que du sucré.",
           "allergens": {
             "gluten": "present",
@@ -966,9 +1134,9 @@
           }
         },
         {
-          "id": "la-mie-caline-pain-bretzel",
-          "name": "Pain bretzel",
-          "description": "Un petit pain entrelacé recouvert de gros sel.",
+          "id": "la-mie-caline-pain-le-gaulois",
+          "name": "Pain le gaulois",
+          "description": "Un petit goût de pain grillé grâce au mélange de farine de blé et de maïs, de germes de blé et de blé malté torréfié… Son process de cuisson en moule lui confère une croûte fine et un moelleux incomparable",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -987,9 +1155,9 @@
           }
         },
         {
-          "id": "la-mie-caline-pain-le-gaulois",
-          "name": "Pain le gaulois",
-          "description": "Un petit goût de pain grillé grâce au mélange de farine de blé et de maïs, de germes de blé et de blé malté torréfié… Son process de cuisson en moule lui confère une croûte fine et un moelleux incomparable",
+          "id": "la-mie-caline-pain-bretzel",
+          "name": "Pain bretzel",
+          "description": "Un petit pain entrelacé recouvert de gros sel.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1113,6 +1281,27 @@
           }
         },
         {
+          "id": "la-mie-caline-petit-pain-boule",
+          "name": "Petit pain boule",
+          "description": "Une boule de pain blanc avec une belle croûte croustillante et une mie aérée pour le plaisir de tous !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "la-mie-caline-pain-complet-bio",
           "name": "Pain complet bio",
           "description": "Ce pain composé d’une farine complète de meule bio est idéal pour votre bien-être ! Sa cuisson en moule lui confère un bel aspect et plus de moelleux.",
@@ -1137,27 +1326,6 @@
           "id": "la-mie-caline-pain",
           "name": "Pain",
           "description": "Incontournable de la gastronomie française, un pain blanc croustillant au quotidien !",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-petit-pain-boule",
-          "name": "Petit pain boule",
-          "description": "Une boule de pain blanc avec une belle croûte croustillante et une mie aérée pour le plaisir de tous !",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1343,7 +1511,7 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -1433,9 +1601,9 @@
           }
         },
         {
-          "id": "la-mie-caline-tartelette-chocolat",
-          "name": "Tartelette chocolat",
-          "description": "Une pâte sucrée au chocolat surmontée d’une crème chocolatée avevc une pointe d’amande et de noisette puis d’une mousse au chocolat noir 100% beurre de cacao, quelques éclats d’amandes caramélisées… Une recette pour les plus gourmands…",
+          "id": "la-mie-caline-galette-cookiz",
+          "name": "Galette cookiz",
+          "description": "Le Perfect Match de l’Épiphanie. Notre iconique Cookiz Carré rencontre l’art du feuilletage pur beurre pour une création unique : Le Sommet : Notre mythique cookiz signature aux pépites de chocolat, généreux et reconnaissable entre mille par sa forme carrée. Le Cœur : Une pâte à tartiner noisettes & cacao, fondante et réconfortante. La Base : Un feuilletage pur beurre, ultra-croustillant. Une galette qui sort du cadre et libère la gourmandise",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1448,7 +1616,49 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-master-cookiz-speculoos",
+          "name": "Master cookiz speculoos",
+          "description": "Le dernier né de la famille Cookiz…en format rond (et pas carré !). Un format généreux, ultra moelleux et carrément gourmand. Une pâte à cookiz avec un coeur fondant Spéculoos et un demi spéculoos en finition !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-tartelette-chocolat",
+          "name": "Tartelette chocolat",
+          "description": "Une pâte sucrée au chocolat surmontée d’une crème chocolatée avevc une pointe d’amande et de noisette puis d’une mousse au chocolat noir 100% beurre de cacao, quelques éclats d’amandes caramélisées… Une recette pour les plus gourmands…",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -1475,9 +1685,9 @@
           }
         },
         {
-          "id": "la-mie-caline-tarte-aux-fraises",
-          "name": "Tarte aux fraises",
-          "description": "Une crème fondante subtilement parfumée à la vanille, des fraises fraîches, le tout sur une délicieuse pâte sablée.",
+          "id": "la-mie-caline-sapin-cookiz-pistache",
+          "name": "Sapin cookiz pistache",
+          "description": "Un Cookiz en forme de sapin pour accompagner avec gourmandise les fêtes de fin d’année. Sa saveur Pistache Chocolat Blanc saura régaler petits et grands.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1486,7 +1696,7 @@
             "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1538,6 +1748,27 @@
           }
         },
         {
+          "id": "la-mie-caline-eclair-cremeux-noisette",
+          "name": "Eclair cremeux noisette",
+          "description": "La noisette n’a pas fini de vous faire craquer ! Dans cet éclair, elle se glisse dans un crémeux onctueux, lové dans une pâte à choux fondante et sublimé par un glaçage gourmand. Une douceur qui met tout le monde d’accord… sauf peut-être ceux qui voudraient vous piquer la dernière bouchée !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "la-mie-caline-eclair-caramel",
           "name": "Eclair caramel",
           "description": "Un éclair à la saveur réconfortante pour les amateurs de caramel.",
@@ -1580,9 +1811,30 @@
           }
         },
         {
-          "id": "la-mie-caline-eclair-cremeux-noisette",
-          "name": "Eclair cremeux noisette",
-          "description": "La noisette n’a pas fini de vous faire craquer ! Dans cet éclair, elle se glisse dans un crémeux onctueux, lové dans une pâte à choux fondante et sublimé par un glaçage gourmand. Une douceur qui met tout le monde d’accord… sauf peut-être ceux qui voudraient vous piquer la dernière bouchée !",
+          "id": "la-mie-caline-tarte-aux-fraises",
+          "name": "Tarte aux fraises",
+          "description": "Une crème fondante subtilement parfumée à la vanille, des fraises fraîches, le tout sur une délicieuse pâte sablée.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-buche-vanille-fraise-part",
+          "name": "Buche vanille fraise part",
+          "description": "Un biscuit Joconde surmonté d’un duo de mousses vanille et fraise associé et d’un cœur à la fraise. Son glaçage miroir à la framboise illuminera votre table de fête.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1595,7 +1847,28 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-buchette-vanille-fraise",
+          "name": "Buchette vanille fraise",
+          "description": "Un biscuit Joconde surmonté d’un duo de mousses vanille et fraise associé et d’un cœur à la fraise. Son glaçage miroir à la framboise illuminera votre table de fête.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -1685,8 +1958,8 @@
           }
         },
         {
-          "id": "la-mie-caline-tartelette-aux-framboises",
-          "name": "Tartelette aux framboises",
+          "id": "la-mie-caline-tartelette-aux-framboises-fraiches",
+          "name": "Tartelette aux framboises fraiches",
           "description": "Un pâte sablée, une crème fondante à la vanille surmontée de framboises fraîches.",
           "allergens": {
             "gluten": "present",
@@ -1811,6 +2084,27 @@
           }
         },
         {
+          "id": "la-mie-caline-master-cookiz-au-daim",
+          "name": "Master cookiz au daim",
+          "description": "Le dernier né de la famille Cookiz…en format rond (et pas carré !). Un format généreux, ultra moelleux et intensément gourmand. Une délicieuse pâte à cookiz aux éclats de Daim® (chocolat au lait & Caramel).",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "la-mie-caline-master-cookiz-choc-noir-pecan",
           "name": "Master cookiz choc noir pecan",
           "description": "Le dernier né de la famille Cookiz…en format rond (et pas carré !). Un format généreux, ultra moelleux et intensément gourmand. Une délicieuse pâte à cookiz aux pépites de chocolat noir et noix de pécan.",
@@ -1835,27 +2129,6 @@
           "id": "la-mie-caline-cookiz-mi-cuit-chocolat-noisette",
           "name": "Cookiz mi- cuit chocolat noisette",
           "description": "Un cookiz façon « mi-cuit » légèrement tiède aux pépites de chocolat noir et à la pâte à tartiner cacao et noisettes, tout moelleux à l’extérieur et fondant à l’intérieur…. Toujours carré, il est carrément délicieux !",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-master-cookiz-au-daim",
-          "name": "Master cookiz au daim",
-          "description": "Le dernier né de la famille Cookiz…en format rond (et pas carré !). Un format généreux, ultra moelleux et intensément gourmand. Une délicieuse pâte à cookiz aux éclats de Daim® (chocolat au lait & Caramel).",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1937,6 +2210,27 @@
           }
         },
         {
+          "id": "la-mie-caline-deli-croissant-duo",
+          "name": "Deli’croissant duo",
+          "description": "Notre croissant pur beurre s’embellit délicieusement avec un décor auissi bon que beau… grâce à ces fondants blanc et lait. Déli… Délicieux !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "la-mie-caline-deli-crois-noisettes",
           "name": "Deli’crois noisettes",
           "description": "Notre croissant pur beurre s’embellit délicieusement avec un décor auissi bon que beau… un fondant gourmand au chocolat au lait parsemé d’éclats de noisettes. Déli… Délicieux !",
@@ -1958,9 +2252,9 @@
           }
         },
         {
-          "id": "la-mie-caline-deli-croissant-duo",
-          "name": "Deli’croissant duo",
-          "description": "Notre croissant pur beurre s’embellit délicieusement avec un décor auissi bon que beau… grâce à ces fondants blanc et lait. Déli… Délicieux !",
+          "id": "la-mie-caline-original-cookiz-2-choc",
+          "name": "Original cookiz 2 choc",
+          "description": "Notre incontournable Cookiz se décline en une recette toujours plus gourmande… une pâte irrésistible aux pépites de chocolat noir saupoudrée de pépites de chocolat au lait.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1969,7 +2263,7 @@
             "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -2021,27 +2315,6 @@
           }
         },
         {
-          "id": "la-mie-caline-original-cookiz-2-choc",
-          "name": "Original cookiz 2 choc",
-          "description": "Notre incontournable Cookiz se décline en une recette toujours plus gourmande… une pâte irrésistible aux pépites de chocolat noir saupoudrée de pépites de chocolat au lait.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "la-mie-caline-galette-poire-chocolat-6p",
           "name": "Galette poire chocolat 6p",
           "description": "Une pâte feuilletée pur beurre garnie d’une crème frangipane aux pépites de chocolat et de dés de poires, un incontournable pour tous les gourmands !",
@@ -2063,9 +2336,51 @@
           }
         },
         {
+          "id": "la-mie-caline-donut-choconuts",
+          "name": "Donut choconuts",
+          "description": "Un donut fondant avec un glaçage et un fourrage cacao et noisette",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "la-mie-caline-donut-white-berry",
           "name": "Donut white & berry",
           "description": "Un donut fondant avec un glaçage et un parsemage chocolat blanc et pépites de framboises",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-donut-pinky-pop",
+          "name": "Donut pinky pop",
+          "description": "Un donut fondant avec un glaçage rose recouvert de perles sucrées multicolores",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2105,72 +2420,9 @@
           }
         },
         {
-          "id": "la-mie-caline-donut-choconuts",
-          "name": "Donut choconuts",
-          "description": "Un donut fondant avec un glaçage et un fourrage cacao et noisette",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-donut-pinky-pop",
-          "name": "Donut pinky pop",
-          "description": "Un donut fondant avec un glaçage rose recouvert de perles sucrées multicolores",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-super-cookiz-pop-corn",
-          "name": "Super cookiz pop corn",
-          "description": "Notre cookiz te fait croustiller de bonheur ! Sa pâte est truffée d’éclats de pop corn caramélisés croustillants. À l’extérieur, de vrais pop-corn entiers caramélisés viennent couronner le tout pour une texture doublement craquante. Fais Pop-er tes papilles !",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "la-mie-caline-crookiz",
           "name": "Crookiz",
-          "description": "Le mariage gourmand de l’année : notre croissant au beurre AOP Charentes Poitou fourré avec un Super Cookiz fondant…",
+          "description": "Le mariage gourmand de l’année : notre croissant au beurre fourré avec un Super Cookiz fondant…",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2195,7 +2447,7 @@
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "present",
@@ -2205,27 +2457,6 @@
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-rocher-vanille-caramel-1p",
-          "name": "Rocher vanille caramel 1p",
-          "description": "Biscuit joconde, mousse vanille et cœur caramel au beurre salé, glaçage chocolat blanc caramel aux éclats d ’amandes et de noisettes",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -2273,8 +2504,8 @@
           }
         },
         {
-          "id": "la-mie-caline-flan-a-la-vanille-1p",
-          "name": "Flan a la vanille 1p",
+          "id": "la-mie-caline-flan-vanille-1p",
+          "name": "Flan vanille 1p",
           "description": "On n’a pas réinventé la poudre, mais quand même… Nouvelle texture plus crémeuse, nouvelle recette à la vanille, nouveau format plus généreux… Résultat : un vrai bon flan qui va faire des émules, mais mieux que les mots : goutez-le !",
           "allergens": {
             "gluten": "present",
@@ -2294,9 +2525,9 @@
           }
         },
         {
-          "id": "la-mie-caline-rocher-chocolat-1p",
-          "name": "Rocher chocolat 1p",
-          "description": "Sous un glacage chocolat au lait et éclats de noisettes, un coeur associant mousse et crème au chocolat intense à un biscuit crumble chocolat noisette ultra croustillant… Allez-vous résister?",
+          "id": "la-mie-caline-rocher-chocolat-6-8p",
+          "name": "Rocher chocolat 6/8p",
+          "description": "Sous un glacage chocolat au lait et éclats de noisettes, un coeur associant mousse et crème au chocolat intense à un biscuit crumble chocolat noisette ultra croustillant… Allez-vous résister ?",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2315,9 +2546,9 @@
           }
         },
         {
-          "id": "la-mie-caline-rocher-chocolat-6-8p",
-          "name": "Rocher chocolat 6/8p",
-          "description": "Sous un glacage chocolat au lait et éclats de noisettes, un coeur associant mousse et crème au chocolat intense à un biscuit crumble chocolat noisette ultra croustillant… Allez-vous résister ?",
+          "id": "la-mie-caline-rocher-chocolat-1p",
+          "name": "Rocher chocolat 1p",
+          "description": "Sous un glacage chocolat au lait et éclats de noisettes, un coeur associant mousse et crème au chocolat intense à un biscuit crumble chocolat noisette ultra croustillant… Allez-vous résister?",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2441,27 +2672,6 @@
           }
         },
         {
-          "id": "la-mie-caline-galette-pommes-4p",
-          "name": "Galette pommes 4p",
-          "description": "Une pâte feuilletée pur beurre garnie de morceaux de pommes fondants. Une galette fruitée et parfumée à souhait !",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "la-mie-caline-galette-pommes-6p",
           "name": "Galette pommes 6p",
           "description": "Une pâte feuilletée pur beurre garnie de morceaux de pommes fondants. Une galette fruitée et parfumée à souhait !",
@@ -2525,6 +2735,27 @@
           }
         },
         {
+          "id": "la-mie-caline-galette-pommes-4p",
+          "name": "Galette pommes 4p",
+          "description": "Une pâte feuilletée pur beurre garnie de morceaux de pommes fondants. Une galette fruitée et parfumée à souhait !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "la-mie-caline-galette-frangipane-individuelle",
           "name": "Galette frangipane individuelle",
           "description": "Un grand classique, une recette inchangée depuis des années ! Une pâte feuilletée pur beurre croustillante garnie d’une délicieuse crème frangipane (crème pâtissière, poudre d’amande, beurre).",
@@ -2567,27 +2798,6 @@
           }
         },
         {
-          "id": "la-mie-caline-cheesecake-speculoos-ind",
-          "name": "Cheesecake speculoos ind",
-          "description": "L’association parfaite d’un biscuit croustillant à base de spéculoos et d’une mousse onctueuse au cheese cake, le tout rehaussé d’une demi fraise fraîche.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "la-mie-caline-galette-chocaline-6p",
           "name": "Galette chocaline 6p",
           "description": "Une pâte feuilletée pur beurre parsemée de pailleté chocolat et fourrée d’une crème chocolat.",
@@ -2609,9 +2819,30 @@
           }
         },
         {
-          "id": "la-mie-caline-cheese-cake-speculoos-6-8-parts",
-          "name": "Cheese cake speculoos 6/8 parts",
+          "id": "la-mie-caline-cheesecake-speculoos-6-8-parts",
+          "name": "Cheesecake speculoos 6/8 parts",
           "description": "L’association parfaite d’un biscuit croustillant à base de spéculoos et d’une mousse onctueuse au cheese cake, le tout rehaussé de fraise ou de framboise…",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-cheesecake-speculoos-ind",
+          "name": "Cheesecake speculoos ind",
+          "description": "L’association parfaite d’un biscuit croustillant à base de spéculoos et d’une mousse onctueuse au cheese cake, le tout rehaussé d’une demi fraise fraîche.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2651,27 +2882,6 @@
           }
         },
         {
-          "id": "la-mie-caline-tarte-feuilletee-aux-pommes",
-          "name": "Tarte feuilletee aux pommes",
-          "description": "Une pâte feuilletée croustillante, une compote de pomme onctueuse et des lamelles de pomme fondante.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "la-mie-caline-tartelette-fine-aux-pommes",
           "name": "Tartelette fine aux pommes",
           "description": "Une pâte feuilletée croustillante, une compote de pomme onctueuse et des lamelles de pomme fondantes.",
@@ -2696,6 +2906,27 @@
           "id": "la-mie-caline-tarte-citron-meringuee",
           "name": "Tarte citron meringuee",
           "description": "Une pâte sablée croustillante 100% pur beurre, une délicieuse crème au citron délicieusement acidulée agrémentée d’une meringue douce et fondante…",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-tarte-feuilletee-aux-pommes",
+          "name": "Tarte feuilletee aux pommes",
+          "description": "Une pâte feuilletée croustillante, une compote de pomme onctueuse et des lamelles de pomme fondante.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2813,7 +3044,7 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -2829,27 +3060,6 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-cannele",
-          "name": "Cannele",
-          "description": "Un petit gâteau à la croûte caramélisée, renfermant un coeur moelleux saveur vanille et parfumé au rhum.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -2903,30 +3113,9 @@
           }
         },
         {
-          "id": "la-mie-caline-croissant-aux-amandes",
-          "name": "Croissant aux amandes",
-          "description": "Un délicieux croissant fourré d’une excellente crème d’amande et recouvert d’amandes grillées.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "la-mie-caline-chausson-aux-pommes",
-          "name": "Chausson aux pommes",
-          "description": "Une pâte feuilletée traditionnelle garnie de compote de pomme.",
+          "id": "la-mie-caline-cannele",
+          "name": "Cannele",
+          "description": "Un petit gâteau à la croûte caramélisée, renfermant un coeur moelleux saveur vanille et parfumé au rhum.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2966,9 +3155,30 @@
           }
         },
         {
-          "id": "la-mie-caline-beignet-framboise",
-          "name": "Beignet framboise",
-          "description": "Une pâte à beignet délicieusement garnie de compote de framboise !",
+          "id": "la-mie-caline-croissant-aux-amandes",
+          "name": "Croissant aux amandes",
+          "description": "Un délicieux croissant fourré d’une excellente crème d’amande et recouvert d’amandes grillées.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-beignet-pomme",
+          "name": "Beignet pomme",
+          "description": "Une pâte à beignet délicieusement garnie de compote de pomme !",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2987,9 +3197,9 @@
           }
         },
         {
-          "id": "la-mie-caline-beignet-pomme",
-          "name": "Beignet pomme",
-          "description": "Une pâte à beignet délicieusement garnie de compote de pomme !",
+          "id": "la-mie-caline-chausson-aux-pommes",
+          "name": "Chausson aux pommes",
+          "description": "Une pâte feuilletée traditionnelle garnie de compote de pomme.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -3029,9 +3239,9 @@
           }
         },
         {
-          "id": "la-mie-caline-pistolle",
-          "name": "Pistolle",
-          "description": "Une pâte briochée moelleuse recouverte de pépites de chocolat et de sucre grains. Une valeur sûre pour tous les gourmands !",
+          "id": "la-mie-caline-beignet-framboise",
+          "name": "Beignet framboise",
+          "description": "Une pâte à beignet délicieusement garnie de compote de framboise !",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -3050,16 +3260,16 @@
           }
         },
         {
-          "id": "la-mie-caline-maxi-pain-au-chocolat",
-          "name": "Maxi pain au chocolat",
-          "description": "Un maxi pain au chocolat pour un maximum de plaisir. Alors n’hésitez pas et doublez vos envies !",
+          "id": "la-mie-caline-pistolle",
+          "name": "Pistolle",
+          "description": "Une pâte briochée moelleuse recouverte de pépites de chocolat et de sucre grains. Une valeur sûre pour tous les gourmands !",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -3102,6 +3312,27 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "la-mie-caline-maxi-pain-au-chocolat",
+          "name": "Maxi pain au chocolat",
+          "description": "Un maxi pain au chocolat pour un maximum de plaisir. Alors n’hésitez pas et doublez vos envies !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -3176,16 +3407,16 @@
           }
         },
         {
-          "id": "la-mie-caline-pain-au-chocolat",
-          "name": "Pain au chocolat",
-          "description": "Découvrez notre délicieuse pâte levée feuilletée 100% pur beurre, garnie de deux barres de chocolat 100% pur beurre de cacao pour un plaisir garanti !",
+          "id": "la-mie-caline-brioche-350-gr",
+          "name": "Brioche 350 gr",
+          "description": "Le secret des vendéens !",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -3197,16 +3428,16 @@
           }
         },
         {
-          "id": "la-mie-caline-brioche-350-gr",
-          "name": "Brioche 350 gr",
-          "description": "Le secret des vendéens !",
+          "id": "la-mie-caline-pain-au-chocolat",
+          "name": "Pain au chocolat",
+          "description": "Découvrez notre délicieuse pâte levée feuilletée 100% pur beurre, garnie de deux barres de chocolat 100% pur beurre de cacao pour un plaisir garanti !",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -3286,13 +3517,13 @@
           }
         },
         {
-          "id": "la-mie-caline-latte-caramel-cookiz",
-          "name": "Latte caramel cookiz",
-          "description": "–",
+          "id": "la-mie-caline-cafe-latte",
+          "name": "Cafe latte",
+          "description": "/",
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -3307,13 +3538,13 @@
           }
         },
         {
-          "id": "la-mie-caline-cafe-latte",
-          "name": "Cafe latte",
-          "description": "/",
+          "id": "la-mie-caline-latte-caramel-cookiz",
+          "name": "Latte caramel cookiz",
+          "description": "–",
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",

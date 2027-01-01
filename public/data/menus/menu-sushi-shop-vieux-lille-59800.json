@@ -3,33 +3,6 @@
   "restaurantId": "sushi-shop-vieux-lille-59800",
   "categories": [
     {
-      "category": "1 acheté(s), 1 offert(s)",
-      "dishes": [
-        {
-          "id": "sushishop-california-saumon-avocat",
-          "name": "California Saumon Avocat",
-          "description": "8 pièces. Saumon, Avocat, Sésame",
-          "price": 6.5,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
       "category": "À LA HAUTEUR DE VOS REPAS DE FÊTES",
       "dishes": [
         {
@@ -119,6 +92,28 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "sushishop-salmon-roll-tartufata",
+          "name": "Salmon Roll Tartufata",
+          "description": "6 pièces. Riz, Cream cheese à la sauce tartufata et ciboulette enroulés de saumon",
+          "price": 8.2,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -172,20 +167,20 @@
         {
           "id": "sushishop-salmon-classic",
           "name": "Salmon Classic",
-          "description": "10 pièces. 4 Sushi Saumon, 3 Sushi Salmon Cheese, 3 Sushi Saumon Teriyaki",
+          "description": "10 pièces. 10 Sushi Saumon",
           "price": 17.5,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "present",
             "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -262,8 +257,8 @@
         },
         {
           "id": "sushishop-kenko-mix",
-          "name": "KENKO Mix",
-          "description": "22 pièces. 6 Maki KENKO Cheese Avocat, 8 California KENKO Saumon Avocat, 8 California KENKO Thon Cuit Avocat",
+          "name": "Kenko Mix",
+          "description": "22 pièces. 6 Maki Kenko Cheese Avocat, 8 California Kenko Saumon Avocat, 8 California Kenko Thon Cuit Avocat",
           "price": 17.9,
           "allergens": {
             "gluten": "not_declared",
@@ -677,8 +672,8 @@
       "category": "​​ SIGNATURE",
       "dishes": [
         {
-          "id": "sushishop-signature-nordic-flame-roll",
-          "name": "Signature Nordic Flame Roll",
+          "id": "sushishop-signature-nordic-flame",
+          "name": "Signature Nordic Flame",
           "description": "8 pièces. Dessus : saumon snacké, ciboulette, piment vert, 7 épices, sésame noir et blanc, A l'intérieur : saumon, avocat, concombre, aneth, cream cheese",
           "price": 11.9,
           "allergens": {
@@ -770,6 +765,28 @@
       "category": "CALIFORNIA",
       "dishes": [
         {
+          "id": "sushishop-california-kenko-saumon-avocat",
+          "name": "California Kenko Saumon Avocat",
+          "description": "8 pièces. Riz Kenko, Saumon, Avocat, Sésame noir et blanc",
+          "price": 6.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "sushishop-california-chicken-curry",
           "name": "California Chicken Curry",
           "description": "8 pièces. Poulet pané, Oignons frits, Oignons rouge, Mayonnaise au curry",
@@ -806,50 +823,6 @@
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-california-kenko-poulet-cajun",
-          "name": "California KENKO Poulet Cajun",
-          "description": "8 pièces. Avocat, Poulet, Riz KENKO, Mayonnaise cajun",
-          "price": 6.9,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "sushishop-california-crevette-tempura",
-          "name": "California Crevette Tempura",
-          "description": "8 pièces. Crevettes Tempura, Avocat, Sésame, Sauce mayonnaise épicée",
-          "price": 7.7,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "present",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
             "moutarde": "present",
             "sesame": "present",
             "sulfites": "present",
@@ -905,9 +878,53 @@
           }
         },
         {
+          "id": "sushishop-california-saumon-avocat",
+          "name": "California Saumon Avocat",
+          "description": "8 pièces. Saumon, Avocat, Sésame",
+          "price": 6.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-california-crevette-tempura",
+          "name": "California Crevette Tempura",
+          "description": "8 pièces. Crevettes Tempura, Avocat, Sésame, Sauce mayonnaise épicée",
+          "price": 7.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "sushishop-california-kenko-thon-cuit-avocat",
-          "name": "California KENKO Thon Cuit Avocat",
-          "description": "8 pièces. Riz KENKO, Thon cuit, Avocat, Sésame noir et blanc",
+          "name": "California Kenko Thon Cuit Avocat",
+          "description": "8 pièces. Riz Kenko, Thon cuit, Avocat, Sésame noir et blanc",
           "price": 6.8,
           "allergens": {
             "gluten": "not_declared",
@@ -919,6 +936,28 @@
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-california-kenko-poulet-cajun",
+          "name": "California Kenko Poulet Cajun",
+          "description": "8 pièces. Avocat, Poulet, Riz Kenko, Mayonnaise cajun",
+          "price": 6.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
             "moutarde": "present",
             "sesame": "present",
             "sulfites": "present",
@@ -1023,9 +1062,9 @@
           }
         },
         {
-          "id": "sushishop-maki-kenko-avocat-cheese",
-          "name": "Maki KENKO Avocat Cheese",
-          "description": "6 pièces. Riz KENKO, Cream cheese, Avocat",
+          "id": "sushishop-maki-kenko-cheese-avocat",
+          "name": "Maki Kenko Cheese Avocat",
+          "description": "6 pièces. Riz Kenko, Cream cheese, Avocat",
           "price": 5,
           "allergens": {
             "gluten": "not_declared",
@@ -1179,6 +1218,28 @@
             "celeri": "present",
             "moutarde": "present",
             "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "sushishop-spring-yellowtail-basilimon",
+          "name": "Spring Yellowtail Basilimon",
+          "description": "8 pièces. Yellowtail, Pomme verte, Laitue, Basilic, Mayonnaise citron vert, Gel citron vert, Shiso cress vert",
+          "price": 7.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1745,7 +1806,7 @@
       "dishes": [
         {
           "id": "sushishop-riz-kenko",
-          "name": "Riz KENKO",
+          "name": "Riz Kenko",
           "description": "Riz blanc, Préparation vinaigrée à base de graine de chia",
           "price": 3.2,
           "allergens": {
@@ -1759,7 +1820,7 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -2196,6 +2257,27 @@
     {
       "category": "BOISSONS",
       "dishes": [
+        {
+          "id": "sushishop-koko-kombucha-framboise-hibiscus-25cl",
+          "name": "KOKO Kombucha Framboise Hibiscus 25cl",
+          "price": 3.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "sushishop-sake-sho-chiku-bai-15-vol-18cl",
           "name": "Saké Sho Chiku Bai (15%vol) 18cl.",

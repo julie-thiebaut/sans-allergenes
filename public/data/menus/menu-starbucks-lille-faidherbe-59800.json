@@ -213,27 +213,6 @@
           "description": "Biscuit rond aux noisettes et aux éclats de caramel saveur caramel au beurre salé"
         },
         {
-          "id": "starbucks-carrot-cake",
-          "name": "Carrot Cake",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cake à la carotte avec glaçage, aromatisé"
-        },
-        {
           "id": "starbucks-cake-citron",
           "name": "Cake Citron",
           "allergens": {
@@ -906,76 +885,8 @@
       ]
     },
     {
-      "category": "Sandwiches",
-      "dishes": [
-        {
-          "id": "starbucks-chicken-cajun-toastie",
-          "name": "Chicken cajun Toastie",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "present",
-            "poisson": "may_contain",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "present",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "may_contain"
-          },
-          "description": "Façon \"croque-monsieur\" gratiné au fromage et poulet façon cajun"
-        },
-        {
-          "id": "starbucks-ham-cheese-croissant-brioche",
-          "name": "Ham & Cheese Croissant Brioche",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "may_contain",
-            "oeufs": "may_contain",
-            "poisson": "may_contain",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "may_contain",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "may_contain"
-          },
-          "description": "Pain moelleux en forme de croissant, jambon et fromage"
-        }
-      ]
-    },
-    {
       "category": "Pâtisseries",
       "dishes": [
-        {
-          "id": "starbucks-trio-de-pancakes",
-          "name": "Trio de Pancakes",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Servi avec un nappage au choix"
-        },
         {
           "id": "starbucks-birthday-cakepop",
           "name": "Birthday Cakepop",
@@ -1021,6 +932,32 @@
       ]
     },
     {
+      "category": "Squares",
+      "dishes": [
+        {
+          "id": "starbucks-pistachio-square",
+          "name": "Pistachio Square",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Brownie à la pistache avec éclats de pistache"
+        }
+      ]
+    },
+    {
       "category": "Cookies",
       "dishes": [
         {
@@ -1043,53 +980,6 @@
             "mollusques": "not_declared"
           },
           "description": "Biscuit rond aux pépites de chocolat, cuit sur place"
-        }
-      ]
-    },
-    {
-      "category": "Cheesecakes",
-      "dishes": [
-        {
-          "id": "starbucks-cheesecake-framboise",
-          "name": "Cheesecake Framboise",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un cheesecake irrésistible avec une base croustillante de spéculoos, une garniture au fromage ultra-fondante et une touche de fraîcheur aux framboises."
-        },
-        {
-          "id": "starbucks-cheesecake-nature",
-          "name": "Cheesecake nature",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Un cheesecake irrésistible avec une base croustillante de spéculoos et un cœur de fromage ultra-fondant."
         }
       ]
     },
@@ -1118,8 +1008,8 @@
           "description": "Beignet recouvert d’un glaçage marbré blanc et noir"
         },
         {
-          "id": "starbucks-sugar-donut",
-          "name": "Sugar Donut",
+          "id": "starbucks-donut-au-sucre",
+          "name": "Donut au Sucre",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1135,8 +1025,33 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Yaourts & Fruits",
+      "dishes": [
+        {
+          "id": "starbucks-creamy-protein-stracciatella",
+          "name": "Creamy Protein Stracciatella",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
           },
-          "description": "Beignet avec glaçage au sucre"
+          "description": "Dessert lacté riche en protéines préparé avec un arôme de vanille et des pépites de chocolat"
         }
       ]
     },
@@ -1144,8 +1059,8 @@
       "category": "Eau & Jus",
       "dishes": [
         {
-          "id": "starbucks-orange-juice",
-          "name": "Orange Juice",
+          "id": "starbucks-jus-d-orange-33-cl",
+          "name": "Jus d'orange (33 cl)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1164,8 +1079,8 @@
           }
         },
         {
-          "id": "starbucks-apple-juice",
-          "name": "Apple Juice",
+          "id": "starbucks-jus-de-pomme-33-cl",
+          "name": "Jus de pomme (33 cl)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1231,8 +1146,8 @@
           "description": "Paille en biscuit"
         },
         {
-          "id": "starbucks-mermaid-candy-50g",
-          "name": "Mermaid candy 50g",
+          "id": "starbucks-mermaid-candy",
+          "name": "Mermaid Candy",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1248,8 +1163,7 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          },
-          "description": "Bonbons arômatisés"
+          }
         },
         {
           "id": "starbucks-gaufre-au-caramel",
@@ -1271,6 +1185,53 @@
             "mollusques": "not_declared"
           },
           "description": "Gaufres hollandaises au beurre fourrées de caramel onctueux"
+        }
+      ]
+    },
+    {
+      "category": "Cheesecakes",
+      "dishes": [
+        {
+          "id": "starbucks-cheesecake-framboise",
+          "name": "Cheesecake Framboise",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un cheesecake irrésistible avec une base croustillante de spéculoos, une garniture au fromage ultra-fondante et une touche de fraîcheur aux framboises."
+        },
+        {
+          "id": "starbucks-cheesecake-nature",
+          "name": "Cheesecake nature",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un cheesecake irrésistible avec une base croustillante de spéculoos et un cœur de fromage ultra-fondant."
         }
       ]
     }

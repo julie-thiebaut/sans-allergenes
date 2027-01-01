@@ -342,27 +342,6 @@
           }
         },
         {
-          "id": "amorino-sorbet-framboise",
-          "name": "Sorbet Framboise",
-          "description": "Découvrez toute la délicatesse de notre sorbet plein fruit, où l'acidité subtile des framboises s’allie à leur douceur naturelle.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "amorino-sorbet-citron-bio-de-syracuse",
           "name": "Sorbet Citron bio de Syracuse",
           "description": "Le goût raffiné du citron Femminello de Syracuse est sublimé par notre sorbet bio à l’équilibre parfait entre fraîcheur et acidité.",
@@ -510,27 +489,6 @@
           }
         },
         {
-          "id": "amorino-chocolat-equateur-corse",
-          "name": "Chocolat Equateur (corsé)",
-          "description": "Un gelato qui sublime le cacao d’Équateur en révélant ses arômes profonds et ses délicates notes boisées, pour un moment de dégustation intense et gourmand.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "amorino-sorbet-banane-du-bresil",
           "name": "Sorbet Banane du Brésil",
           "description": "Ce sorbet à la banane offre une expérience gustative intense qui restitue fidèlement les saveurs naturelles du fruit.",
@@ -599,9 +557,9 @@
       "category": "Crêpes et gaufres",
       "dishes": [
         {
-          "id": "amorino-brioche-au-gelato",
-          "name": "Brioche au gelato",
-          "description": "La brioche à la glace est une délicieuse spécialité sicilienne que ravira petits et grands.",
+          "id": "amorino-panettone-au-gelato",
+          "name": "Panettone au gelato",
+          "description": "Une part de panettone légèrement réchauffée, avec du coulis et un rouleau de gelato au choix pour une expérience gourmande et un contraste chaud – froid irrésistible.",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -611,6 +569,27 @@
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-cookie-au-gelato",
+          "name": "Cookie Au Gelato",
+          "description": "Un cookie aux pépites de chocolat servi tiède, fondant au milieu et croustillant sur les bords, à personnaliser avec du coulis et un rouleau de gelato. Une recette gourmande et un contraste chaud-froid irrésistible.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -645,6 +624,69 @@
     {
       "category": "Boissons Chaudes et Froides",
       "dishes": [
+        {
+          "id": "amorino-chocolat-chaud-signature-panettone",
+          "name": "Chocolat Chaud Signature Panettone",
+          "description": "Une recette gourmande en édition limitée : notre chocolat chaud onctueux au parfum panettone, nappé de chantilly maison réalisée minute et accompagné d'un macaron au gelato au caramel.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-chocolat-chaud-panettone",
+          "name": "Chocolat chaud Panettone",
+          "description": "Un parfum original en édition limitée reprenant la saveur subtile du Panettone dans un chocolat chaud onctueux.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-latte-matcha",
+          "name": "Latte Matcha",
+          "description": "Un matcha latte onctueux, aux notes végétales délicates et subtilement équilibrées.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "amorino-cafes-glaces",
           "name": "Cafés glacés",
@@ -840,6 +882,27 @@
       "category": "Créations gourmandes",
       "dishes": [
         {
+          "id": "amorino-coupe-gourmande-edition-limitee-chocolat-pistache",
+          "name": "Coupe Gourmande Édition Limitée Chocolat & Pistache",
+          "description": "Une coupe gourmande en édition limitée composée de notre gelato Pistache Mawardi et Chocolat Amorino, de chantilly et d'un macaron au gelato à la pistache. Un délicieux jeu de textures avec le croquant des billes, le coulis pistache et le gelato.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "amorino-coupe-gourmande-a-composer",
           "name": "Coupe Gourmande à composer",
           "description": "Coupe composée de deux parfums et d’un coulis de votre choix, de billes de chocolat noir, de chantilly maison et d’un mini wafer pour encore plus de gourmandise.",
@@ -924,27 +987,6 @@
           }
         },
         {
-          "id": "amorino-milkshake-gourmand",
-          "name": "Milkshake Gourmand",
-          "description": "Le Milkshake Gourmand est la boisson réconfortante de l’hiver. Élaboré à partir d’une base onctueuse de lait et de gelato, il est sublimé par une généreuse couche de chantilly, rehaussée d’un délicat coulis. Le tout est agrémenté de fins éclats de noisettes, ajoutant une touche croquante et savoureuse à cette expérience gourmande.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "amorino-sorbet-drink",
           "name": "Sorbet drink",
           "allergens": {
@@ -970,9 +1012,9 @@
       "category": "Desserts Glacés",
       "dishes": [
         {
-          "id": "amorino-incanto",
-          "name": "Incanto",
-          "description": "Pour célébrer la magie des fêtes, Amorino présente Incanto, un dessert glacé en édition limitée, inspiré du Cremino italien, une confiserie italienne née au Piémont au XIXᵉsiècle qui se compose traditionnellement de trois couches de chocolat gianduja.",
+          "id": "amorino-l-angelo-3-chocolats",
+          "name": "L'Angelo 3 chocolats",
+          "description": "L’alliance gourmande du chocolat noir, du chocolat blanc et du Gianduja dans un dessert glacé généreux et raffiné. Une création aux textures contrastées, entre intensité chocolatée et douceur fondante, pensée pour sublimer les moments de partage des fêtes. Garanti sans gluten.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -993,7 +1035,7 @@
         {
           "id": "amorino-primavera",
           "name": "Primavera",
-          "description": "Notre dessert glacé &quot;Primavera&quot; (Printemps) allie saveurs fruités et réconfortantes tout en jouant sur les couleurs. Le goût acidulé et légèrement sucré du sorbet Framboise vient contraster le crémeux et la rondeur de la gelato Pistache qui se trouve en insert à l'intérieur. Un cœur de meringue et des éclats de pistaches concassées apportent une touche de gourmandise supplémentaire.",
+          "description": "L'alliance irrésistible du gelato Pistache Mawardi et du sorbet Framboise dans un dessert glacé inédit pensé pour 8 personnes. Une nouvelle recette raffinée avec un coulis de framboise et une meringue croquante, pour plus de gourmandise. Garanti sans gluten.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1014,7 +1056,7 @@
         {
           "id": "amorino-estate",
           "name": "Estate",
-          "description": "Le dessert glacé &quot;Estate&quot; (été) évoque un paradis tropical par son enveloppe éclatante de mangue. Son cœur tendre de noix de coco, associé à une meringue croquante et légère, appelle au voyage.",
+          "description": "L'alliance du sorbet Mangue Alphonso d’Inde et du sorbet Noix de coco dans un dessert glacé inédit aux notes exotiques. Une nouvelle recette raffinée, désormais vegan, jouant sur le contraste des textures, entre la légèreté du biscuit noix de coco et l'intensité du coulis mangue-passion. Garanti 100% vegan et sans gluten.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1035,7 +1077,7 @@
         {
           "id": "amorino-autunno",
           "name": "Autunno",
-          "description": "Célébrez l'automne avec notre dessert glacé &quot;Autunno&quot;. L'intensité du gelato Chocolat se marie parfaitement avec l'emblématique gelato Noisette. L'insert biscuit praliné ajoute un croquant irrésistible. Le liseré de noisettes torréfiées complète ce chef-d'œuvre, offrant une finition délicate et mémorable.",
+          "description": "La rencontre du gelato Noisette et du Chocolat dans un dessert glacé ultra-gourmand. Une nouvelle recette inédite, avec une ganache au chocolat et un délicieux biscuit sablé. Un dessert glacé pour 8 personnes, garanti sans gluten.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1056,7 +1098,7 @@
         {
           "id": "amorino-inverno",
           "name": "Inverno",
-          "description": "Le dessert glacé &quot;Inverno&quot; (Hiver) évoque des contrées enneigées grâce à une alliance subtile de caramel au beurre salé AOP d’Isigny posé sur un biscuit praliné, le tout délicatement recouvert d’un manteau blanc de gelato à la Vanille de Madagascar. Il trônera fièrement sur vos tables de fêtes.",
+          "description": "L’alliance du gelato Vanille Bourbon de Madagascar et du gelato Caramel au beurre salé d’Isigny AOP et fleur de sel de Guérande dans un dessert glacé pensé pour 8 personnes. Une nouvelle recette réconfortante, agrémentée d'un coulis de caramel au beurre salé, un biscuit et un croustillant praliné pour un jeu de textures unique. Garanti sans gluten.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1079,6 +1121,153 @@
     {
       "category": "Épicerie fine",
       "dishes": [
+        {
+          "id": "amorino-tiramisu-gianduja",
+          "name": "Tiramisù Gianduja",
+          "description": "L’indétrônable dessert italien, avec sa crème onctueuse au mascarpone au gianduja et ses biscuits imbibés. Fabriqué en Italie, ce produit généreux est garanti sans colorant, sans conservateur ni arôme artificiel. Servi dans un pot en verre.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-tiramisu-pistache",
+          "name": "Tiramisu Pistache",
+          "description": "L’indétrônable dessert italien, avec sa crème onctueuse au mascarpone à la pistache et ses biscuits imbibés. Fabriqué en Italie, ce produit généreux est garanti sans colorant, sans conservateur ni arôme artificiel. Servi dans un pot en verre.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-tiramisu-classique",
+          "name": "Tiramisu Classique",
+          "description": "L’indétrônable dessert italien, avec sa crème onctueuse au mascarpone et ses biscuits imbibés. Fabriqué en Italie, ce produit généreux est garanti sans colorant, sans conservateur ni arôme artificiel. Servi dans un pot en verre.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-panettone-chocolat",
+          "name": "Panettone Chocolat",
+          "description": "Un Panettone moelleux généreusement garni de pépites de chocolat, élaboré en Italie. Présenté dans un emballage élégant, c’est le produit idéal à partager pendant les fêtes, comme dans la tradition italienne.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-panettone-classique",
+          "name": "Panettone Classique",
+          "description": "Un Panettone moelleux aux fruits confits et raisins secs, élaboré en Italie selon la recette authentique. Présenté dans un emballage élégant, c’est le produit idéal à partager pendant les fêtes, comme dans la tradition italienne.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-cantucci-amandes",
+          "name": "Cantucci Amandes",
+          "description": "Des biscuits croquants aux amandes, élaborés selon le savoir-faire italien et garantis sans colorant, sans conservateur ni arôme artificiel. À déguster trempés dans un café, comme dans la tradition italienne.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "amorino-baci-di-dama",
+          "name": "Baci di Dama",
+          "description": "Des biscuits sablés fourrés au chocolat et à la noisette, ultra-gourmands. Élaborés selon le savoir-faire italien et garantis sans colorant, sans conservateur ni arôme artificiel.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
         {
           "id": "amorino-cake-noisette",
           "name": "Cake - Noisette",
@@ -1153,48 +1342,6 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "amorino-brutti-e-buoni",
-          "name": "Brutti e buoni",
-          "description": "Produit croquant artisanal composé de noisettes du Piémont IGP.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "amorino-tondo-e-gentile",
-          "name": "Tondo e gentile",
-          "description": "Produit de pâtisserie artisanale composé de noisettes du Piémont IGP et de beurre.",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
             "celeri": "not_declared",
@@ -1300,72 +1447,9 @@
           }
         },
         {
-          "id": "amorino-macaron-gelato-fleur-de-lait-coulis-exotique",
-          "name": "MACARON GELATO FLEUR DE LAIT & COULIS EXOTIQUE",
-          "description": "Un macaron au gelato alliant la douceur de la fleur de lait et l'intensité des fruits exotiques, avec un délicieux contraste entre la croquant de la coque et le fondant du gelato.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "amorino-macaron-cacahuete",
-          "name": "Macaron Cacahuète",
-          "description": "Deux coques moelleuses pailletées renferment notre gelato onctueux à la saveur douce et généreuse : cacahuète grillée au beurre salé de Guérande IGP. En édition limitée.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "amorino-macaron-noisette",
           "name": "Macaron Noisette",
           "description": "Notre gelato à la noisette, intense et classique, se niche tel un bijou entre deux coques de macaron parsemées d’éclats de noisettes grillées.",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "amorino-macaron-litchi-framboise-rose",
-          "name": "Macaron Litchi-Framboise-Rose",
-          "description": "Deux coques moelleuses rose pastel renferment un sorbet onctueux à la saveur délicate de litchi framboise et rose, pour un véritable délice estival.",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

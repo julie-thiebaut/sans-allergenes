@@ -32,8 +32,8 @@
       "category": "Menu Histoire du Chapon Fin en 5 ou 6 dates - 1901",
       "dishes": [
         {
-          "id": "zenchef-1249694-langoustine",
-          "name": "Langoustine",
+          "id": "zenchef-1249694-saint-jacques",
+          "name": "Saint Jacques",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "present",
@@ -50,7 +50,7 @@
             "lupin": "not_declared",
             "mollusques": "present"
           },
-          "description": "Langoustine, fruit de la passion, butternut et agrumes"
+          "description": "Saint-Jacques de Normandie, mimosa hivernal"
         }
       ]
     },
@@ -58,8 +58,8 @@
       "category": "Menu Histoire du Chapon Fin en 5 ou 6 dates - 1933",
       "dishes": [
         {
-          "id": "zenchef-1249695-noix-de-saint-jacques",
-          "name": "Noix de Saint-Jacques",
+          "id": "zenchef-1249695-rouget",
+          "name": "Rouget",
           "allergens": {
             "gluten": "present",
             "crustaces": "present",
@@ -76,7 +76,7 @@
             "lupin": "not_declared",
             "mollusques": "present"
           },
-          "description": "Saint-Jacques rôties, fine tarte aux champignons, noix et châtaignes"
+          "description": "Rouget, émulsion de carapaces et cédrat"
         }
       ]
     },
@@ -84,8 +84,8 @@
       "category": "Menu Histoire du Chapon Fin en 5 ou 6 dates - 1987",
       "dishes": [
         {
-          "id": "zenchef-1249696-colvert-de-chasse",
-          "name": "Colvert de chasse",
+          "id": "zenchef-1249696-le-cerf-facon-1937",
+          "name": "Le cerf, façon 1937",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -102,7 +102,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Colvert de chasse en voyage en plusieurs étapes"
+          "description": "Le cerf, façon 1937"
         }
       ]
     },
@@ -137,8 +137,8 @@
       "category": "Menu Histoire du Chapon Fin en 5 ou 6 dates - 2003",
       "dishes": [
         {
-          "id": "zenchef-1249697-pomme-granny-smith",
-          "name": "Pomme Granny Smith",
+          "id": "zenchef-1249697-poire-nashi",
+          "name": "Poire Nashi",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -155,7 +155,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Pomme Granny smith, ortie d'Eysines et fromage blanc de la ferme tartifume"
+          "description": "Poire Nashi, saké de Bordeaux et Calpis"
         }
       ]
     },
@@ -163,8 +163,8 @@
       "category": "Menu Histoire du Chapon Fin en 5 ou 6 dates - 2024",
       "dishes": [
         {
-          "id": "zenchef-1249699-feuille-a-feuille-cacao",
-          "name": "Feuille à feuille Cacao",
+          "id": "zenchef-1249699-jardin-d-agrumes",
+          "name": "Jardin d'agrumes",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -181,7 +181,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Feuille à feuille cacao, sarrasin et raisin"
+          "description": "Jardin d’agrumes, artichaut de Jérusalem glacé et reine-des-prés"
         }
       ]
     },
@@ -189,17 +189,17 @@
       "category": "Menu du Marché - Entrée (au choix)",
       "dishes": [
         {
-          "id": "zenchef-1249718-presse-de-joue-de-boeuf",
-          "name": "Pressé de joue de bœuf",
+          "id": "zenchef-1249718-coeur-de-truite",
+          "name": "Cœur de truite",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -207,11 +207,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Pressé de joue de bœuf acidulé et crème de champignons"
+          "description": "Cœur de truite marinée, panais, noix et herbes fraîches"
         },
         {
-          "id": "zenchef-1458469-oeuf-mollet",
-          "name": "Œuf mollet",
+          "id": "zenchef-1458469-gravlax-de-magret-de-canard",
+          "name": "Gravlax de magret de canard",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -228,7 +228,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Œuf mollet, poitrine fumée et potimarron"
+          "description": "Gravlax de magret de canard, carottes et agrumes"
         }
       ]
     },
@@ -236,8 +236,29 @@
       "category": "Menu du Marché - Plat (au choix)",
       "dishes": [
         {
-          "id": "zenchef-1249719-boeuf-roti",
-          "name": "Bœuf rôti",
+          "id": "zenchef-1249719-lieu-jaune",
+          "name": "Lieu jaune",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Lieu jaune grillé, pommes dauphines, poitrine de cochon et légumes"
+        },
+        {
+          "id": "zenchef-1249729-pintade-fermiere",
+          "name": "Pintade fermière",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -254,28 +275,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Bœuf rôti, polenta de maïs croustillante et jus de braisage"
-        },
-        {
-          "id": "zenchef-1249729-encornet-farci",
-          "name": "Encornet farci",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          },
-          "description": "Encornet farci, chorizo bellota et beure monté"
+          "description": "Pintade fermière, foie gras, marrons et topinambours"
         }
       ]
     },
@@ -330,8 +330,8 @@
           "description": "Religieuse cacao vanille et glace dulce de leche"
         },
         {
-          "id": "zenchef-1458470-kiwi",
-          "name": "Kiwi",
+          "id": "zenchef-1458470-poires",
+          "name": "Poires",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -348,7 +348,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Fraîcheur de kiwi, tagette et meringue"
+          "description": "Poires de nos régions confites à la bordelaise"
         }
       ]
     }

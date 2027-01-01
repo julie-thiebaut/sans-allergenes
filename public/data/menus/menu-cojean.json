@@ -6,29 +6,8 @@
       "category": "NOUVEAUTÉS ET PROTÉINES",
       "dishes": [
         {
-          "id": "cojean-cacio-e-pepe-au-broccolini-bacon",
-          "name": "Cacio e pepe au broccolini & bacon",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Tagliatelles, broccolini, bacon crispy sans nitrite ajouté, sauce parmesan pecorino poivre noir."
-        },
-        {
-          "id": "cojean-pasta-al-gorgonzola-e-spinaci",
-          "name": "Pasta al gorgonzola e spinaci",
+          "id": "cojean-parmentier-de-canard-aux-champignons",
+          "name": "Parmentier de canard aux champignons",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -41,81 +20,36 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Chifferi rigati, épinard, noisettes hachées, sauce gorgonzola-épinard."
+          "description": "Confit de canard français, champignons de Paris, purée de pomme de terre, crumble avoine-cajou."
         },
         {
-          "id": "cojean-coquillette-poulet-creme",
-          "name": "Coquillette & poulet crémé",
+          "id": "cojean-nouilles-dandan",
+          "name": "Nouilles Dandan",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Poulet français, coquillettes, cheddar, champignon de Paris, oignon rissolé, sauce crémée à l'estragon & persil plat."
+          "description": "Nouilles udon, porc français haché, chou pak choi, champignons de Paris, cacahuètes grillées, réduction miso-sésame."
         },
         {
-          "id": "cojean-toaste-club-dinde-cheddar-curry",
-          "name": "Toasté club dinde cheddar curry",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Filet de dinde française, cheddar rouge, tomate séchée, sauce curry dans un pain bio aux graines de sésame."
-        },
-        {
-          "id": "cojean-saumon-creme-citron-brocolis-puree-de-pomme-de-terre",
-          "name": "Saumon crème citron, brocolis & purée de pomme de terre",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Saumon aquaculture responsable, brocoli rôti, purée de pomme de terre, crème citron."
-        },
-        {
-          "id": "cojean-toaste-club-poulet-comte-moutarde",
-          "name": "Toasté club poulet comté moutarde",
+          "id": "cojean-poulet-aux-morilles-fondue-de-poireau-et-puree-de-pomme-de-t",
+          "name": "Poulet aux morilles, fondue de poireau et purée de pomme de terre",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -126,17 +60,38 @@
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "present",
-            "moutarde": "present",
-            "sesame": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Poulet français, comté AOP, pousse d'épinard, sauce moutarde & champignon dans un pain bio aux graines de sésame."
+          "description": "Poulet français, fondue de poireaux, purée de pomme de terre, sauce morille et vin blanc."
         },
         {
-          "id": "cojean-lentille-beluga-courge-rotie-chou-rouge-feta-grenade",
-          "name": "Lentille beluga, courge rôtie, chou rouge, feta, grenade",
+          "id": "cojean-salade-conchiglioni-au-poulet-et-champignons",
+          "name": "Salade conchiglioni au poulet et champignons",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Poulet français mariné aux épices, conchiglioni, pousses d'épinard, grenade, sauce skyr-champignon."
+        },
+        {
+          "id": "cojean-chou-fleur-roti-aux-epices-sauce-citron-feta",
+          "name": "Chou fleur rôti aux épices, sauce citron feta",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -145,7 +100,55 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Chou-fleur rôti au curry, sauce citron-feta-sésame."
+        },
+        {
+          "id": "cojean-potimarron-roti-sauce-epicee",
+          "name": "Potimarron rôti, sauce épicée",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Potimarron, crème zaatar et piment."
+        },
+        {
+          "id": "cojean-brocolis-roti-sauce-au-yaourt",
+          "name": "Brocolis rôti , sauce au yaourt",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -156,18 +159,42 @@
           "tags": [
             "vegetarien"
           ],
-          "description": "Lentilles beluga, butternut rôti, chou rouge, feta AOP, grenade, roquette, vinaigre de cidre, huile de noix."
+          "description": "Brocolis, ciboulette, sauce yaourt-citron."
         }
       ]
     },
     {
-      "category": "PLATS CHAUD ET SOUPES",
+      "category": "SOUPES & BOUILLON",
       "dishes": [
         {
-          "id": "cojean-lentille-verte-epinard-30cl",
-          "name": "Lentille verte épinard 30cl",
+          "id": "cojean-bouillon-gingembre-citronnelle",
+          "name": "Bouillon gingembre, citronnelle",
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Quinoa blanc HVE, carotte, poireau, tomate, céleri, gingembre, citronnelle dans un bouillon miso."
+        },
+        {
+          "id": "cojean-bouillon-curcuma-poivre",
+          "name": "Bouillon curcuma, poivre",
+          "allergens": {
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -185,20 +212,86 @@
           "tags": [
             "vegan"
           ],
-          "description": "Lentille verte*, épinard*, échalote*, soja cuisine. *Issu de l'agriculture biologique."
+          "description": "Lentille corail HVE, carotte, champignon de Paris, poireau, potiron, oignon rouge, curcuma, poivre dans un bouillon miso."
         },
         {
-          "id": "cojean-carotte-cheddar-30cl",
-          "name": "Carotte cheddar 30cl",
+          "id": "cojean-soupe-asiatique-aux-gyozas-aux-legumes",
+          "name": "Soupe asiatique aux gyozas aux légumes",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Dans un bouillon miso : gyozas aux légumes, nouilles de riz, brocoli, champignons de Paris, pousses de bambou, pousses d'épinard, lotus, huile de sésame."
+        },
+        {
+          "id": "cojean-soupe-asiatique-aux-crevettes-epicees",
+          "name": "Soupe asiatique aux crevettes épicées",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Dans un bouillon miso : crevettes tom-yum aquaculture responsable, nouilles de riz, brocoli, champignons de Paris, pousses de bambou, pousses d'épinard, lotus"
+        },
+        {
+          "id": "cojean-soupe-asiatique-au-poulet-marine-au-curry",
+          "name": "Soupe asiatique au poulet mariné au curry",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Dans un bouillon miso : poulet français mariné au curry, nouilles de riz, brocoli, champignons de Paris, pousses de bambou, pousses d'épinard, lotus."
+        },
+        {
+          "id": "cojean-poireaux-pommes-de-terre-noisette",
+          "name": "Poireaux, pommes de terre, noisette",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -209,13 +302,108 @@
           "tags": [
             "vegetarien"
           ],
-          "description": "Carotte*, pomme de terre*, cheddar, ail*, soja cuisine. *Issu de l'agirculture biologique."
+          "description": "Poireaux*, pommes de terre*, noisette. *Issus de l'agriculture biologique."
+        }
+      ]
+    },
+    {
+      "category": "PLATS CHAUD",
+      "dishes": [
+        {
+          "id": "cojean-nouilles-dandan",
+          "name": "Nouilles Dandan",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Nouilles udon, porc français haché, chou pak choi, champignons de Paris, cacahuètes grillées, réduction miso-sésame."
         },
         {
-          "id": "cojean-saumon-creme-citron-brocolis-puree-de-pomme-de-terre",
-          "name": "Saumon crème citron, brocolis & purée de pomme de terre",
+          "id": "cojean-aloo-palak-epinard-pomme-de-terre",
+          "name": "Aloo palak épinard & pomme de terre",
           "allergens": {
             "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Epinard, pomme de terre, riz basmati & épices indiennes, noix de cajou."
+        },
+        {
+          "id": "cojean-parmentier-de-canard-aux-champignons",
+          "name": "Parmentier de canard aux champignons",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Confit de canard français, champignons de Paris, purée de pomme de terre, crumble avoine-cajou."
+        },
+        {
+          "id": "cojean-dahl-de-lentille-corail-aux-carottes-roties",
+          "name": "Dahl de lentille corail aux carottes rôties",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Lentille corail HVE, riz basmati, carotte rôtie, raisin sec, noix de coco râpée, épices colombo, lait de coco."
+        },
+        {
+          "id": "cojean-parmentier-de-saumon-et-fondue-de-poireaux",
+          "name": "Parmentier de saumon et fondue de poireaux",
+          "allergens": {
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "present",
@@ -224,38 +412,17 @@
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Saumon aquaculture responsable, brocoli rôti, purée de pomme de terre, crème citron."
-        },
-        {
-          "id": "cojean-poulet-creme-champignon-polenta-noisette",
-          "name": "Poulet, crème champignon, polenta & noisette",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "present",
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Poulet français, poêlée de champignon, polenta au parmesan AOP, sauce crémée aux champignons, noisettes."
+          "description": "Saumon aquaculture responsable, fondue de poireaux, purée de pomme de terre, sous un crumble avoine parmigiano reggiano AOP."
         },
         {
-          "id": "cojean-crevette-tom-yum-legumes-sautes-nouille-de-riz",
-          "name": "Crevette tom yum, légumes sautés & nouille de riz",
+          "id": "cojean-crevette-sauce-panang-nouilles-de-riz",
+          "name": "Crevette sauce panang & nouilles de riz",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "present",
@@ -263,51 +430,6 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Crevettes aquaculture responsable, julienne de légumes sautés au piment, nouilles de riz, cébette, sauce tom yum au lait de coco."
-        },
-        {
-          "id": "cojean-pasta-al-gorgonzola-e-spinaci",
-          "name": "Pasta al gorgonzola e spinaci",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Chifferi rigati, épinard, noisettes hachées, sauce gorgonzola-épinard."
-        },
-        {
-          "id": "cojean-curry-vert-de-legumes-riz-pilaf",
-          "name": "Curry vert de légumes & riz pilaf",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -317,16 +439,58 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
+          "description": "Crevette aquaculture responsable, nouille de riz, shiitake, champignon de Paris, edamame, graine de courge, sauce panang citronnelle-paprika au lait de coco."
+        },
+        {
+          "id": "cojean-poulet-aux-morilles-fondue-de-poireau-et-puree-de-pomme-de-t",
+          "name": "Poulet aux morilles, fondue de poireau et purée de pomme de terre",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Poulet français, fondue de poireaux, purée de pomme de terre, sauce morille et vin blanc."
+        },
+        {
+          "id": "cojean-brocolis-roti-sauce-au-yaourt",
+          "name": "Brocolis rôti , sauce au yaourt",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
           "tags": [
-            "vegan"
+            "vegetarien"
           ],
-          "description": "Brocoli, edamame, pois chiche, pousse d'épinard, riz pilaf, sauce au lait de coco, curry vert et basilic thaï."
+          "description": "Brocolis, ciboulette, sauce yaourt-citron."
         },
         {
-          "id": "cojean-cacio-e-pepe-au-broccolini-bacon",
-          "name": "Cacio e pepe au broccolini & bacon",
+          "id": "cojean-chou-fleur-roti-aux-epices-sauce-citron-feta",
+          "name": "Chou fleur rôti aux épices, sauce citron feta",
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -336,18 +500,21 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Tagliatelles, broccolini, bacon crispy sans nitrite ajouté, sauce parmesan pecorino poivre noir."
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Chou-fleur rôti au curry, sauce citron-feta-sésame."
         },
         {
-          "id": "cojean-coquillette-poulet-creme",
-          "name": "Coquillette & poulet crémé",
+          "id": "cojean-potimarron-roti-sauce-epicee",
+          "name": "Potimarron rôti, sauce épicée",
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -357,12 +524,15 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Poulet français, coquillettes, cheddar, champignon de Paris, oignon rissolé, sauce crémée à l'estragon & persil plat."
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Potimarron, crème zaatar et piment."
         },
         {
           "id": "cojean-oeufs-brouilles-cheddar-fines-herbes",
@@ -410,8 +580,8 @@
           "description": "Œufs brouillés aux œufs plein air, saumon fumé aquaculture responsable, crème à la ciboulette."
         },
         {
-          "id": "cojean-oeufs-brouilles-champignons-fines-herbes",
-          "name": "Œufs brouillés champignons & fines herbes",
+          "id": "cojean-oeufs-brouilles-creme-a-la-truffe-d-ete-fines-herbes",
+          "name": "Œufs brouillés crème à la truffe d'été & fines herbes",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -431,58 +601,13 @@
           "tags": [
             "vegetarien"
           ],
-          "description": "Œufs brouillés aux œufs plein air, champignons de Paris, crème à la ciboulette."
+          "description": "Œufs brouillés aux œufs plein air, crème à la truffe d'été et ciboulette."
         }
       ]
     },
     {
-      "category": "NOS SALADES FRAÎCHES",
+      "category": "SALADES DE SAISON",
       "dishes": [
-        {
-          "id": "cojean-caesar",
-          "name": "Caesar",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Pousses d'épinard, poulet français grillé aux épices, parmesan AOP, crackers, bacon crispy sans nitrite ajouté, sauce caesar."
-        },
-        {
-          "id": "cojean-bufala-pasta-verde",
-          "name": "Bufala pasta verde",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Chifferi rigati, mozzarella di bufala, potimarron bio, carotte rôtie, pesto de roquette, concassé de tomate, pousse d'épinard, pignons de pin."
-        },
         {
           "id": "cojean-taboule-au-poulet-curry-doux-yaourt-grec-citronne",
           "name": "Taboulé au poulet curry doux & yaourt grec citronné",
@@ -505,18 +630,84 @@
           "description": "Poulet français mariné au curry doux, boulgour, patate douce, chou-fleur, pois chiche grillé Haute Valeur Environnementale, cranberry, roquette, persil, sauce yaourt grec citronnée, huile d'olive, sriracha, curry doux."
         },
         {
-          "id": "cojean-red-superfood-salad",
-          "name": "Red superfood salad",
+          "id": "cojean-salade-conchiglioni-au-poulet-et-champignons",
+          "name": "Salade conchiglioni au poulet et champignons",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Poulet français mariné aux épices, conchiglioni, pousses d'épinard, grenade, sauce skyr-champignon."
+        },
+        {
+          "id": "cojean-asian-noodle-salad",
+          "name": "Asian noodle salad",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Poulet français grillé, pâte soba, carotte, chou vert, edamame, sésame doré, vinaigrette sésame & sauce soja."
+        },
+        {
+          "id": "cojean-yellow-superfood-salad",
+          "name": "Yellow superfood salad",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Mélange de quinoa blanc et d’amarante noire français du Berry, carottes croquantes, brocolis, pois maraîchers et fèves, amandes torréfiées, houmous de lentille corail au curcuma et cumin, et une sauce soja et basilic."
+        },
+        {
+          "id": "cojean-winter-glow-salad",
+          "name": "Winter glow salad",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "present",
             "sulfites": "present",
@@ -526,135 +717,66 @@
           "tags": [
             "vegan"
           ],
-          "description": "Quinoa blanc, amarante noire & lentille verte Haute Valeur Environnementale, chou rouge, brocoli, persil, moutarde à l'ancienne, grenade & houmous de betterave."
+          "description": "Perles de blé, carotte rôtie, pois chiche, fenouil, pickles d'oignon, amandes effilées, framboises, curry doux, sauce coco sésame."
         },
         {
-          "id": "cojean-crevettes-spaghetti-a-l-encre-de-seiche-a-l-arrabiata",
-          "name": "Crevettes, spaghetti à l'encre de seiche à l'arrabiata",
+          "id": "cojean-salade-thaie-aux-crevettes",
+          "name": "Salade thaïe aux crevettes",
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "present",
             "oeufs": "not_declared",
             "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Crevettes aquaculture responsable marinées au chili, carotte, chou blanc, chou vert, persil, coriandre, sauce thaïe gingembre-sésame-piment de cayenne."
+        },
+        {
+          "id": "cojean-red-fiber-shot",
+          "name": "Red fiber shot",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "not_declared",
+            "moutarde": "present",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
-            "mollusques": "present"
+            "mollusques": "not_declared"
           },
-          "description": "Crevettes aquaculture responsable marinées au piment, spaghetti à l'encre de seiche, sauce arrabiata, avocat frais."
+          "tags": [
+            "vegan"
+          ],
+          "description": "Betterave, grenade, vinaigrette moutarde."
         },
         {
-          "id": "cojean-lentille-beluga-courge-rotie-chou-rouge-feta-grenade",
-          "name": "Lentille beluga, courge rôtie, chou rouge, feta, grenade",
+          "id": "cojean-green-protein-shot",
+          "name": "Green protein shot",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Lentilles beluga, butternut rôti, chou rouge, feta AOP, grenade, roquette, vinaigre de cidre, huile de noix."
-        },
-        {
-          "id": "cojean-barlisotto-aux-champignons",
-          "name": "Barlisotto aux champignons",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Risotto d'orge bio, potiron, champignon de Paris, œuf poché, parmesan AOP, shiso pourpre."
-        },
-        {
-          "id": "cojean-salade-thaie-au-poulet",
-          "name": "Salade thaïe au poulet",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Poulet français mariné, carotte, chou blanc, chou vert, champignons de Paris et shiitake, pousses de bambou, edamame, sauce thaïe gingembre-sésame-piment de cayenne."
-        },
-        {
-          "id": "cojean-soba-pasta-salad",
-          "name": "Soba pasta salad",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Pâte soba, aubergine au miso, chou-fleur, edamame, carotte, champignon de Paris, huile de sésame, sauce soja, sauce pimentée sriracha."
-        },
-        {
-          "id": "cojean-salade-d-oeuf-poche-lentilles",
-          "name": "Salade d'œuf poché & lentilles",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
+            "celeri": "present",
             "moutarde": "present",
             "sesame": "not_declared",
             "sulfites": "present",
@@ -664,85 +786,16 @@
           "tags": [
             "vegetarien"
           ],
-          "description": "Lentilles vertes Haute valeur environnementale, œuf poché plein air, champignons de Paris sautés, grenade."
-        },
-        {
-          "id": "cojean-carotte-rotie-creme-de-feta",
-          "name": "Carotte rôtie & crème de feta",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Carotte rôtie, sauce feta-menthe."
-        },
-        {
-          "id": "cojean-shot-d-omega-3",
-          "name": "Shot d'oméga 3",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Rillettes de sardine, pois chiche grillé, tomate cerise."
+          "description": "Poireaux, noisettes hachées, sauce mimosa."
         }
       ]
     },
     {
-      "category": "NOS SANDWICHS & TOASTES",
+      "category": "SANDWICHS & TOASTES",
       "dishes": [
         {
-          "id": "cojean-toaste-vege-champignons-mozzarella-et-sauce-a-la-truffe-d-et",
-          "name": "Toasté végé champignons, mozzarella et sauce à la truffe d'été",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Champignon de Paris, mozzarella, pousse d'épinard, sauce crémée à la truffe d'été dans un pain bio aux céréales."
-        },
-        {
-          "id": "cojean-toaste-vege-comte-poireau",
-          "name": "Toasté végé comté poireau",
+          "id": "cojean-toaste-vege-champignon-cheddar-sauce-moutarde-a-l-ancienne",
+          "name": "Toasté végé champignon, cheddar, sauce moutarde à l'ancienne",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -762,11 +815,11 @@
           "tags": [
             "vegetarien"
           ],
-          "description": "Fondue de poireau, comté AOP, sauce moutarde dans un pain bio aux céréales."
+          "description": "Champignons sautés, cheddar, pousses d'épinard, sauce moutarde à l'ancienne et ciboulette dans un pain bio aux céréales."
         },
         {
-          "id": "cojean-toaste-club-poulet-comte-moutarde",
-          "name": "Toasté club poulet comté moutarde",
+          "id": "cojean-toaste-club-poulet-cheddar-sauce-au-poivre",
+          "name": "Toasté club poulet cheddar sauce au poivre",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -776,35 +829,35 @@
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
-            "celeri": "present",
+            "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "present",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Poulet français, comté AOP, pousse d'épinard, sauce moutarde & champignon dans un pain bio aux graines de sésame."
+          "description": "Poulet français, tomate confite, cheddar, sauce au poivre dans un pain bio aux graines de sésame."
         },
         {
-          "id": "cojean-toaste-club-dinde-cheddar-curry",
-          "name": "Toasté club dinde cheddar curry",
+          "id": "cojean-toaste-club-poulet-rosso-parmesan",
+          "name": "Toasté club poulet rosso parmesan",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "present",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Filet de dinde française, cheddar rouge, tomate séchée, sauce curry dans un pain bio aux graines de sésame."
+          "description": "Sandwich servi toasté au poulet français, pesto rosso, copeaux de parmesan AOP, tomates séchées & concassée de tomate dans un pain bio aux graines de sésame."
         },
         {
           "id": "cojean-mini-dinde",
@@ -825,11 +878,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Chiffonnade de dinde française sans nitrite ajouté, emmental, tomate cerise, sauce moutarde dans un pain brioché bio multi-graines."
+          "description": "Chiffonnade de dinde française sans nitrite ajouté, emmental, tomate cerise, sauce moutarde dans un pain brioché multi-graines."
         },
         {
-          "id": "cojean-mini-saumon-mimosa-epinard",
-          "name": "Mini saumon mimosa épinard",
+          "id": "cojean-mini-saumon-fromage-frais-amande-ciboulette",
+          "name": "Mini saumon fromage frais amande ciboulette",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -838,19 +891,19 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Saumon fumé aquaculture responsable, œuf mimosa, pousses d'épinard, dans un pain brioché aux graines de pavot."
+          "description": "Saumon fumé aquaculture responsable, pousse d'épinard, sauce crémée à la ciboulette & amande dans un pain brioché aux graines de pavot."
         },
         {
-          "id": "cojean-mini-banh-mi-au-poulet",
-          "name": "Mini banh mi au poulet",
+          "id": "cojean-mini-champignons-grilles-et-sauce-thai-a-la-cacahuete",
+          "name": "Mini champignons grillés et sauce thaï à la cacahuète",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -863,11 +916,14 @@
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Poulet français grillé aux épices, carotte, pickles de concombre, sauce thaïe à la cacahuète et coriandre dans un pain brioché pavot."
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Champignons de Paris, daikon cress, sauce thaïe à la cacahuète dans un pain brioché multi-graines."
         },
         {
           "id": "cojean-mini-mixte",
@@ -912,8 +968,8 @@
           "description": "Tartinade de thon pêche durable, concombre, ciboulette, basilic un pain tradition bio."
         },
         {
-          "id": "cojean-mini-egg-avocado",
-          "name": "Mini egg avocado",
+          "id": "cojean-mini-comte-champignon",
+          "name": "Mini comté champignon",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -926,14 +982,14 @@
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
           "tags": [
             "vegetarien"
           ],
-          "description": "Œuf plein air façon tamago crémeux et pimenté, avocat frais, roquette dans un pain tradition bio."
+          "description": "Comté AOP, roquette, sauce champignon dans un pain tradition bio."
         },
         {
           "id": "cojean-avocado-toast",
@@ -1027,7 +1083,10 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "tags": [
+            "vegan"
+          ]
         },
         {
           "id": "cojean-ananas-blanc",
@@ -1047,7 +1106,10 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "tags": [
+            "vegan"
+          ]
         },
         {
           "id": "cojean-salade-de-fruits-de-saison",
@@ -1068,6 +1130,33 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Mélange de fruits frais coupés."
+        },
+        {
+          "id": "cojean-salade-de-fruits-clementine-kiwi-grenade",
+          "name": "Salade de fruits clémentine kiwi grenade",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
           "description": "Mélange de fruits frais coupés."
         },
         {
@@ -1092,7 +1181,7 @@
           "tags": [
             "vegan"
           ],
-          "description": "Graines de chia françaises du Berry au lait de coco, blue matcha, coulis de fraise, framboise, myrtille."
+          "description": "Graines de chia françaises du Berry au lait de coco bio, spiruline bleue, coulis de fraise, framboise, myrtille."
         },
         {
           "id": "cojean-perle-de-chia-matcha-mangue-passion",
@@ -1140,8 +1229,8 @@
           "description": "Compotée de pomme et poire parfumée à la vanille & crumble. *Produit décongelé"
         },
         {
-          "id": "cojean-crumble-pomme-mandarine-citron-vert",
-          "name": "Crumble pomme mandarine citron vert",
+          "id": "cojean-crumble-pomme-ananas-caramel",
+          "name": "Crumble pomme ananas caramel",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1158,7 +1247,28 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Compotée de pomme mandarine citron vert et crumble. *produit décongelé"
+          "description": "Compotée pomme, ananas, caramel & crumble. *produit décongelé"
+        },
+        {
+          "id": "cojean-crumble-pomme-tonka",
+          "name": "Crumble pomme tonka",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Compotée de pomme et tonka sous un crumble. *produit décongelé"
         },
         {
           "id": "cojean-overnight-muesli-nature",
@@ -1185,8 +1295,8 @@
           "description": "Flocon d'avoine complet bio, noisette torréfiée, pomme granny, lait de coco, framboise."
         },
         {
-          "id": "cojean-overnight-muesli-sesame-noir",
-          "name": "Overnight muesli sésame noir",
+          "id": "cojean-overnight-muesli-praline-amande",
+          "name": "Overnight muesli praliné amande",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1198,7 +1308,7 @@
             "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "present",
+            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1206,7 +1316,7 @@
           "tags": [
             "vegan"
           ],
-          "description": "Flocon d'avoine complet bio, noisette torréfiée, pomme granny, lait de coco, sirop d'agave bio, purée de sésame noir bio, grenade."
+          "description": "Flocon d'avoine complet bio, noisette torréfiée, pomme granny, lait de coco, praliné noisette, sirop d'agave bio, amandes effilées."
         },
         {
           "id": "cojean-fromage-blanc-framboise",
@@ -1230,10 +1340,10 @@
           "description": "Fromage blanc 0% mg, coulis de framboise, framboise."
         },
         {
-          "id": "cojean-fromage-blanc-cassis",
-          "name": "Fromage blanc cassis",
+          "id": "cojean-fromage-blanc-marron-speculoos",
+          "name": "Fromage blanc marron speculoos",
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -1248,7 +1358,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Fromage blanc 0% mg, coulis de cassis, myrtilles."
+          "description": "Fromage blanc 0% mg, crème de marron, brisures de spéculoos."
         },
         {
           "id": "cojean-skyr-yacon-vanille-fruits-frais",
@@ -1356,8 +1466,8 @@
           "description": "Mousse chocolat noir, ganache chocolat praliné & crumble. * produit décongelé"
         },
         {
-          "id": "cojean-delice-praline-facon-paris-brest-petit-dessert",
-          "name": "Délice praliné façon Paris-Brest - petit dessert",
+          "id": "cojean-delice-praline-facon-paris-brest",
+          "name": "Délice praliné façon Paris-Brest",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1446,9 +1556,6 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "tags": [
-            "vegetarien"
-          ],
           "description": "Skyr nature 0%, granola bio amande caramel, myrtille, framboise."
         },
         {
@@ -1470,9 +1577,6 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "tags": [
-            "vegetarien"
-          ],
           "description": "Produit en Loire-Atlantique."
         },
         {
@@ -1494,9 +1598,6 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "tags": [
-            "vegetarien"
-          ],
           "description": "Produit en Loire-Atlantique."
         },
         {
@@ -1518,9 +1619,6 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "tags": [
-            "vegetarien"
-          ],
           "description": "Produit en Loire-Atlantique."
         },
         {
@@ -1844,645 +1942,6 @@
             "vegan"
           ],
           "description": "Raisin*, abricot*, canneberge*, mélange de graines* (tournesol, sésame, lin, courge). *Issu de l'agriculture biologique."
-        },
-        {
-          "id": "cojean-energy-ball-bio-datte-peanut-butter",
-          "name": "ENERGY BALL BIO Datte peanut butter",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Vegan, sans gluten et fabriquée en France."
-        },
-        {
-          "id": "cojean-energy-ball-bio-chocolat-fleur-de-sel",
-          "name": "ENERGY BALL BIO Chocolat fleur de sel",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Vegan, sans gluten et fabriquée en France."
-        }
-      ]
-    },
-    {
-      "category": "JUS PRÉPARÉS MINUTE",
-      "dishes": [
-        {
-          "id": "cojean-after-glow",
-          "name": "After glow",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Ananas, fraise, carotte, collagène."
-        },
-        {
-          "id": "cojean-bodyguard",
-          "name": "Bodyguard",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Fraise, tomate, jus de gingembre, tabasco, huile d'olive, jus d'orange."
-        },
-        {
-          "id": "cojean-glow-elixir",
-          "name": "Glow elixir",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cassis, banane, ube, collagène, blue ginger, jus de pomme."
-        },
-        {
-          "id": "cojean-protein-shake",
-          "name": "Protein shake",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Ananas, banane, kale, whey bio à la vanille, jus d'orange."
-        },
-        {
-          "id": "cojean-whey-to-go",
-          "name": "Whey to go",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Fruits exotiques, lait de coco, pomme, whey bio à la vanille."
-        },
-        {
-          "id": "cojean-10h-du-soir-en-ete",
-          "name": "10h du soir en été",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Ananas, fraise, pomme ou coco."
-        },
-        {
-          "id": "cojean-le-jardin-devaste",
-          "name": "Le jardin dévasté",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Fraise, banane, kiwi, pomme ou coco."
-        },
-        {
-          "id": "cojean-red-vival",
-          "name": "Red vival",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Fraise, framboise, cassis, pomme ou coco."
-        },
-        {
-          "id": "cojean-berry-boost",
-          "name": "Berry boost",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Açaï, framboise, banane, pomme ou coco."
-        },
-        {
-          "id": "cojean-green-power",
-          "name": "Green power",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Epinard, concombre, pomme ou coco."
-        },
-        {
-          "id": "cojean-green-mango",
-          "name": "Green mango",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Epinard, mangue, ananas, gingembre, pomme ou coco."
-        }
-      ]
-    },
-    {
-      "category": "CHIPS & SNACKS",
-      "dishes": [
-        {
-          "id": "cojean-cajou-curry-de-madras",
-          "name": "Cajou curry de Madras",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
-          "id": "cojean-amandes-au-chocolat",
-          "name": "Amandes au chocolat",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Amandes enrobées de chocolat au lait et saupoudrées de cacao. 50% moins sucrées que les amandes chocolat du marché. Fabriquées en France."
-        },
-        {
-          "id": "cojean-bitecone-chocolat-lait",
-          "name": "Bitecone Chocolat Lait",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Mini cônes fourrés au chocolat au lait."
-        },
-        {
-          "id": "cojean-bitecone-chocolat-noisette",
-          "name": "Bitecone Chocolat Noisette",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Mini cônes fourrés au chocolat au lait."
-        }
-      ]
-    },
-    {
-      "category": "PETIT-DEJEUNER",
-      "dishes": [
-        {
-          "id": "cojean-avocado-toast",
-          "name": "Avocado toast",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ],
-          "description": "Avocat, jus de citron vert, coriandre, tabasco, gomasio bio sur une tartine de pain multi-graines."
-        },
-        {
-          "id": "cojean-oeufs-brouilles-cheddar-fines-herbes",
-          "name": "Œufs brouillés cheddar & fines herbes",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Œufs brouillés aux œufs plein air, crème à la ciboulette, cheddar."
-        },
-        {
-          "id": "cojean-oeufs-brouilles-saumon-fines-herbes",
-          "name": "Œufs brouillés saumon & fines herbes",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Œufs brouillés aux œufs plein air, saumon fumé aquaculture responsable, crème à la ciboulette."
-        },
-        {
-          "id": "cojean-oeufs-brouilles-champignons-fines-herbes",
-          "name": "Œufs brouillés champignons & fines herbes",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Œufs brouillés aux œufs plein air, champignons de Paris, crème à la ciboulette."
-        },
-        {
-          "id": "cojean-egg-bun-provolone",
-          "name": "Egg bun provolone",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Omelette aux œufs plein air, provolone, sauce moutarde à l'ancienne, ciboulette dans un pain brioché toasté."
-        },
-        {
-          "id": "cojean-egg-bun-provolone-bacon",
-          "name": "Egg bun provolone & bacon",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "present",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Omelette aux œufs plein air, provolone, bacon sans nitrite ajouté, sauce moutarde à l'ancienne, ciboulette dans un pain brioché toasté."
-        },
-        {
-          "id": "cojean-granola-bowl-proteine",
-          "name": "Granola bowl protéiné",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ],
-          "description": "Skyr nature 0%, granola bio amande caramel, myrtille, framboise."
-        },
-        {
-          "id": "cojean-pain-au-chocolat",
-          "name": "Pain au chocolat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "cojean-croissant",
-          "name": "Croissant",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "cojean-brioche-feuilletee-cannelle",
-          "name": "Brioche feuilletée cannelle",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Une brioche au feuilletage beurré et croustillant révélant le parfum envoûtant de la cannelle."
         }
       ]
     },
@@ -2510,8 +1969,8 @@
           }
         },
         {
-          "id": "cojean-double-expresso",
-          "name": "Double expresso",
+          "id": "cojean-double-expresso-bio",
+          "name": "Double expresso bio",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2630,8 +2089,8 @@
           }
         },
         {
-          "id": "cojean-chicoree-latte-lait-entier",
-          "name": "Chicorée latte (lait entier)",
+          "id": "cojean-chicoree-latte-bio-lait-entier",
+          "name": "Chicorée latte bio (lait entier)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2650,8 +2109,8 @@
           }
         },
         {
-          "id": "cojean-chicoree-latte-boisson-d-avoine",
-          "name": "Chicorée latte (boisson d'avoine)",
+          "id": "cojean-chicoree-latte-bio-boisson-d-avoine",
+          "name": "Chicorée latte bio (boisson d'avoine)",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2670,8 +2129,8 @@
           }
         },
         {
-          "id": "cojean-chicoree-latte-boisson-d-amande",
-          "name": "Chicorée latte (boisson d'amande)",
+          "id": "cojean-chicoree-latte-bio-boisson-d-amande",
+          "name": "Chicorée latte bio (boisson d'amande)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2690,8 +2149,8 @@
           }
         },
         {
-          "id": "cojean-chicoree-latte-boisson-coco",
-          "name": "Chicorée latte (boisson coco)",
+          "id": "cojean-chicoree-latte-bio-boisson-coco",
+          "name": "Chicorée latte bio (boisson coco)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2790,8 +2249,8 @@
           }
         },
         {
-          "id": "cojean-cappuccino-lait-entier",
-          "name": "Cappuccino (lait entier)",
+          "id": "cojean-cappuccino-bio-lait-entier",
+          "name": "Cappuccino bio (lait entier)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2810,8 +2269,8 @@
           }
         },
         {
-          "id": "cojean-cappuccino-boisson-d-avoine",
-          "name": "Cappuccino (boisson d'avoine)",
+          "id": "cojean-cappuccino-bio-boisson-d-avoine",
+          "name": "Cappuccino bio (boisson d'avoine)",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2830,8 +2289,8 @@
           }
         },
         {
-          "id": "cojean-cappuccino-boisson-d-amande",
-          "name": "Cappuccino (boisson d'amande)",
+          "id": "cojean-cappuccino-bio-boisson-d-amande",
+          "name": "Cappuccino bio (boisson d'amande)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2850,8 +2309,8 @@
           }
         },
         {
-          "id": "cojean-cappuccino-boisson-coco",
-          "name": "Cappuccino (boisson coco)",
+          "id": "cojean-cappuccino-bio-boisson-coco",
+          "name": "Cappuccino bio (boisson coco)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2870,8 +2329,8 @@
           }
         },
         {
-          "id": "cojean-flat-white-lait-entier",
-          "name": "Flat white (lait entier)",
+          "id": "cojean-flat-white-bio-lait-entier",
+          "name": "Flat white bio (lait entier)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2890,8 +2349,8 @@
           }
         },
         {
-          "id": "cojean-flat-white-boisson-d-avoine",
-          "name": "Flat white (boisson d'avoine)",
+          "id": "cojean-flat-white-bio-boisson-d-avoine",
+          "name": "Flat white bio (boisson d'avoine)",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2910,8 +2369,8 @@
           }
         },
         {
-          "id": "cojean-flat-white-boisson-d-amande",
-          "name": "Flat white (boisson d'amande)",
+          "id": "cojean-flat-white-bio-boisson-d-amande",
+          "name": "Flat white bio (boisson d'amande)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -2930,8 +2389,8 @@
           }
         },
         {
-          "id": "cojean-flat-white-boisson-coco",
-          "name": "Flat white (boisson coco)",
+          "id": "cojean-flat-white-bio-boisson-coco",
+          "name": "Flat white bio (boisson coco)",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -3608,6 +3067,743 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-lait-entier",
+          "name": "Praliné matcha latte (lait entier)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-boisson-d-avoine",
+          "name": "Praliné matcha latte (boisson d'avoine)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-boisson-d-amande",
+          "name": "Praliné matcha latte (boisson d'amande)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-boisson-coco",
+          "name": "Praliné matcha latte (boisson coco)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "CHIPS & SNACKS",
+      "dishes": [
+        {
+          "id": "cojean-energy-ball-bio-cookie-dough",
+          "name": "Energy ball BIO Cookie dough",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "id": "cojean-energy-ball-bio-datte-peanut-butter",
+          "name": "Energy ball BIO Datte peanut butter",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "id": "cojean-energy-ball-bio-blue-matcha",
+          "name": "Energy ball BIO Blue matcha",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "id": "cojean-amandes-au-chocolat",
+          "name": "Amandes au chocolat",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Amandes enrobées de chocolat au lait et saupoudrées de cacao. 50% moins sucrées que les amandes chocolat du marché. Fabriquées en France."
+        },
+        {
+          "id": "cojean-bitecone-chocolat-lait",
+          "name": "Bitecone Chocolat Lait",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Mini cônes fourrés au chocolat au lait."
+        },
+        {
+          "id": "cojean-bitecone-chocolat-noisette",
+          "name": "Bitecone Chocolat Noisette",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Mini cônes fourrés au chocolat au lait."
+        },
+        {
+          "id": "cojean-cajou-curry-de-madras",
+          "name": "Cajou curry de Madras",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "JUS PRÉPARÉS MINUTE",
+      "dishes": [
+        {
+          "id": "cojean-after-glow",
+          "name": "After glow",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Ananas, fraise, carotte, collagène."
+        },
+        {
+          "id": "cojean-bodyguard",
+          "name": "Bodyguard",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Fraise, tomate, jus de gingembre, tabasco, huile d'olive, jus d'orange."
+        },
+        {
+          "id": "cojean-glow-elixir",
+          "name": "Glow elixir",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Cassis, banane, ube, collagène, blue ginger, jus de pomme."
+        },
+        {
+          "id": "cojean-protein-shake",
+          "name": "Protein shake",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Ananas, banane, kale, whey bio à la vanille, jus d'orange."
+        },
+        {
+          "id": "cojean-whey-to-go",
+          "name": "Whey to go",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Fruits exotiques, lait de coco, pomme, whey bio à la vanille."
+        },
+        {
+          "id": "cojean-10h-du-soir-en-ete",
+          "name": "10h du soir en été",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Ananas, fraise, pomme ou coco."
+        },
+        {
+          "id": "cojean-le-jardin-devaste",
+          "name": "Le jardin dévasté",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Fraise, banane, kiwi, pomme ou coco."
+        },
+        {
+          "id": "cojean-red-vival",
+          "name": "Red vival",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Fraise, framboise, cassis, pomme ou coco."
+        },
+        {
+          "id": "cojean-berry-boost",
+          "name": "Berry boost",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Açaï, framboise, banane, pomme ou coco."
+        },
+        {
+          "id": "cojean-green-power",
+          "name": "Green power",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Epinard, concombre, pomme ou coco."
+        },
+        {
+          "id": "cojean-green-mango",
+          "name": "Green mango",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Epinard, mangue, ananas, gingembre, pomme ou coco."
+        }
+      ]
+    },
+    {
+      "category": "PETIT-DEJEUNER",
+      "dishes": [
+        {
+          "id": "cojean-avocado-toast",
+          "name": "Avocado toast",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ],
+          "description": "Avocat, jus de citron vert, coriandre, tabasco, gomasio bio sur une tartine de pain multi-graines."
+        },
+        {
+          "id": "cojean-oeufs-brouilles-cheddar-fines-herbes",
+          "name": "Œufs brouillés cheddar & fines herbes",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Œufs brouillés aux œufs plein air, crème à la ciboulette, cheddar."
+        },
+        {
+          "id": "cojean-oeufs-brouilles-saumon-fines-herbes",
+          "name": "Œufs brouillés saumon & fines herbes",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Œufs brouillés aux œufs plein air, saumon fumé aquaculture responsable, crème à la ciboulette."
+        },
+        {
+          "id": "cojean-oeufs-brouilles-creme-a-la-truffe-d-ete-fines-herbes",
+          "name": "Œufs brouillés crème à la truffe d'été & fines herbes",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Œufs brouillés aux œufs plein air, crème à la truffe d'été et ciboulette."
+        },
+        {
+          "id": "cojean-egg-bun-provolone",
+          "name": "Egg bun provolone",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ],
+          "description": "Omelette aux œufs plein air, provolone, sauce moutarde à l'ancienne, ciboulette dans un pain brioché toasté."
+        },
+        {
+          "id": "cojean-egg-bun-provolone-bacon",
+          "name": "Egg bun provolone & bacon",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Omelette aux œufs plein air, provolone, bacon sans nitrite ajouté, sauce moutarde à l'ancienne, ciboulette dans un pain brioché toasté."
+        },
+        {
+          "id": "cojean-granola-bowl-proteine",
+          "name": "Granola bowl protéiné",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Skyr nature 0%, granola bio amande caramel, myrtille, framboise."
+        },
+        {
+          "id": "cojean-pain-au-chocolat",
+          "name": "Pain au chocolat",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-croissant",
+          "name": "Croissant",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-brioche-feuilletee-cannelle",
+          "name": "Brioche feuilletée cannelle",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une brioche au feuilletage beurré et croustillant révélant le parfum envoûtant de la cannelle."
         }
       ]
     },
@@ -4182,6 +4378,166 @@
           "name": "Praliné macchiato glacé (boisson d'amande)",
           "allergens": {
             "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-vanille-peanut-butter-latte-glace-bio-lait-entier",
+          "name": "Vanille peanut butter latte glacé bio (lait entier)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-vanille-peanut-butter-latte-glace-bio-boisson-d-avoine",
+          "name": "Vanille peanut butter latte glacé bio (boisson d'avoine)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-vanille-peanut-butter-latte-glace-bio-boisson-d-amande",
+          "name": "Vanille peanut butter latte glacé bio (boisson d'amande)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-vanille-peanut-butter-latte-glace-bio-boisson-coco",
+          "name": "Vanille peanut butter latte glacé bio (boisson coco)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-glace-lait-entier",
+          "name": "Praliné matcha latte glacé (lait entier)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-glace-boisson-d-avoine",
+          "name": "Praliné matcha latte glacé (boisson d'avoine)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-glace-boisson-d-amande",
+          "name": "Praliné matcha latte glacé (boisson d'amande)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "cojean-praline-matcha-latte-glace-boisson-coco",
+          "name": "Praliné matcha latte glacé (boisson coco)",
+          "allergens": {
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",

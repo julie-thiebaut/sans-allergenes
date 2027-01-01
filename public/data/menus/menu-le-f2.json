@@ -6,10 +6,30 @@
       "category": "Entrées",
       "dishes": [
         {
-          "id": "le-f2-veloute-de-butternut",
-          "name": "Velouté de butternut",
-          "description": "Éclats de marrons glacés.",
-          "price": 8,
+          "id": "le-f2-quiche-aux-fromages-facon-tartiflette",
+          "name": "Quiche aux fromages façon tartiflette",
+          "price": 9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "le-f2-veloute-de-panais-a-l-huile-de-roquette",
+          "name": "Velouté de panais à l'huile de roquette",
+          "price": 9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -18,7 +38,7 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -99,9 +119,9 @@
       "category": "Plats",
       "dishes": [
         {
-          "id": "le-f2-croziflette-savoyarde-gourmande",
-          "name": "Croziflette savoyarde gourmande",
-          "description": "14,80 € ou 19 €.",
+          "id": "le-f2-pave-de-cabillaud-roti-a-l-huile-de-noix",
+          "name": "Pavé de cabillaud rôti à l'huile de noix",
+          "description": "Riz pilaf, émulsion de crustacés. 14,80 € ou 19 €.",
           "price": 14.8,
           "allergens": {
             "gluten": "present",
@@ -121,37 +141,14 @@
           }
         },
         {
-          "id": "le-f2-veloute-de-butternut-en-plat",
-          "name": "Velouté de butternut, en plat",
-          "description": "Éclats de marrons glacés. 14,80 € ou 19 €.",
-          "price": 14.8,
+          "id": "le-f2-veloute-de-panais-a-l-huile-de-roquette-en-plat",
+          "name": "Velouté de panais à l'huile de roquette, en plat",
+          "price": 16,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "le-f2-pave-de-sandre",
-          "name": "Pavé de sandre",
-          "description": "Riz basmati, jus de crustacés. 14,80 € ou 19 €.",
-          "price": 14.8,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "present",
-            "oeufs": "not_declared",
-            "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
@@ -187,22 +184,22 @@
           }
         },
         {
-          "id": "le-f2-coquillettes-a-la-creme-forestiere-truffee",
-          "name": "Coquillettes à la crème forestière truffée",
-          "description": "Dés de jambon blanc.",
-          "price": 21,
+          "id": "le-f2-burger-du-f2",
+          "name": "Burger du F2",
+          "description": "Steak façon bouchère 150 g, reblochon, compotée d'oignons au cumin, bacon, sauce tartare.",
+          "price": 19.5,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
-            "arachides": "not_declared",
+            "arachides": "present",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -217,73 +214,7 @@
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "le-f2-supreme-de-volaille-aux-ecrevisses",
-          "name": "Suprême de volaille aux écrevisses",
-          "description": "Riz basmati.",
-          "price": 23,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "present",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "le-f2-poulpe-grille-a-la-plancha",
-          "name": "Poulpe grillé à la plancha",
-          "description": "Riz basmati, huile vierge épicée.",
-          "price": 28,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        },
-        {
-          "id": "le-f2-cote-de-boeuf-charolaise",
-          "name": "Côte de bœuf charolaise",
-          "description": "À partager pour 2 personnes, 1 kg, frites fraîches et salade verte.",
-          "price": 95,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
+            "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
@@ -297,12 +228,35 @@
           }
         },
         {
-          "id": "le-f2-faux-filet-de-boeuf",
-          "name": "Faux-filet de bœuf",
-          "description": "Crème forestière truffée, pommes de terre grenaille.",
+          "id": "le-f2-le-chapon",
+          "name": "Le Chapon",
+          "description": "Sauce crème aux morilles, gratin dauphinois.",
+          "price": 28,
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "le-f2-vol-au-vent-aux-saint-jacques",
+          "name": "Vol-au-vent aux Saint-Jacques",
+          "description": "Crémeux de panais, sommité de brocoli, sauce beurre blanc aux œufs de lompe.",
+          "price": 29,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
@@ -311,6 +265,50 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        },
+        {
+          "id": "le-f2-filet-de-boeuf-facon-rossini",
+          "name": "Filet de bœuf façon Rossini",
+          "description": "160 g. Crème de morilles, gratin dauphinois.",
+          "price": 35,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "le-f2-cote-de-boeuf-charolaise",
+          "name": "Côte de bœuf charolaise",
+          "description": "À partager pour 2 personnes, 1 kg, frites fraîches et salade verte.",
+          "price": 95,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
@@ -322,28 +320,6 @@
     {
       "category": "Fromages",
       "dishes": [
-        {
-          "id": "le-f2-demi-saint-marcellin",
-          "name": "Demi saint-marcellin",
-          "description": "Bouquet de jeunes pousses.",
-          "price": 6,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
         {
           "id": "le-f2-assortiment-de-fromages",
           "name": "Assortiment de fromages",
@@ -372,18 +348,19 @@
       "category": "Desserts",
       "dishes": [
         {
-          "id": "le-f2-creme-brulee-a-la-praline-rose",
-          "name": "Crème brûlée à la praline rose",
+          "id": "le-f2-fondant-au-chocolat",
+          "name": "Fondant au chocolat",
+          "description": "Sorbet fruits rouges.",
           "price": 8,
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -393,9 +370,9 @@
           }
         },
         {
-          "id": "le-f2-mi-cuit-au-chocolat",
-          "name": "Mi-cuit au chocolat",
-          "description": "Sorbet framboises.",
+          "id": "le-f2-tarte-fine-aux-pommes",
+          "name": "Tarte fine aux pommes",
+          "description": "Glace vanille Bourbon.",
           "price": 8,
           "allergens": {
             "gluten": "present",

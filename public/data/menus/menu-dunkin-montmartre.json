@@ -153,6 +153,27 @@
           }
         },
         {
+          "id": "dunkin-nitro-tap",
+          "name": "NITRO (TAP)",
+          "description": "Café infusé à froid enrichi à l'azote",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "dunkin-latte-caramel-macchiato-glace-lait-demi-ecreme",
           "name": "LATTE CARAMEL MACCHIATO GLACÉ (lait demi-écrémé)",
           "description": "Lait frais, glaçons, espresso et nappage de caramel",
@@ -458,6 +479,27 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "dunkin-oreo-cloud-latte-lait-demi-ecreme",
+          "name": "OREO CLOUD LATTE (lait demi-écrémé)",
+          "description": "Latte glacé à base d’espresso, de sirop saveur cookie et recouvert Cold Foam et de brisures d’Oreo®",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -1097,26 +1139,6 @@
           }
         },
         {
-          "id": "dunkin-croissant-dinde-fromage",
-          "name": "CROISSANT DINDE FROMAGE",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "dunkin-l-italiano",
           "name": "L’ITALIANO",
           "description": "Bagel Sésame, Pastrami, Mayonnaise,Cornichons et Roquette.",
@@ -1174,27 +1196,6 @@
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "may_contain",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "dunkin-le-nordique",
-          "name": "LE NORDIQUE",
-          "description": "Bagel au saumon fumé, fromage frais, tomates confites et roquette",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "may_contain",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "may_contain",
-            "sesame": "present",
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"

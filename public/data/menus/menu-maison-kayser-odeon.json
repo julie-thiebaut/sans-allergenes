@@ -201,6 +201,28 @@
           "description": "Une petite brioche aux pralines roses à base de beurre et de bons œufs pour un en-cas croquant et moelleux à la fois."
         },
         {
+          "id": "kayser-461725",
+          "name": "Briochette au sucre",
+          "price": 1.75,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une briochette ronde et joufflue aux œufs et au bon beurre saupoudrée de gros sucres grains à déguster au petit-déjeuner ou au goûter, nature ou en tartine."
+        },
+        {
           "id": "kayser-461806",
           "name": "Croissant",
           "price": 1.4,
@@ -407,8 +429,189 @@
       ]
     },
     {
+      "category": "Salades",
+      "dishes": [
+        {
+          "id": "kayser-658054",
+          "name": "Grande Salade - Quinoa féta et falafels",
+          "price": 8.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une salade gourmande et généreuse qui associe un mélange de quinoa blanc et rouge, des falafels à la betterave parfumés au cumin et à la coriandre, et de la feta."
+        },
+        {
+          "id": "kayser-461991",
+          "name": "Pasta sauce cocktail",
+          "price": 8.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une recette gourmande et adorée."
+        },
+        {
+          "id": "kayser-461996",
+          "name": "Petite Salade - Carottes Râpées",
+          "price": 4.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une petite salade de carottes fraiches et râpées par nos soins à déguster seul avec un dessert ou en légume d'accompagnement d'un sandwich."
+        },
+        {
+          "id": "kayser-461829",
+          "name": "César Poulet",
+          "price": 8.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une belle salade de poulet, romaine, parmesan, œuf poché, sauce césar et croûtons."
+        },
+        {
+          "id": "kayser-658092",
+          "name": "Petite Salade - Houmous lentille œuf poché",
+          "price": 5.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une salade gourmande et généreuse qui associe un mélange de quinoa blanc et rouge, des falafels à la betterave parfumés au cumin et à la coriandre, et de la feta."
+        },
+        {
+          "id": "kayser-658093",
+          "name": "Petite Salade - du Nil",
+          "price": 5.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une salade fraîche aux saveurs orientales, à base de semoule et de feta."
+        }
+      ]
+    },
+    {
       "category": "Quiches et plats",
       "dishes": [
+        {
+          "id": "kayser-462028",
+          "name": "Quiche Chèvre Epinard - Individuelle",
+          "price": 5.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le savoir-faire de la Maison Kayser dans sa version salée, une quiche onctueuse composée d'épinard et de chèvre."
+        },
+        {
+          "id": "kayser-462030",
+          "name": "Quiche Lorraine - Individuelle",
+          "price": 5.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "La traditionnelle quiche lorraine aux lardons au format individuel."
+        },
         {
           "id": "kayser-461944",
           "name": "Mini gnocchi - Sauce pomodorina",
@@ -688,28 +891,6 @@
           "description": "Cette précieuse collection de six délicatesses françaises vous fera découvrir l'authentique saveur de la tradition pâtissière."
         },
         {
-          "id": "kayser-461727",
-          "name": "Brownie",
-          "price": 3.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Savourez le vrai brownie américain par Maison Kayser."
-        },
-        {
           "id": "kayser-461799",
           "name": "Cookie Chocolat Noir",
           "price": 3.5,
@@ -796,6 +977,28 @@
             "mollusques": "not_declared"
           },
           "description": "Savourez le cannelé Maison Kayser."
+        },
+        {
+          "id": "kayser-461727",
+          "name": "Brownie",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Savourez le vrai brownie américain par Maison Kayser."
         }
       ]
     },
@@ -823,6 +1026,246 @@
             "mollusques": "not_declared"
           },
           "description": "Une verrine gourmande qui associe une crème cheesecake onctueuse, un caramel fondant et le croquant des spéculoos parfumés à la cannelle."
+        }
+      ]
+    },
+    {
+      "category": "Fêtes",
+      "dishes": [
+        {
+          "id": "kayser-562906",
+          "name": "Buchette - Éric Kayser",
+          "price": 6.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-669266",
+          "name": "Bûche roulée Linzer - 6 parts",
+          "price": 35,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-669265",
+          "name": "Bûche roulée Linzer - 4 parts",
+          "price": 25,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-669262",
+          "name": "Bonhomme en pain d’épices",
+          "price": 11.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Avec son sourire et son nœud papillon, le bonhomme pain d’épices est l’une des figures familières de la saison des fêtes."
+        },
+        {
+          "id": "kayser-669280",
+          "name": "Leckerli chocolat noir et lait",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Originaire de Bâle, le leckerli est un petit pain d’épices au miel qui accompagne depuis longtemps les fêtes de fin d’année des deux côtés du Rhin."
+        },
+        {
+          "id": "kayser-669291",
+          "name": "Sachet Bredele Moelleux Amande",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "En Alsace, l’approche des fêtes se reconnaît à l’odeur des bredele qui s’échappe des cuisines."
+        },
+        {
+          "id": "kayser-669293",
+          "name": "Stollen - 200g",
+          "price": 5.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "may_contain",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Originaire d’Allemagne, le stollen accompagne depuis des siècles les semaines qui précèdent les fêtes."
+        },
+        {
+          "id": "kayser-658019",
+          "name": "Bûchette vanille pécan",
+          "price": 6.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-562940",
+          "name": "Galette Frangipane Individuelle",
+          "price": 5.2,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-658017",
+          "name": "Bûchette roulée Linzer",
+          "price": 6.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-658018",
+          "name": "Bûchette roulée exotique",
+          "price": 6.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     }

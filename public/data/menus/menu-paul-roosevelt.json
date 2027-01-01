@@ -6,8 +6,8 @@
       "category": "Produits du moment",
       "dishes": [
         {
-          "id": "paul-la-tartelette-aux-figues",
-          "name": "La tartelette aux figues",
+          "id": "paul-le-cinnamon-roll",
+          "name": "Le cinnamon roll",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -20,27 +20,23 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          },
-          "description": "Un produit composé de fond sucré, crème pâtissière, frangipane, figues fraîches et nappage abricot.",
-          "tags": [
-            "vegetarien"
-          ]
+          }
         },
         {
-          "id": "paul-le-fromage-aux-figues",
-          "name": "Le fromage aux figues",
+          "id": "paul-la-galette-frangipane-individuelle",
+          "name": "La galette frangipane individuelle",
           "allergens": {
-            "gluten": "not_declared",
+            "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -48,7 +44,6 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Un dessert à base de fromage blanc et de compotée de figues.",
           "tags": [
             "vegetarien"
           ]
@@ -127,15 +122,15 @@
           ]
         },
         {
-          "id": "paul-la-gourmandise",
-          "name": "La gourmandise",
+          "id": "paul-l-escargot-aux-raisins",
+          "name": "L'escargot aux raisins",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -145,7 +140,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Nos gourmandises sont composées de pâte feuilletée, de crème pâtissière, et de pépites de chocolat.",
+          "description": "Ces viennoiseries sont composées de pâte feuilletée, raisins secs, crème pâtissière et fondant blanc.",
           "tags": [
             "vegetarien"
           ]
@@ -175,78 +170,6 @@
           ]
         },
         {
-          "id": "paul-l-escargot-aux-raisins",
-          "name": "L'escargot aux raisins",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Ces viennoiseries sont composées de pâte feuilletée, raisins secs, crème pâtissière et fondant blanc.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-la-tarte-au-sucre",
-          "name": "La tarte au sucre",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Notre tarte au sucre est composée de pâte briochée, de farine, de beurre, d'œufs, de sucre, de levain, de levure et d'une pointe de sel.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-le-chausson-aux-pommes",
-          "name": "Le chausson aux pommes",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Nos chaussons aux pommes sont composés de pâte feuilletée et de compote de pommes.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
           "id": "paul-le-palmier",
           "name": "Le palmier",
           "allergens": {
@@ -271,32 +194,8 @@
           ]
         },
         {
-          "id": "paul-le-benoiton-aux-pepites-de-chocolat",
-          "name": "Le benoîton aux pépites de chocolat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Ce benoîton est composé de farine origine France, pépites de chocolat, levure, et sel.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-le-croissant-aux-amandes",
-          "name": "Le croissant aux amandes",
+          "id": "paul-le-chausson-aux-pommes",
+          "name": "Le chausson aux pommes",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -305,52 +204,6 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-le-pain-chocolat-aux-amandes",
-          "name": "Le pain chocolat aux amandes",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-le-donut-au-chocolat",
-          "name": "Le donut au chocolat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -359,6 +212,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
+          "description": "Nos chaussons aux pommes sont composés de pâte feuilletée et de compote de pommes.",
           "tags": [
             "vegetarien"
           ]
@@ -456,12 +310,285 @@
           "tags": [
             "vegetarien"
           ]
+        },
+        {
+          "id": "paul-le-benoiton-aux-pepites-de-chocolat",
+          "name": "Le benoîton aux pépites de chocolat",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Ce benoîton est composé de farine origine France, pépites de chocolat, levure, et sel.",
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "paul-la-tarte-au-sucre",
+          "name": "La tarte au sucre",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Notre tarte au sucre est composée de pâte briochée, de farine, de beurre, d'œufs, de sucre, de levain, de levure et d'une pointe de sel.",
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "paul-le-croissant-aux-amandes",
+          "name": "Le croissant aux amandes",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "paul-le-pain-chocolat-aux-amandes",
+          "name": "Le pain chocolat aux amandes",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Pains",
+      "dishes": [
+        {
+          "id": "paul-la-baguette-paul",
+          "name": "La baguette PAUL",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "La baguette PAUL est composée de farine origine France, d'eau, de sel , et de levure.",
+          "tags": [
+            "vegan"
+          ]
         }
       ]
     },
     {
       "category": "Sandwichs, salades et plats",
       "dishes": [
+        {
+          "id": "paul-le-sandwich-dieppois",
+          "name": "Le sandwich dieppois",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le Dieppois est fait à partir d'une baguette composée d'une mayonnaise allégée, thon, feuilles de salade et rondelles de tomate."
+        },
+        {
+          "id": "paul-le-sandwich-mixte",
+          "name": "Le sandwich mixte",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le sandwich mixte se trouve dans une baguette composée de tartinade végétale, de jambon de qualité supérieure, et d'emmental."
+        },
+        {
+          "id": "paul-le-sandwich-graine-poulet",
+          "name": "Le sandwich grainé poulet",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un pain grainé composé de poulet, mayonnaise allégée, moutarde, salade, et tomates."
+        },
+        {
+          "id": "paul-le-sandwich-savoureux",
+          "name": "Le sandwich savoureux",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le sandwich savoureux est élaboré à partir d'une baguette composée de tartinade végétale, rosettes, et cornichons."
+        },
+        {
+          "id": "paul-le-sandwich-montagnard",
+          "name": "Le sandwich montagnard",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Un sandwich élaboré à partir d'une baguette au pavot composée de tomates, coppa, tartinade olive noire, comté AOP et salade."
+        },
+        {
+          "id": "paul-le-sandwich-atlantique",
+          "name": "Le sandwich atlantique",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "L'Atlantique est élaboré à partir d'une baguette aux graines de sésame composée d'une tartinade citron, saumon fumé, feuilles de salade et rondelles de tomate."
+        },
+        {
+          "id": "paul-le-sandwich-tomate-mozzarella",
+          "name": "Le sandwich tomate mozzarella",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Ce sandwich est élaboré à partir d'un pain polka flamand aux 2 olives. Il est composé d'un mélange pesto huile, de rondelles de tomate et de mozzarella, et de feuilles de salade.",
+          "tags": [
+            "vegetarien"
+          ]
+        },
         {
           "id": "paul-la-salade-paul",
           "name": "La salade PAUL",
@@ -484,8 +611,71 @@
           "description": "Une salade composée d'un mélange de salade, radis, carotte, poulet, croutons aillés, fromages râpés, copeaux de parmesan, ciboulette ciselée, et d'une sauce caesar."
         },
         {
-          "id": "paul-la-quiche-lorraine",
-          "name": "La quiche lorraine",
+          "id": "paul-le-sandwich-chaud-poulet-bechamel",
+          "name": "Le sandwich chaud poulet béchamel",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "paul-la-part-de-pizza-poivrons-champignons",
+          "name": "La part de pizza poivrons champignons",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "paul-la-quiche-brocolis-saumon",
+          "name": "La quiche brocolis saumon",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "paul-la-quiche-chevre-courgette",
+          "name": "La quiche chèvre courgette",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -502,7 +692,9 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Nos quiches Lorraine sont cuisinées sur une base de pâte feuilletée, garnie avec un mélange de lait, oeufs, lardons et fromage."
+          "tags": [
+            "vegetarien"
+          ]
         },
         {
           "id": "paul-la-quiche-aux-legumes-individuelle",
@@ -529,49 +721,6 @@
           ]
         },
         {
-          "id": "paul-la-quiche-brocolis-saumon",
-          "name": "La quiche brocolis saumon",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "paul-le-benoiton-aux-olives",
-          "name": "Le benoîton aux olives",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
           "id": "paul-le-bretzel-lardon-gratine",
           "name": "Le bretzel lardon gratiné",
           "allergens": {
@@ -590,6 +739,29 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "paul-le-bretzel-gratine-au-fromage",
+          "name": "Le bretzel gratiné au fromage",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
         },
         {
           "id": "paul-le-benoiton-complet-au-muesli",
@@ -613,12 +785,58 @@
           "tags": [
             "vegan"
           ]
+        },
+        {
+          "id": "paul-le-benoiton-aux-olives",
+          "name": "Le benoîton aux olives",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
         }
       ]
     },
     {
       "category": "Pâtisseries",
       "dishes": [
+        {
+          "id": "paul-le-mini-pain-au-chocolat",
+          "name": "Le mini pain au chocolat",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
         {
           "id": "paul-le-mini-croissant",
           "name": "Le mini croissant",
@@ -662,54 +880,6 @@
             "mollusques": "not_declared"
           },
           "description": "Nos canelés sont composés de sucre, de farine, de lait, d'œufs, de beurre, d'arôme naturel de vanille, et de rhum.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-le-mini-beignet-nature",
-          "name": "Le mini beignet nature",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Ce produit est composé de pâte à beignet. Il ne contient pas d'huile de palme ni de conservateur.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-le-mini-beignet-chocolat",
-          "name": "Le mini beignet chocolat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Pâte à beignet, sans huile de palme, chocolat fondant",
           "tags": [
             "vegetarien"
           ]
@@ -762,78 +932,6 @@
           ]
         },
         {
-          "id": "paul-la-part-de-moelleux-au-chocolat",
-          "name": "La part de moelleux au chocolat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Ce moelleux est composé d'Œufs, de chocolat noir, de beurre, de sucre, de farine, et de cacao en poudre.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-l-eclair-au-chocolat",
-          "name": "L'éclair au chocolat",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cet éclair est composé de pâte à chou, crème pâtissière au chocolat, et de fondant au chocolat.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
-          "id": "paul-la-tartelette-feuilletee-aux-pommes",
-          "name": "La tartelette feuilletée aux pommes",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Cette tartelette est composée de pâte feuilletée et compote de pommes.",
-          "tags": [
-            "vegetarien"
-          ]
-        },
-        {
           "id": "paul-le-millefeuille-nature-individuel",
           "name": "Le millefeuille nature individuel",
           "allergens": {
@@ -879,8 +977,8 @@
           "description": "Cette tartelette est préparée sur un fond de tarte sucré garni de crème au citron."
         },
         {
-          "id": "paul-l-anglaise-aux-abricots",
-          "name": "L'anglaise aux abricots",
+          "id": "paul-la-tartelette-aux-myrtilles",
+          "name": "La tartelette aux myrtilles",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -893,11 +991,11 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Cette pâtisserie à base de pâte feuilletée est composée de crème pâtissière et d'oreillons aux abricots.",
+          "description": "La tartelette aux myrtilles se compose de pâte feuilletée, de myrtilles, d'oeufs, de crème, de sucre et de nappage.",
           "tags": [
             "vegetarien"
           ]
@@ -975,39 +1073,36 @@
           ]
         },
         {
-          "id": "paul-le-millefeuille-framboise-individuel",
-          "name": "Le millefeuille framboise individuel",
+          "id": "paul-le-macaron-framboise",
+          "name": "Le macaron framboise",
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Ce millefeuille aux framboises est composée de pâtes feuilletées caramélisées, d'une crème patissière aromatisée à la vanille, de framboises et d'un nappage.",
-          "tags": [
-            "vegetarien"
-          ]
+          "description": "Les coques de nos macarons sont composées de blanc d'œuf, poudre d'amande, et de sucre. Sa ganache quant à elle est composée de sucre, et de confiture de framboises."
         },
         {
-          "id": "paul-la-tartelette-aux-myrtilles",
-          "name": "La tartelette aux myrtilles",
+          "id": "paul-la-part-de-moelleux-au-chocolat",
+          "name": "La part de moelleux au chocolat",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -1017,7 +1112,7 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "La tartelette aux myrtilles se compose de pâte feuilletée, de myrtilles, d'oeufs, de crème, de sucre et de nappage.",
+          "description": "Ce moelleux est composé d'Œufs, de chocolat noir, de beurre, de sucre, de farine, et de cacao en poudre.",
           "tags": [
             "vegetarien"
           ]
@@ -1045,83 +1140,12 @@
           "tags": [
             "vegetarien"
           ]
-        },
-        {
-          "id": "paul-le-macaron-framboise",
-          "name": "Le macaron framboise",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Les coques de nos macarons sont composées de blanc d'œuf, poudre d'amande, et de sucre. Sa ganache quant à elle est composée de sucre, et de confiture de framboises."
-        }
-      ]
-    },
-    {
-      "category": "Desserts",
-      "dishes": [
-        {
-          "id": "paul-le-fromage-blanc-framboises",
-          "name": "Le fromage blanc framboises",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Notre fromage blanc aux framboises se compose de fromage blanc sans sucre ajouté, et de framboises.",
-          "tags": [
-            "vegetarien"
-          ]
         }
       ]
     },
     {
       "category": "Boissons",
       "dishes": [
-        {
-          "id": "paul-le-double-expresso-8cl",
-          "name": "Le double expresso 8cl",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Toute l'intensité d'un café de caractère. Notre expresso offre des arômes riches et une force équilibrée, surmonté d'une mousse onctueuse et dorée qui témoigne d'une extraction parfaite. Un café court et puissant, idéal pour terminer un repas ou pour une pause à tout moment de la journée. 100% Arabica"
-        },
         {
           "id": "paul-l-expresso-simple-4cl",
           "name": "L'expresso simple 4cl",
@@ -1168,53 +1192,6 @@
           ]
         },
         {
-          "id": "paul-le-the-vert-menthe-20cl",
-          "name": "Le thé vert menthe 20cl",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Une gamme de thés noirs, verts ou parfumés et d'infusions aux notes florales ou fruitées. Servis chauds pour apprécier toute la richesse de leurs arômes.",
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
-          "id": "paul-le-the-vanille-20cl",
-          "name": "Le thé vanille 20cl",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
           "id": "paul-expresso-long-simple",
           "name": "Expresso long simple",
           "allergens": {
@@ -1238,6 +1215,27 @@
         {
           "id": "paul-expresso-long-double",
           "name": "Expresso long double",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Toute l'intensité d'un café de caractère. Notre expresso offre des arômes riches et une force équilibrée, surmonté d'une mousse onctueuse et dorée qui témoigne d'une extraction parfaite. Un café court et puissant, idéal pour terminer un repas ou pour une pause à tout moment de la journée. 100% Arabica"
+        },
+        {
+          "id": "paul-le-double-expresso-8cl",
+          "name": "Le double expresso 8cl",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1297,8 +1295,8 @@
           }
         },
         {
-          "id": "paul-le-cafe-latte-20cl",
-          "name": "Le café latte 20cl",
+          "id": "paul-le-latte-20cl",
+          "name": "Le latte 20cl",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1317,8 +1315,8 @@
           }
         },
         {
-          "id": "paul-le-latte-20cl",
-          "name": "Le latte 20cl",
+          "id": "paul-le-cafe-latte-20cl",
+          "name": "Le café latte 20cl",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1527,6 +1525,53 @@
           "description": "Cette boisson est composée d'onctueux (boisson lactée au cacao et chocolat) et de crème fouettée saupoudrée de cacao"
         },
         {
+          "id": "paul-le-the-vert-menthe-20cl",
+          "name": "Le thé vert menthe 20cl",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une gamme de thés noirs, verts ou parfumés et d'infusions aux notes florales ou fruitées. Servis chauds pour apprécier toute la richesse de leurs arômes.",
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "id": "paul-le-the-vanille-20cl",
+          "name": "Le thé vanille 20cl",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
           "id": "paul-l-onctueux-1-litre",
           "name": "L'onctueux 1 litre",
           "allergens": {
@@ -1550,8 +1595,28 @@
           ]
         },
         {
-          "id": "paul-fuzetea-peche-33cl",
-          "name": "Fuzetea pêche 33cl",
+          "id": "paul-coca-cola-33cl",
+          "name": "Coca-cola 33cl",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "paul-coca-cola-zero-33cl",
+          "name": "Coca-cola Zero 33cl",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1612,6 +1677,26 @@
           "description": "Le Coca-Cola Zero est la boisson préférée des amateurs de cola sans sucre. Avec son goût mythique et sa recette sans sucre, il est idéal pour ceux qui cherchent à limiter leur consommation de sucre tout en se désaltérant. Transportable facilement, vous pouvez l'emporter partout avec vous pour un moment de plaisir à tout moment de la journée. Essayez le Coca-Cola Zero et vivez l'expérience Coca-Cola sans sucres !"
         },
         {
+          "id": "paul-fuzetea-peche-33cl",
+          "name": "Fuzetea pêche 33cl",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "paul-pulco-citronnade-50cl",
           "name": "Pulco citronnade 50cl",
           "allergens": {
@@ -1634,70 +1719,6 @@
           "tags": [
             "vegan"
           ]
-        },
-        {
-          "id": "paul-vittel-50cl",
-          "name": "Vittel 50cl",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Vittel 50cl est une eau minérale naturelle qui provient des Vosges et qui possède une minéralisation unique. Elle est une source de rafraîchissement pour le corps et l'esprit à chaque gorgée. Cette eau s'adapte à tous vos besoins et vous invite à vivre pleinement chaque instant. Que ce soit pour vous accompagner au sport, au bureau, à table ou dans vos déplacements, Vittel 50cl est faite pour vous. Une consommation régulière d'au moins 2 litres d'eau par jour contribue au maintien des fonctions physiques et cognitives normales. Offrez-vous un moment de vitalité et de bien-être avec Vittel !",
-          "tags": [
-            "vegan"
-          ]
-        },
-        {
-          "id": "paul-coca-cola-33cl",
-          "name": "Coca-cola 33cl",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "paul-coca-cola-zero-33cl",
-          "name": "Coca-cola Zero 33cl",
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
         },
         {
           "id": "paul-oasis-tropical-33cl",
@@ -1742,6 +1763,26 @@
         {
           "id": "paul-l-orangina-50cl",
           "name": "L'orangina 50cl",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "paul-schweppes-agrumes-zero-50cl",
+          "name": "Schweppes agrumes zéro 50cl",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1847,6 +1888,30 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "paul-vittel-50cl",
+          "name": "Vittel 50cl",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Vittel 50cl est une eau minérale naturelle qui provient des Vosges et qui possède une minéralisation unique. Elle est une source de rafraîchissement pour le corps et l'esprit à chaque gorgée. Cette eau s'adapte à tous vos besoins et vous invite à vivre pleinement chaque instant. Que ce soit pour vous accompagner au sport, au bureau, à table ou dans vos déplacements, Vittel 50cl est faite pour vous. Une consommation régulière d'au moins 2 litres d'eau par jour contribue au maintien des fonctions physiques et cognitives normales. Offrez-vous un moment de vitalité et de bien-être avec Vittel !",
+          "tags": [
+            "vegan"
+          ]
         },
         {
           "id": "paul-le-frappe-macaron-cafe-40cl",

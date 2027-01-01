@@ -27,16 +27,16 @@
           }
         },
         {
-          "id": "kayser-455715",
-          "name": "Viennoise Chocolat",
-          "price": 2.2,
+          "id": "kayser-455271",
+          "name": "Brioche Mousseline",
+          "price": 4.7,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "present",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -45,7 +45,8 @@
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          }
+          },
+          "description": "Une brioche ronde et joufflue aux œufs et au bon beurre saupoudrée de gros sucres grains à déguster au petit-déjeuner ou au goûter, nature ou en tartine."
         },
         {
           "id": "kayser-455716",
@@ -67,6 +68,28 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "kayser-455272",
+          "name": "Brioche Pralines roses",
+          "price": 5.6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Une brioche aux pralines roses à base de beurre et de bons œufs pour un en-cas croquant et moelleux à la fois."
         },
         {
           "id": "kayser-455529",
@@ -179,28 +202,6 @@
           "description": "Succombez à la gourmandise et laissez-vous emporter par un croissant au délicat feuilletage au levain, garni d'une onctueuse crème d'amandes et parsemé d'amandes effilées."
         },
         {
-          "id": "kayser-455521",
-          "name": "Pain Chocolat Amandes",
-          "price": 2.85,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Succombez à la gourmandise et laissez-vous séduire par un pain au chocolat au délicat feuilletage au levain, garni d'une onctueuse crème d'amandes et parsemé d'amandes effilées."
-        },
-        {
           "id": "kayser-455532",
           "name": "Pain aux Raisins",
           "price": 1.9,
@@ -221,6 +222,49 @@
             "mollusques": "not_declared"
           },
           "description": "Notre pain aux raisins est garni d'une délicate et onctueuse crème pâtissière. Il doit son délicat feuilletage à l'expertise de nos touriers et à notre levain."
+        },
+        {
+          "id": "kayser-455715",
+          "name": "Viennoise Chocolat",
+          "price": 2.2,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-455521",
+          "name": "Pain Chocolat Amandes",
+          "price": 2.85,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Succombez à la gourmandise et laissez-vous séduire par un pain au chocolat au délicat feuilletage au levain, garni d'une onctueuse crème d'amandes et parsemé d'amandes effilées."
         }
       ]
     },
@@ -291,28 +335,6 @@
           }
         },
         {
-          "id": "kayser-620771",
-          "name": "Sandwich de Saison - Focaccina Terra Nova",
-          "price": 6.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Envie d’un sandwich ultra gourmand aux accents méditerranéens ?"
-        },
-        {
           "id": "kayser-620770",
           "name": "Sandwich de Saison - Focaccina Le Brio",
           "price": 6.9,
@@ -333,6 +355,28 @@
             "mollusques": "not_declared"
           },
           "description": "Le sandwich réconfort par excellence : Le Brio marie une crème onctueuse à la MOUTARDE à l’ancienne et au miel, de la dinde fumée, des carottes croquantes et du GRANA PADANO AOP (LAIT), sur une schiacciata moelleuse à l’huile d’olive."
+        },
+        {
+          "id": "kayser-620771",
+          "name": "Sandwich de Saison - Focaccina Terra Nova",
+          "price": 6.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Envie d’un sandwich ultra gourmand aux accents méditerranéens ?"
         }
       ]
     },
@@ -455,6 +499,28 @@
       "category": "Quiches et plats",
       "dishes": [
         {
+          "id": "kayser-572494",
+          "name": "Les chouchous salés du boulanger - Quiche chèvre épinard",
+          "price": 12,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Le savoir-faire de la Maison Kayser dans sa version salée, une quiche onctueuse composée d'épinard et de chèvre à partager en quatre personnes."
+        },
+        {
           "id": "kayser-455581",
           "name": "Quiche Chèvre Epinard - Individuelle",
           "price": 5.4,
@@ -519,6 +585,28 @@
             "mollusques": "not_declared"
           },
           "description": "Une quiche de saison sur une pâte croustillante pur beurre, où la douceur fondante de la courge butternut rencontre le caractère salé et légèrement acidulé de la feta."
+        },
+        {
+          "id": "kayser-572495",
+          "name": "Les chouchous salés du boulanger - Quiche lorraine",
+          "price": 12,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "La traditionnelle quiche lorraine aux lardons à partager en quatre parts gourmandes."
         }
       ]
     },
@@ -746,28 +834,6 @@
           "description": "Le classique de la pâtisserie individuelle dans sa version corsée. La pâte à choux garnie d'un crémeux au café nappée d'un glaçage au café."
         },
         {
-          "id": "kayser-668138",
-          "name": "Eclair mandarine",
-          "price": 4,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Quand l’hiver s’installe, la mandarine apporte sa note vive et ensoleillée sur les étals. Cet éclair en capte toute la fraîcheur."
-        },
-        {
           "id": "kayser-668133",
           "name": "Clafoutis - poire chocolat",
           "price": 3.95,
@@ -788,6 +854,28 @@
             "mollusques": "not_declared"
           },
           "description": "Dessert de grand-mère par excellence, le clafoutis évoque les cuisines familiales et les desserts que l’on partage sans façon."
+        },
+        {
+          "id": "kayser-668138",
+          "name": "Eclair mandarine",
+          "price": 4,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Quand l’hiver s’installe, la mandarine apporte sa note vive et ensoleillée sur les étals. Cet éclair en capte toute la fraîcheur."
         },
         {
           "id": "kayser-455404",
@@ -883,6 +971,28 @@
           "description": "La traditionnelle tarte à l'onctueuse crème au citron sur une pâte sablée aux amandes vous fera fondre."
         },
         {
+          "id": "kayser-511444",
+          "name": "Palais Royal - 4 Parts",
+          "price": 22,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Royal comme cet accord de mousse au chocolat noir, de praliné feuillantine et de biscuit chocolat."
+        },
+        {
           "id": "kayser-647267",
           "name": "Forêt Noire - 4 Parts",
           "price": 22,
@@ -905,9 +1015,9 @@
           "description": "Un grand classique de la pâtisserie revisité : une génoise moelleuse au chocolat, une crème légère au mascarpone et des cerises noires relevées d'une touche de kirsch."
         },
         {
-          "id": "kayser-511444",
-          "name": "Palais Royal - 4 Parts",
-          "price": 22,
+          "id": "kayser-668156",
+          "name": "Tarte Mont Blanc - 6 Parts",
+          "price": 35,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -920,11 +1030,11 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Royal comme cet accord de mousse au chocolat noir, de praliné feuillantine et de biscuit chocolat."
+          "description": "Né au début du XXᵉ siècle, le Mont Blanc doit son nom au sommet enneigé qu'il évoque, avec ses vermicelles de crème de marrons et son nuage de sucre glace."
         },
         {
           "id": "kayser-511445",
@@ -976,6 +1086,50 @@
           "description": "Enrichissez vos repas d’une touche gourmande et croquante. Ce délice de fruits secs torréfiés ne contient ni additifs, ni conservateurs."
         },
         {
+          "id": "kayser-455304",
+          "name": "Cake Marbré pistache - Part (100g)",
+          "price": 3.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Savourez notre cake moelleux où le marbré devient pistache."
+        },
+        {
+          "id": "kayser-455302",
+          "name": "Cake Citron Pavot - Part (100g)",
+          "price": 3.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Parfait pour une pause gourmande, notre cake aux notes acidulées et sucrées est garni de citrons confits et graines de pavot."
+        },
+        {
           "id": "kayser-455494",
           "name": "Mini Financier - Sachet (200g)",
           "price": 9.3,
@@ -998,26 +1152,26 @@
           "description": "Retrouvez nos mini-financiers, ces petites bouchées à la poudre d'amande, emblématiques gourmandises de la Maison Kayser, nature ou parfumées au chocolat et à la pistache."
         },
         {
-          "id": "kayser-572488",
-          "name": "Financier Pistache",
-          "price": 3.6,
+          "id": "kayser-455306",
+          "name": "Cake Pécan Vanille - Part (100g)",
+          "price": 3.1,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Le moelleux de notre financier pistache fait craquer les gourmands."
+          "description": "La noix de pécan et la vanille ont leurs origines sur le continent américain."
         },
         {
           "id": "kayser-455351",
@@ -1040,6 +1194,28 @@
             "mollusques": "not_declared"
           },
           "description": "Craquez pour le fondant de notre cookie au chocolat et noix de pécan. Laissez-vous tenter par cet en-cas ultra gourmand."
+        },
+        {
+          "id": "kayser-455301",
+          "name": "Cake Citron Pavot - Cake (400g)",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Parfait pour une pause gourmande, notre cake aux notes acidulées et sucrées est garni de citrons confits et graines de pavot."
         },
         {
           "id": "kayser-584880",
@@ -1108,9 +1284,9 @@
           "description": "Cette précieuse collection de six délicatesses françaises vous fera découvrir l'authentique saveur de la tradition pâtissière."
         },
         {
-          "id": "kayser-455277",
-          "name": "Brownie",
-          "price": 3.6,
+          "id": "kayser-455303",
+          "name": "Cake Marbré pistache - Cake (400g)",
+          "price": 16,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -1123,11 +1299,33 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Savourez le vrai brownie américain par Maison Kayser."
+          "description": "Savourez notre cake moelleux où le marbré devient pistache."
+        },
+        {
+          "id": "kayser-455305",
+          "name": "Cake Pécan Vanille - Cake (400g)",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "La noix de pécan et la vanille ont leurs origines sur le continent américain."
         },
         {
           "id": "kayser-455309",
@@ -1174,6 +1372,50 @@
           "description": "Craquez pour l'onctuosité de notre cookie au chocolat blanc et noix de macadamia. Laissez-vous tenter par cet en-cas ultra gourmand en chocolat blanc."
         },
         {
+          "id": "kayser-455277",
+          "name": "Brownie",
+          "price": 3.6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Savourez le vrai brownie américain par Maison Kayser."
+        },
+        {
+          "id": "kayser-668144",
+          "name": "Pain d'épices - Cake (400gr)",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Dès les premiers froids, le parfum du pain d’épices annonce l’approche des fêtes."
+        },
+        {
           "id": "kayser-455400",
           "name": "Financier Framboise",
           "price": 3.6,
@@ -1194,6 +1436,28 @@
             "mollusques": "not_declared"
           },
           "description": "Le moelleux de notre financier framboise fait craquer les gourmands."
+        },
+        {
+          "id": "kayser-673782",
+          "name": "Cake aux marrons - Cake (400g)",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Quand les journées raccourcissent et que les fêtes approchent, le marron revient dans les cuisines et sur les tables."
         }
       ]
     },
@@ -1272,6 +1536,27 @@
       "category": "Fêtes",
       "dishes": [
         {
+          "id": "kayser-561588",
+          "name": "Buchette - Éric Kayser",
+          "price": 6.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "kayser-668151",
           "name": "Sachet Bredele Moelleux Amande",
           "price": 9.9,
@@ -1316,48 +1601,88 @@
           "description": "Originaire d’Allemagne, le stollen accompagne depuis des siècles les semaines qui précèdent les fêtes."
         },
         {
-          "id": "kayser-668140",
-          "name": "Leckerli chocolat noir et lait",
-          "price": 9.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "may_contain",
-            "poisson": "not_declared",
-            "arachides": "may_contain",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "may_contain",
-            "sulfites": "may_contain",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          },
-          "description": "Originaire de Bâle, le leckerli est un petit pain d’épices au miel qui accompagne depuis longtemps les fêtes de fin d’année des deux côtés du Rhin."
-        },
-        {
-          "id": "kayser-668145",
-          "name": "Panettone - 500g",
-          "price": 16,
+          "id": "kayser-611837",
+          "name": "Galette Frangipane - 8 parts",
+          "price": 40,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "may_contain",
+            "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "may_contain",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
-            "moutarde": "may_contain",
+            "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
-          },
-          "description": "Venu de Milan, le panettone est devenu l’un des grands rendez-vous des fêtes, bien au-delà de l’Italie. Celui-ci reste fidèle à la recette classique."
+          }
+        },
+        {
+          "id": "kayser-611835",
+          "name": "Galette Frangipane - 4 parts",
+          "price": 22,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-611836",
+          "name": "Galette Frangipane - 6 parts",
+          "price": 30,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-657740",
+          "name": "Bûchette roulée Linzer",
+          "price": 6.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         },
         {
           "id": "kayser-668122",
@@ -1382,26 +1707,48 @@
           "description": "Avec son sourire et son nœud papillon, le bonhomme pain d’épices est l’une des figures familières de la saison des fêtes."
         },
         {
-          "id": "kayser-668146",
-          "name": "Panettone - 1kg",
-          "price": 25,
+          "id": "kayser-668141",
+          "name": "Marrons glacés - Boîte de 9",
+          "price": 28,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
-            "oeufs": "present",
+            "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "may_contain",
-            "lait": "present",
-            "fruits_a_coque": "present",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "may_contain",
+            "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
-          "description": "Venu de Milan, le panettone est devenu l’un des grands rendez-vous des fêtes, bien au-delà de l’Italie."
+          "description": "À l’approche des fêtes, le marron glacé retrouve sa place sur les tables. Confiserie emblématique de la saison, il demande patience et savoir-faire."
+        },
+        {
+          "id": "kayser-668140",
+          "name": "Leckerli chocolat noir et lait",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Originaire de Bâle, le leckerli est un petit pain d’épices au miel qui accompagne depuis longtemps les fêtes de fin d’année des deux côtés du Rhin."
         },
         {
           "id": "kayser-668152",
@@ -1424,6 +1771,71 @@
             "mollusques": "not_declared"
           },
           "description": "Originaire d’Allemagne, le stollen accompagne depuis des siècles les semaines qui précèdent les fêtes."
+        },
+        {
+          "id": "kayser-668126",
+          "name": "Bûche roulée Linzer - 6 parts",
+          "price": 35,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kayser-668150",
+          "name": "Réglette de 5 oursons guimauve",
+          "price": 12,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Petits et grands les reconnaissent au premier coup d’œil. Les oursons guimauve sont une douceur d’enfance qui traverse les générations."
+        },
+        {
+          "id": "kayser-668135",
+          "name": "Coffret 4 gourmandises",
+          "price": 18.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Pendant les fêtes, on aime avoir à portée de main une boîte de douceurs à partager. Ce coffret en réunit quatre, chacune dans son compartiment."
         }
       ]
     }

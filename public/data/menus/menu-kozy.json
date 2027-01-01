@@ -136,7 +136,7 @@
             "fruits_a_coque": "not_declared",
             "celeri": "may_contain",
             "moutarde": "not_declared",
-            "sesame": "may_contain",
+            "sesame": "not_declared",
             "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "may_contain"
@@ -194,8 +194,8 @@
         {
           "id": "kozy-pancakes-fruits-frais",
           "name": "PANCAKES FRUITS FRAIS",
-          "description": "Fruits frais de saison, Noisettes torréfiées,Crème fouettée, Sirop d’érable",
-          "price": 13,
+          "description": "Fruits frais de saison, Crème fouettée, Noisettes & Sirop d&rsquo;érable",
+          "price": 14.5,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -265,7 +265,7 @@
       ]
     },
     {
-      "category": "BREAD",
+      "category": "TOASTS & MELTY",
       "dishes": [
         {
           "id": "kozy-avocado-toast",
@@ -290,10 +290,32 @@
           }
         },
         {
-          "id": "kozy-tartine-potimarron-champignons",
-          "name": "TARTINE POTIMARRON & CHAMPIGNONS",
-          "description": "Ricotta fouettée au potimarron & citron, Potimarron rôtis, Poêlée de champignons, Chou Kale Huile & Citron, Huile de Noisettes, Pickles de graine de moutarde",
-          "price": 15,
+          "id": "kozy-avocado-toast-saumon-fume",
+          "name": "AVOCADO TOAST & SAUMON FUMÉ",
+          "description": "Avocat, Oeuf Poché de plein air, Grenade, Saumon fumé, Dukkah, Sarrasin grillé, Ciboulette, Pain au levain",
+          "price": 17.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kozy-toastie-facon-soupe-a-l-oignon-bacon-jam",
+          "name": "TOASTIE FAÇON SOUPE À L'OIGNON & BACON JAM",
+          "description": "Compotée d&rsquo;oignons au thym, Emmental français, Pickles de moutarde, Bacon, Jam, Ciboulette, dans un pain au levain toasté et gratiné au four",
+          "price": 16,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -302,7 +324,7 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
+            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "not_declared",
@@ -312,9 +334,9 @@
           }
         },
         {
-          "id": "kozy-tartine-potimarron-bacon-champignons",
-          "name": "TARTINE POTIMARRON, BACON & CHAMPIGNONS ​",
-          "description": "Ricotta fouettée au potimarron & citron, Bacon fermier, Potimarron rôtis, Poêlée de champignons, Chou Kale Huile & Citron, Huile de Noisettes, Pickles de graine de moutarde",
+          "id": "kozy-toastie-jambon-de-paris-emmental",
+          "name": "TOASTIE JAMBON DE PARIS EMMENTAL",
+          "description": "Chiffonnade de jambon de Paris, Mornay au sumac, Emmental Français, Parmesan, Pickles de moutarde, Herbes fraiches, dans un pain au levain toasté et gratiné au four",
           "price": 16.5,
           "allergens": {
             "gluten": "present",
@@ -324,75 +346,9 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "kozy-breakfast-egg-bun-rostis",
-          "name": "BREAKFAST EGG BUN RÖSTIS",
-          "description": "Oeufs frais de plein air version mimosa, Pickles de fenouil, Roquette, Röstis de pomme de terre, Potato bun",
-          "price": 15,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "may_contain",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "kozy-breakfast-egg-bun-saumon",
-          "name": "BREAKFAST EGG BUN SAUMON",
-          "description": "Oeufs frais de plein air version mimosa, Pickles de fenouil, Roquette, Saumon fumé, Potato bun",
-          "price": 15,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
-            "moutarde": "present",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "kozy-breakfast-egg-bun-bacon",
-          "name": "BREAKFAST EGG BUN BACON",
-          "description": "Oeufs frais de plein air version mimosa, Pickles de fenouil, Roquette, Bacon, Potato bun",
-          "price": 15,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "present",
+            "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "present",
             "lupin": "not_declared",
@@ -402,19 +358,68 @@
       ]
     },
     {
-      "category": "GAUFRES",
+      "category": "BENNY RÖSTIS",
       "dishes": [
         {
-          "id": "kozy-gaufre-fruits-frais",
-          "name": "GAUFRE FRUITS FRAIS",
-          "description": "Gaufre bien crousti, Fruits frais de saison, Noisettes torréfiées, Crème fouettée, Sirop d’érable",
-          "price": 13,
+          "id": "kozy-benny-parmentier-de-canard",
+          "name": "BENNY PARMENTIER DE CANARD",
+          "description": "Rosti, Duxelle crémée de champignons, Canard effiloché à la moutarde, Poêlée de champignons, Kale, Oeuf poché, Affilae cress, Pickles de moutarde",
+          "price": 16.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kozy-rosti-saumon-fume-oeuf-poche",
+          "name": "ROSTI SAUMON FUMÉ & OEUF POCHÉ",
+          "description": "Rosti, Saumon fumé, Yaourt épais au yuzu, Oeuf poché plein air, Concombre, Sauce pimentée chili cacahuète, Pickles d&rsquo;oignon, Sarrasin grillé, Herbes fraîches",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "BRUNCH",
+      "dishes": [
+        {
+          "id": "kozy-pancakes-chouchou-pommes-d-amour",
+          "name": "PANCAKES CHOUCHOU & POMMES D'AMOUR",
+          "description": "Pancakes moelleux, Amandes Chouchou Signature, Compotée façon pommes d’amour, Praliné cacahuètes & feur de sel, Crème fouettée , Sirop d&rsquo;érable , Sarasin grillé et menthe fraîche.",
+          "price": 14.5,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "present",
-            "arachides": "not_declared",
+            "arachides": "present",
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
@@ -427,87 +432,16 @@
           }
         },
         {
-          "id": "kozy-gaufre-avocat-saumon-fume",
-          "name": "GAUFRE AVOCAT & SAUMON FUMÉ",
-          "description": "Gaufre bien crousti, Saumon fumé, Purée d’avocat, Œuf poché de plein air, Miel épicé maison, Dukkah",
-          "price": 14.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "may_contain",
-            "moutarde": "may_contain",
-            "sesame": "present",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
-      "category": "BRUNCH",
-      "dishes": [
-        {
-          "id": "kozy-pumpkin-spice-pancakes",
-          "name": "PUMPKIN SPICE PANCAKES",
-          "description": "Pancakes moelleux, Sauce Pumpkin Spice, Noix caramélisées, Crème fouettée cardamome et cannelle, Pommes Granny Smith",
+          "id": "kozy-french-brioche-chouchou-pommes-d-amour",
+          "name": "FRENCH BRIOCHE CHOUCHOU & POMMES D'AMOUR",
+          "description": "Pain perdu gourmand,Amandes Chouchou Signature, Compotée façon pommes d’amour, Praliné cacahuètes & feur de sel, Crème fouettée , Sirop d&rsquo;érable , Sarasin grillé et menthe fraîche.",
           "price": 14.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "present",
-            "arachides": "may_contain",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "kozy-pumpkin-spice-french-brioche",
-          "name": "PUMPKIN SPICE FRENCH BRIOCHE",
-          "description": "Pain perdu gourmand,Sauce Pumpkin Spice, Noix caramélisées, Crème fouettée cardamome et cannelle, Pommes Granny Smith",
-          "price": 14.9,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "may_contain",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "kozy-pumpkin-spice-gaufre",
-          "name": "PUMPKIN SPICE GAUFRE",
-          "description": "Crousti Gaufre, Sauce Pumpkin Spice, Noix caramélisées, Crème fouettée cardamome et cannelle, Pommes Granny Smith",
-          "price": 14.5,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "present",
-            "arachides": "may_contain",
+            "arachides": "present",
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
@@ -525,30 +459,120 @@
       "category": "COFFEE",
       "dishes": [
         {
-          "id": "kozy-pumpkin-spice-chai-latte",
-          "name": "PUMPKIN SPICE CHAÏ LATTE",
-          "price": 6.5,
+          "id": "kozy-iced-chouchou-crunch-latte",
+          "name": "ICED CHOUCHOU CRUNCH LATTE",
+          "description": "Sauce Signature Cacahuètes façon Chouchou, Lait & sirop Chouchou, Double shot d’espresso, Cold Foam Vanille, Crumble Chouchou",
+          "price": 6,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
-            "arachides": "not_declared",
+            "arachides": "present",
             "soja": "not_declared",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
         },
         {
-          "id": "kozy-pumpkin-spice-latte",
-          "name": "PUMPKIN SPICE LATTE",
+          "id": "kozy-iced-chouchou-crunch-matcha-latte",
+          "name": "ICED CHOUCHOU CRUNCH MATCHA LATTE",
+          "description": "Sauce Signature Cacahuètes façon Chouchou, Lait & sirop Chouchou, Matcha, Cold Foam Vanille, Crumble Chouchou",
           "price": 6.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kozy-iced-chouchou-crunch-chocolat",
+          "name": "ICED CHOUCHOU CRUNCH CHOCOLAT",
+          "description": "Sauce Signature Cacahuètes façon Chouchou, Lait & sirop Chouchou, Sauce Chocolat, Cold Foam Vanille, Crumble Chouchou",
+          "price": 5.9,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kozy-latte-facon-chouchou",
+          "name": "LATTE FAÇON CHOUCHOU",
+          "description": "Sauce Signature Cacahuètes façon Chouchou, Double shot d&rsquo;espresso, Lait Vapeur, Crumble Chouchou",
+          "price": 6,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kozy-chocolat-chaud-facon-chouchou",
+          "name": "CHOCOLAT CHAUD FAÇON CHOUCHOU",
+          "description": "Sauce Signature Cacahuètes façon Chouchou, Sauce Chocolat, Lait Vapeur, Crumble Chouchou",
+          "price": 5.9,
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kozy-chesnut-cortado",
+          "name": "CHESNUT CORTADO",
+          "description": "Sauce Signature Marron, Lait Vapeur",
+          "price": 5.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -561,7 +585,7 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -659,7 +683,7 @@
         {
           "id": "kozy-cafe-latte",
           "name": "CAFÉ LATTE",
-          "price": 4.5,
+          "price": 4.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -680,7 +704,7 @@
         {
           "id": "kozy-cafe-latte-vanille",
           "name": "CAFÉ LATTE VANILLE",
-          "price": 5,
+          "price": 5.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -701,7 +725,7 @@
         {
           "id": "kozy-cappucino",
           "name": "CAPPUCINO",
-          "price": 4.5,
+          "price": 4.9,
           "allergens": {
             "gluten": "may_contain",
             "crustaces": "not_declared",
@@ -723,7 +747,7 @@
           "id": "kozy-caramel-cortado",
           "name": "CARAMEL CORTADO",
           "description": "Sirop de vanille, lait vapeur, espresso, caramel, un favori Kozy !",
-          "price": 5.5,
+          "price": 5.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -770,7 +794,7 @@
         {
           "id": "kozy-matcha-latte",
           "name": "MATCHA LATTE",
-          "price": 5,
+          "price": 4.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -830,7 +854,7 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -851,7 +875,7 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -885,7 +909,7 @@
         {
           "id": "kozy-iced-latte",
           "name": "ICED LATTE",
-          "price": 4.5,
+          "price": 4.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -906,7 +930,7 @@
         {
           "id": "kozy-iced-latte-vanille",
           "name": "ICED LATTE VANILLE",
-          "price": 5,
+          "price": 5.5,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -927,7 +951,7 @@
         {
           "id": "kozy-iced-caramel-cortado",
           "name": "ICED CARAMEL CORTADO",
-          "price": 5.5,
+          "price": 5.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1100,7 +1124,7 @@
         {
           "id": "kozy-iced-matcha-latte",
           "name": "ICED MATCHA LATTE",
-          "price": 5,
+          "price": 4.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1139,7 +1163,7 @@
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
-            "sulfites": "present",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -1152,7 +1176,7 @@
         {
           "id": "kozy-key-lime-blast",
           "name": "KEY LIME BLAST",
-          "description": "Ananas, Mangue, Citron Vert, Pomme",
+          "description": "Ananas, Mangue, Citron vert, Sucre roux",
           "price": 6.5,
           "allergens": {
             "gluten": "not_declared",
@@ -1174,7 +1198,7 @@
         {
           "id": "kozy-very-berry-tornado",
           "name": "VERY BERRY TORNADO",
-          "description": "Fraise, Cerise, Groseille, Mangue, Pomme",
+          "description": "Fraise, Griotte, Framboise, Mangue, Citron vert, Sucre roux",
           "price": 6.5,
           "allergens": {
             "gluten": "not_declared",
@@ -1222,6 +1246,27 @@
         {
           "id": "kozy-cookie-duo-chocolat-au-lait-noir",
           "name": "COOKIE DUO CHOCOLAT AU LAIT & NOIR",
+          "price": 3.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "kozy-cookie-trio-chocolat",
+          "name": "COOKIE TRIO CHOCOLAT",
           "price": 3.9,
           "allergens": {
             "gluten": "present",

@@ -3,12 +3,33 @@
   "restaurantId": "le-jeroboam-75014",
   "categories": [
     {
-      "category": "LE JERO CHEZ VOUS AUTOMNE 2026 - Entrées",
+      "category": "CARTE D'HIVER 2026-2027 - Entrées",
       "dishes": [
         {
-          "id": "zenchef-934911-croustillants-de-gambas-aux-curry-breton",
-          "name": "Croustillants de gambas aux curry Breton",
-          "price": 12,
+          "id": "zenchef-1400669-tartare-de-daurade-citron-vert-et-kiwi",
+          "name": "Tartare de daurade, citron vert et kiwi",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400671-croustillants-de-gambas-au-curry-breton",
+          "name": "Croustillants de gambas au curry Breton",
+          "price": 16,
           "allergens": {
             "gluten": "present",
             "crustaces": "present",
@@ -27,8 +48,464 @@
           }
         },
         {
-          "id": "zenchef-1091031-tartare-de-thon-au-chocolat-blanc",
-          "name": "Tartare de thon au chocolat blanc",
+          "id": "zenchef-1400673-falafels-a-la-tomme-de-brebis-houmous-et-yaourt-grec",
+          "name": "Falafels à la tomme de brebis, houmous et yaourt grec",
+          "price": 14,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400674-fricassee-d-escargots-de-bourgogne-et-chorizo",
+          "name": "Fricassée d'escargots de Bourgogne et chorizo",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400677-tarte-renversee-de-canard-confit-et-foie-gras",
+          "name": "Tarte renversée de canard confit et foie gras",
+          "price": 15,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400678-sandwich-tiede-a-la-truffe-noire-du-perigord",
+          "name": "Sandwich tiède à la truffe noire du Périgord",
+          "price": 17,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400679-nougat-de-foie-gras-de-canard-fine-gelee-pomme-vert",
+          "name": "Nougat de foie gras de canard, fine gelée pomme vert",
+          "price": 19,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "CARTE D'HIVER 2026-2027 - PLATS",
+      "dishes": [
+        {
+          "id": "zenchef-1400680-noix-de-saint-jacques-grillees-a-la-vanille-bourbon",
+          "name": "Noix de Saint-Jacques grillées à la vanille Bourbon",
+          "price": 29,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400681-saumon-bio-mi-fume-juste-saisi-creme-de-cepes",
+          "name": "Saumon bio mi-fumé, juste saisi crème de cèpes",
+          "price": 25,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400682-poulpe-grillee-jus-au-chorizo",
+          "name": "Poulpe grillée, jus au chorizo",
+          "price": 26,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400683-hamber-gout-bacon-iberique-et-provola",
+          "name": "Hamber'goût, bacon Ibérique et provola",
+          "price": 22,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400684-trofie-tratuffata-mozzarella-et-truffe-noire",
+          "name": "Trofie tratuffata, mozzarella et truffe noire",
+          "price": 26,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400685-magret-de-canard-grille-au-sate-et-cacahuete",
+          "name": "Magret de canard grillé au saté et cacahuète",
+          "price": 24,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400686-veau-de-7h-a-la-truffe-noire-du-perigord",
+          "name": "Veau de 7H à la truffe noire du Périgord",
+          "price": 29,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400687-entrecote-black-angus-beurre-cafe-de-paris",
+          "name": "Entrecôte \"Black Angus\" beurre café de Paris",
+          "price": 31,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "CARTE D'HIVER 2026-2027 - DESSERTS",
+      "dishes": [
+        {
+          "id": "zenchef-1400688-camembert-roti-a-la-truffe-noire-du-perigord",
+          "name": "Camembert rôti à la truffe noire du Périgord",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400689-clementine-curd-sorbet-citron-vert-et-sable-breton",
+          "name": "Clémentine curd, sorbet citron vert et sablé Breton",
+          "price": 11,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400690-mille-feuille-minute-a-la-pistache-glace-pistache",
+          "name": "Mille-feuille minute à la pistache, glace pistache",
+          "price": 11,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400692-gaufre-en-profiteroles-amandes-torrefiees",
+          "name": "Gaufre en profiteroles, amandes torréfiées",
+          "price": 11,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400693-blanc-manger-a-la-vanille-de-tahiti-fruit-de-la-passion",
+          "name": "Blanc-manger à la vanille de Tahiti, fruit de la Passion",
+          "price": 11,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400694-moelleux-poire-chocolat-sorbet-poire",
+          "name": "Moelleux poire-chocolat, sorbet poire",
+          "price": 11,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400695-brioche-facon-pain-perdu-caramel-beurre-sale-pecan",
+          "name": "Brioche façon pain perdu, caramel beurre salé & pécan",
+          "price": 11,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1400696-cafe-tres-gourmand",
+          "name": "Café \"très\" gourmand",
+          "price": 12,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "LE JERO CHEZ VOUS HIVER 2026-2027 - Entrées",
+      "dishes": [
+        {
+          "id": "zenchef-1091031-tartare-de-daurade-citron-vert-et-kiwi",
+          "name": "Tartare de daurade, citron vert et kiwi",
           "price": 12,
           "allergens": {
             "gluten": "not_declared",
@@ -48,38 +525,17 @@
           }
         },
         {
-          "id": "zenchef-1091032-ravioles-de-langoustines-et-sa-bisque",
-          "name": "Ravioles de langoustines et sa bisque",
-          "price": 14,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "present",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-934900-fricassee-d-escargots-de-bourgogne-au-chorizo",
-          "name": "Fricassée d'escargots de Bourgogne au chorizo",
+          "id": "zenchef-934911-croustillants-de-gambas-aux-curry-breton",
+          "name": "Croustillants de gambas aux curry Breton",
           "price": 12,
           "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -111,11 +567,32 @@
           }
         },
         {
-          "id": "zenchef-1167661-cromesquis-de-tete-de-veau-sauce-gribiche",
-          "name": "Cromesquis de tête de veau, sauce gribiche",
+          "id": "zenchef-934900-fricassee-d-escargots-de-bourgogne-au-chorizo",
+          "name": "Fricassée d'escargots de Bourgogne au chorizo",
           "price": 12,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1091033-tarte-renversee-de-canard-confit-et-foie-gras",
+          "name": "Tarte renversée de canard confit et foie gras",
+          "price": 13,
+          "allergens": {
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
@@ -132,8 +609,29 @@
           }
         },
         {
-          "id": "zenchef-1477521-foie-gras-de-canard-en-foret-noire",
-          "name": "Foie gras de canard en forêt noire",
+          "id": "zenchef-1193835-sandwich-tiede-a-la-truffe-noire-du-perigord",
+          "name": "Sandwich tiède à la truffe noire du Périgord",
+          "price": 14,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1114471-nougat-de-foie-gras-de-canard-fine-gelee-de-pomme-verte",
+          "name": "Nougat de foie gras de canard, fine gelée de pomme verte",
           "price": 16,
           "allergens": {
             "gluten": "not_declared",
@@ -155,7 +653,7 @@
       ]
     },
     {
-      "category": "LE JERO CHEZ VOUS AUTOMNE 2026 - Salades",
+      "category": "LE JERO CHEZ VOUS HIVER 2026-2027 - Salades",
       "dishes": [
         {
           "id": "zenchef-934947-salade-vege",
@@ -270,7 +768,7 @@
       ]
     },
     {
-      "category": "LE JERO CHEZ VOUS AUTOMNE 2026 - Burgers",
+      "category": "LE JERO CHEZ VOUS HIVER 2026-2027 - Burgers",
       "dishes": [
         {
           "id": "zenchef-934936-cheeseburger",
@@ -407,7 +905,7 @@
       ]
     },
     {
-      "category": "LE JERO CHEZ VOUS AUTOMNE 2026 - Pâtes",
+      "category": "LE JERO CHEZ VOUS HIVER 2026-2027 - Pâtes",
       "dishes": [
         {
           "id": "zenchef-934935-macaroni-au-veau-confit",
@@ -456,17 +954,38 @@
       ]
     },
     {
-      "category": "LE JERO CHEZ VOUS AUTOMNE 2026 - Plats",
+      "category": "LE JERO CHEZ VOUS HIVER 2026-2027 - Plats",
       "dishes": [
         {
-          "id": "zenchef-934915-noix-de-saint-jacques-grillees-jus-de-crustace",
-          "name": "Noix de Saint-Jacques grillées, jus de crustacé",
+          "id": "zenchef-934915-noix-de-saint-jacques-grillees-a-la-vanille-bourbon",
+          "name": "Noix de Saint-Jacques grillées à la vanille Bourbon",
           "price": 25,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "present",
             "oeufs": "not_declared",
             "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-934916-saumon-mi-fume-juste-saisi-creme-de-cepes",
+          "name": "Saumon mi-fumé, juste saisi crème de cèpes",
+          "price": 22,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "present",
@@ -501,48 +1020,6 @@
           }
         },
         {
-          "id": "zenchef-934916-saumon-mi-fume-juste-saisi-creme-de-cepes",
-          "name": "Saumon mi-fumé, juste saisi crème de cèpes",
-          "price": 22,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1167666-magret-de-canard-grille-sate-cacahuete",
-          "name": "Magret de canard grillé, saté-cacahuète",
-          "price": 21,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
           "id": "zenchef-1062433-trofie-tartufata-mozzarella-et-truffe-noire-du-perigord",
           "name": "Trofie, tartufata, mozzarella et truffe noire du périgord",
           "price": 22,
@@ -564,8 +1041,29 @@
           }
         },
         {
-          "id": "zenchef-1274338-joue-de-boeuf-confite-a-la-perigourdine",
-          "name": "Joue de boeuf confite à la Périgourdine",
+          "id": "zenchef-1167666-magret-de-canard-grille-au-sate-et-cacahuete",
+          "name": "Magret de canard grillé au saté et cacahuète",
+          "price": 21,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1016413-veau-de-7h-a-la-truffe-noire-du-perigord",
+          "name": "Veau de 7H à la truffe noire du Périgord",
           "price": 25,
           "allergens": {
             "gluten": "not_declared",
@@ -574,7 +1072,7 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -608,7 +1106,7 @@
       ]
     },
     {
-      "category": "LE JERO CHEZ VOUS AUTOMNE 2026 - Fromages",
+      "category": "LE JERO CHEZ VOUS HIVER 2026-2027 - Fromages",
       "dishes": [
         {
           "id": "zenchef-934961-camembert-roti-a-la-truffe-noire-de-perigord",
@@ -655,7 +1153,7 @@
       ]
     },
     {
-      "category": "LE JERO CHEZ VOUS AUTOMNE 2026 - Desserts",
+      "category": "LE JERO CHEZ VOUS HIVER 2026-2027 - Desserts",
       "dishes": [
         {
           "id": "zenchef-998363-truffes-au-chocolat-130g",
@@ -700,80 +1198,59 @@
           }
         },
         {
-          "id": "zenchef-1274339-lemon-curd-sable-breton-et-sorbet-ananas",
-          "name": "Lemon curd, sablé Breton et sorbet ananas",
+          "id": "zenchef-1167667-clementine-curd-sorbet-citron-vert-et-sable-breton",
+          "name": "Clémentine curd, sorbet citron vert et sablé Breton",
           "price": 8,
           "allergens": {
             "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1091050-mille-feuille-minute-a-la-vanille-de-bourbon-glace-praline",
-          "name": "Mille feuille minute à la vanille de Bourbon, glace praliné",
-          "price": 8,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1167668-moelleux-potimarron-myrtille-sorbet-myrtille",
-          "name": "Moelleux potimarron-myrtille, sorbet myrtille",
-          "price": 8,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1062437-fondant-chocolat-cacahuete-glace-cacahouete",
-          "name": "Fondant chocolat-cacahuète, glace cacahouète",
-          "price": 8,
-          "allergens": {
-            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1253766-mille-feuille-minute-a-la-pistache-glace-pistache",
+          "name": "Mille-feuille minute à la pistache, glace pistache",
+          "price": 8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "zenchef-1274339-blanc-manger-a-la-vanille-de-tahiti-fruit-de-la-passion",
+          "name": "Blanc-manger à la vanille de Tahiti, fruit de la Passion",
+          "price": 8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -796,504 +1273,6 @@
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
-      "category": "MENU D'AUTOMNE 2026 - Entrées",
-      "dishes": [
-        {
-          "id": "zenchef-1373102-croustillants-de-gambas-au-curry-breton",
-          "name": "Croustillants de gambas au curry Breton",
-          "price": 16,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "present",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373103-tartare-de-thon-au-chocolat-blanc",
-          "name": "Tartare de thon au chocolat blanc",
-          "price": 16,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373104-ravioles-de-langoustines-et-sa-bisque",
-          "name": "Ravioles de langoustines et sa bisque",
-          "price": 17,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "present",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373105-fricassee-d-escargots-de-bourgogne-et-chorizo",
-          "name": "Fricassée d'escargots de Bourgogne et chorizo",
-          "price": 16,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373106-falafels-a-la-tomme-de-brebis-houmous-et-yaourt-grec",
-          "name": "Falafels à la tomme de brebis, houmous et yaourt grec",
-          "price": 15,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373107-cromesquis-de-tete-de-veau-sauce-gribiche",
-          "name": "Cromesquis de tête de veau, sauce gribiche",
-          "price": 15,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373108-foie-gras-de-canard-en-foret-noire",
-          "name": "Foie gras de canard en forêt noire",
-          "price": 19,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
-      "category": "MENU D'AUTOMNE 2026 - PLATS",
-      "dishes": [
-        {
-          "id": "zenchef-1373109-noix-de-saint-jacques-grillees-jus-de-crustace",
-          "name": "Noix de Saint-Jacques grillées, jus de crustacé",
-          "price": 29,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "present",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373110-poulpe-grille-jus-infuse-au-chorizo",
-          "name": "Poulpe grillé, jus infusé au chorizo",
-          "price": 26,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "present"
-          }
-        },
-        {
-          "id": "zenchef-1373111-saumon-mi-fume-juste-saisi-creme-de-cepes",
-          "name": "Saumon mi-fumé, juste saisi crème de cèpes",
-          "price": 25,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "present",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373112-hamber-gout-bacon-iberique-et-provola",
-          "name": "Hamber'goût, bacon Ibérique et provola",
-          "price": 22,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373113-magret-de-canard-grille-sate-cacahuete",
-          "name": "Magret de canard grillé, saté-cacahuéte",
-          "price": 24,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "present",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373114-trofie-tartufata-mozzarella-et-truffe-noire-du-perigord",
-          "name": "Trofie tartufata, mozzarella et truffe noire du Périgord",
-          "price": 26,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373115-joue-de-boeuf-confite-a-la-perigourdine",
-          "name": "Joue de boeuf confite à la Périgourdine",
-          "price": 29,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373116-entrecote-black-angus-beurre-cafe-de-paris",
-          "name": "Entrecôte\"Black Angus\" beurre café de Paris",
-          "price": 31,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        }
-      ]
-    },
-    {
-      "category": "MENU D'AUTOMNE 2026 - DESSERTS",
-      "dishes": [
-        {
-          "id": "zenchef-1373117-camembert-roti-a-la-truffe-noire-du-perigord",
-          "name": "Camembert rôti à la truffe noire du Périgord",
-          "price": 16,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373118-lemon-curd-sable-breton-et-sorbet-ananas",
-          "name": "Lemon curd, sablé Breton et sorbet ananas",
-          "price": 11,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373119-mille-feuille-minute-a-la-vanille-bourbon-glace-praline",
-          "name": "Mille-feuille minute à la vanille Bourbon, glace praliné",
-          "price": 11,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373120-gaufre-en-profiteroles-amandes-torrefiees",
-          "name": "Gaufre en profiteroles, amandes torréfiées",
-          "price": 11,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373121-moelleux-potimarron-myrtille-sorbet-myrtille",
-          "name": "Moelleux potimarron-myrtille, sorbet myrtille",
-          "price": 11,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373122-fondant-chocolat-cacahuete-glace-cacahuete",
-          "name": "Fondant chocolat-cacahuète, glace cacahuète",
-          "price": 11,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373123-brioche-facon-pain-perdu-caramel-au-beurre-sale",
-          "name": "Brioche façon pain-perdu, caramel au beurre salé",
-          "price": 11,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "present",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "zenchef-1373124-cafe-tres-gourmand",
-          "name": "Café \"très\" gourmand",
-          "price": 12,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "not_declared",
-            "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
