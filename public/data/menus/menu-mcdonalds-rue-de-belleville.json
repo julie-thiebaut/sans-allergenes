@@ -6,9 +6,9 @@
       "category": "Nos burgers",
       "dishes": [
         {
-          "id": "mcdonalds-beef-beaufort",
-          "name": "Beef Beaufort",
-          "price": 12,
+          "id": "mcdonalds-secret-santa-beef-burger",
+          "name": "Secret Santa Beef Burger",
+          "price": 10.2,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -20,41 +20,20 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "present",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-chicken-raclette",
-          "name": "Chicken Raclette",
-          "price": 11.1,
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
         },
         {
-          "id": "mcdonalds-duo-fromager",
-          "name": "Duo Fromager",
-          "price": 4.6,
+          "id": "mcdonalds-secret-santa-chicken-burger",
+          "name": "Secret Santa Chicken Burger",
+          "price": 9.5,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
-            "oeufs": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
@@ -62,7 +41,49 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-secret-santa-double-chicken-burger",
+          "name": "Secret Santa Double Chicken Burger",
+          "price": 11.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-secret-santa-double-beef-burger",
+          "name": "Secret Santa Double Beef Burger",
+          "price": 13.2,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -174,6 +195,30 @@
           }
         },
         {
+          "id": "mcdonalds-mcwrap-veggie",
+          "name": "McWrap® Veggie",
+          "price": 7.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
           "id": "mcdonalds-4-veggie-mcplant-nuggets",
           "name": "4 Veggie McPlant® Nuggets",
           "price": 4,
@@ -248,7 +293,7 @@
         {
           "id": "mcdonalds-big-tasty-1-steak-hache",
           "name": "Big Tasty™ - 1 Steak Haché",
-          "price": 9.4,
+          "price": 9.8,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -332,7 +377,7 @@
         {
           "id": "mcdonalds-royal-cheese",
           "name": "Royal Cheese™",
-          "price": 7.8,
+          "price": 7.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -395,7 +440,7 @@
         {
           "id": "mcdonalds-mcwrap-poulet-bacon-new-york",
           "name": "McWrap™ Poulet Bacon & New York",
-          "price": 7.8,
+          "price": 7.9,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -458,7 +503,7 @@
         {
           "id": "mcdonalds-mcfish",
           "name": "McFish™",
-          "price": 2.9,
+          "price": 3,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -479,7 +524,7 @@
         {
           "id": "mcdonalds-p-tit-wrap-ranch",
           "name": "P'tit Wrap Ranch",
-          "price": 2.95,
+          "price": 3,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -500,7 +545,7 @@
         {
           "id": "mcdonalds-hamburger",
           "name": "Hamburger",
-          "price": 2.95,
+          "price": 3,
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -605,12 +650,12 @@
       ]
     },
     {
-      "category": "Nos salades",
+      "category": "Nos frites et sauces",
       "dishes": [
         {
-          "id": "mcdonalds-p-tite-salade",
-          "name": "P'tite Salade",
-          "price": 3.95,
+          "id": "mcdonalds-grande-deluxe-potatoes",
+          "name": "Grande Deluxe Potatoes™",
+          "price": 4.4,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -627,37 +672,11 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
-        }
-      ]
-    },
-    {
-      "category": "Nos frites et sauces",
-      "dishes": [
-        {
-          "id": "mcdonalds-crousties-facon-tartiflette",
-          "name": "Crousties façon Tartiflette",
-          "price": 5.1,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
         },
         {
-          "id": "mcdonalds-crousties-double-sauce-au-reblochon-aop",
-          "name": "Crousties Double Sauce au Reblochon AOP",
-          "price": 5.1,
+          "id": "mcdonalds-moyenne-deluxe-potatoes",
+          "name": "Moyenne Deluxe Potatoes™",
+          "price": 3.9,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -665,49 +684,7 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-mcflavor-fries-facon-tartiflette",
-          "name": "McFlavor® Fries façon Tartiflette",
-          "price": 5.1,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-mcflavor-fries-double-sauce-au-reblochon-aop",
-          "name": "McFlavor® Fries Double Sauce au Reblochon AOP",
-          "price": 5.1,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
+            "lait": "not_declared",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -912,8 +889,8 @@
       "category": "Petite faim",
       "dishes": [
         {
-          "id": "mcdonalds-p-tit-sundae-nappage-myrtille",
-          "name": "P'tit Sundae nappage Myrtille",
+          "id": "mcdonalds-p-tit-sundae-nappage-nocciola",
+          "name": "P'tit Sundae nappage Nocciola",
           "price": 2.95,
           "allergens": {
             "gluten": "not_declared",
@@ -921,9 +898,9 @@
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1085,18 +1062,18 @@
           }
         },
         {
-          "id": "mcdonalds-mcflurry-facon-tarte-myrtille",
-          "name": "McFlurry® façon Tarte Myrtille",
+          "id": "mcdonalds-mcflurry-nocciola-cajou-caramelisee",
+          "name": "McFlurry® Nocciola & Cajou Caramélisée",
           "price": 4.95,
           "allergens": {
-            "gluten": "present",
+            "gluten": "not_declared",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "not_declared",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1106,8 +1083,8 @@
           }
         },
         {
-          "id": "mcdonalds-sundae-nappage-myrtille",
-          "name": "Sundae nappage Myrtille",
+          "id": "mcdonalds-sundae-nappage-nocciola",
+          "name": "Sundae nappage Nocciola",
           "price": 3.95,
           "allergens": {
             "gluten": "not_declared",
@@ -1115,9 +1092,9 @@
             "oeufs": "not_declared",
             "poisson": "not_declared",
             "arachides": "present",
-            "soja": "not_declared",
+            "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "not_declared",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1130,27 +1107,6 @@
           "id": "mcdonalds-sundae-nature",
           "name": "Sundae nature",
           "price": 3.95,
-          "allergens": {
-            "gluten": "not_declared",
-            "crustaces": "not_declared",
-            "oeufs": "not_declared",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "not_declared",
-            "lait": "present",
-            "fruits_a_coque": "not_declared",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "not_declared",
-            "sulfites": "not_declared",
-            "lupin": "not_declared",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "mcdonalds-sundae-affogato",
-          "name": "Sundae Affogato",
-          "price": 4,
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",
@@ -1295,6 +1251,27 @@
           }
         },
         {
+          "id": "mcdonalds-p-tit-glace-saveur-vanille",
+          "name": "P'tit Glacé Saveur Vanille",
+          "price": 2.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "mcdonalds-donut-sucre",
           "name": "Donut Sucré",
           "price": 2.5,
@@ -1321,8 +1298,8 @@
       "category": "McCafé",
       "dishes": [
         {
-          "id": "mcdonalds-ristretto",
-          "name": "Ristretto",
+          "id": "mcdonalds-ristretto-3cl",
+          "name": "Ristretto 3cL",
           "price": 1.5,
           "allergens": {
             "gluten": "not_declared",
@@ -1342,8 +1319,8 @@
           }
         },
         {
-          "id": "mcdonalds-espresso",
-          "name": "Espresso",
+          "id": "mcdonalds-espresso-4-5cl",
+          "name": "Espresso 4,5cL",
           "price": 1.5,
           "allergens": {
             "gluten": "not_declared",
@@ -1363,8 +1340,8 @@
           }
         },
         {
-          "id": "mcdonalds-double-espresso",
-          "name": "Double Espresso",
+          "id": "mcdonalds-double-espresso-6cl",
+          "name": "Double Espresso 6cL",
           "price": 2.5,
           "allergens": {
             "gluten": "not_declared",
@@ -1384,8 +1361,8 @@
           }
         },
         {
-          "id": "mcdonalds-cafe-allonge",
-          "name": "Café Allongé",
+          "id": "mcdonalds-cafe-allonge-18cl",
+          "name": "Café Allongé 18cL",
           "price": 2.3,
           "allergens": {
             "gluten": "not_declared",
@@ -1405,8 +1382,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-cafe-allonge",
-          "name": "Grand Café Allongé",
+          "id": "mcdonalds-cafe-allonge-30cl",
+          "name": "Café Allongé 30cL",
           "price": 3.1,
           "allergens": {
             "gluten": "not_declared",
@@ -1426,8 +1403,8 @@
           }
         },
         {
-          "id": "mcdonalds-cafe-latte",
-          "name": "Café Latte",
+          "id": "mcdonalds-cafe-latte-24cl",
+          "name": "Café Latte 24cL",
           "price": 3,
           "allergens": {
             "gluten": "not_declared",
@@ -1447,8 +1424,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-cafe-latte",
-          "name": "Grand Café Latte",
+          "id": "mcdonalds-cafe-latte-33cl",
+          "name": "Café Latte 33cL",
           "price": 3.8,
           "allergens": {
             "gluten": "not_declared",
@@ -1468,8 +1445,8 @@
           }
         },
         {
-          "id": "mcdonalds-cappuccino",
-          "name": "Cappuccino",
+          "id": "mcdonalds-cappuccino-18cl",
+          "name": "Cappuccino 18cL",
           "price": 3,
           "allergens": {
             "gluten": "not_declared",
@@ -1489,8 +1466,8 @@
           }
         },
         {
-          "id": "mcdonalds-chocolat-chaud",
-          "name": "Chocolat Chaud",
+          "id": "mcdonalds-chocolat-chaud-20cl",
+          "name": "Chocolat Chaud 20cL",
           "price": 3.4,
           "allergens": {
             "gluten": "present",
@@ -1510,8 +1487,8 @@
           }
         },
         {
-          "id": "mcdonalds-grand-chocolat-chaud",
-          "name": "Grand Chocolat Chaud",
+          "id": "mcdonalds-chocolat-chaud-30cl",
+          "name": "Chocolat Chaud 30cL",
           "price": 4.4,
           "allergens": {
             "gluten": "present",
@@ -1526,6 +1503,48 @@
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-chocolat-chaud-gourmand-20cl",
+          "name": "Chocolat Chaud Gourmand 20cL",
+          "price": 4.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-chocolat-chaud-gourmand-30cl",
+          "name": "Chocolat Chaud Gourmand 30cL",
+          "price": 4.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -1748,6 +1767,69 @@
         {
           "id": "mcdonalds-oasis-tropical-sans-sucres-50cl",
           "name": "Oasis® Tropical Sans-Sucres - 50CL",
+          "price": 3.8,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-coca-cola-zero-sucres-saveur-poire-cannelle-25cl",
+          "name": "Coca-Cola® Zéro Sucres saveur Poire Cannelle - 25CL",
+          "price": 2.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-coca-cola-zero-sucres-saveur-poire-cannelle-40cl",
+          "name": "Coca-Cola® Zéro Sucres saveur Poire Cannelle - 40CL",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "mcdonalds-coca-cola-zero-sucres-saveur-poire-cannelle-50cl",
+          "name": "Coca-Cola® Zéro Sucres saveur Poire Cannelle - 50CL",
           "price": 3.8,
           "allergens": {
             "gluten": "not_declared",
