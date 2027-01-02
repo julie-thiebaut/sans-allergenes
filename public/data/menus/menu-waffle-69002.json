@@ -6,6 +6,27 @@
       "category": "Gaufres salées",
       "dishes": [
         {
+          "id": "waffle-gaufres-salees-poulet-saveur-truffe",
+          "name": "Poulet Saveur Truffe",
+          "description": "Poulet*, sauce à la truffe d'été, champignons, gouda, fromage frais, mélange 7 graines (*halal)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "may_contain",
+            "mollusques": "not_declared"
+          }
+        },
+        {
           "id": "waffle-gaufres-salees-poulet-raclette",
           "name": "Poulet Raclette",
           "description": "Cheddar, chutney d'oignons, raclette, poulet, poivre",
@@ -22,27 +43,6 @@
             "moutarde": "not_declared",
             "sesame": "may_contain",
             "sulfites": "may_contain",
-            "lupin": "may_contain",
-            "mollusques": "not_declared"
-          }
-        },
-        {
-          "id": "waffle-gaufres-salees-brunch-bacon",
-          "name": "Brunch Bacon",
-          "description": "Oeuf poché, bacon, fromage frais, cheddar, paprika",
-          "allergens": {
-            "gluten": "present",
-            "crustaces": "not_declared",
-            "oeufs": "present",
-            "poisson": "not_declared",
-            "arachides": "not_declared",
-            "soja": "present",
-            "lait": "present",
-            "fruits_a_coque": "may_contain",
-            "celeri": "not_declared",
-            "moutarde": "not_declared",
-            "sesame": "present",
-            "sulfites": "not_declared",
             "lupin": "may_contain",
             "mollusques": "not_declared"
           }
@@ -158,22 +158,22 @@
       "category": "Gaufres de Liège",
       "dishes": [
         {
-          "id": "waffle-gaufres-de-liege-gaufre-de-liege-mont-blanc",
-          "name": "Gaufre de Liège Mont Blanc",
-          "description": "Nutella®, crème de marrons, crème fouettée sucrée",
+          "id": "waffle-gaufres-de-liege-gaufre-de-liege-merveilleux",
+          "name": "Gaufre de Liège Merveilleux",
+          "description": "Nappage chocolat au lait, gouttes de meringue, crème fouettée sucrée, copeaux de chocolat au lait",
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "present",
             "poisson": "not_declared",
-            "arachides": "may_contain",
+            "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
             "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
-            "moutarde": "may_contain",
+            "moutarde": "not_declared",
             "sesame": "may_contain",
-            "sulfites": "may_contain",
+            "sulfites": "not_declared",
             "lupin": "may_contain",
             "mollusques": "not_declared"
           }

@@ -48,6 +48,28 @@
             "lupin": "not_declared",
             "mollusques": "unknown"
           }
+        },
+        {
+          "id": "wild-lentil-bowl",
+          "name": "Lentil Bowl",
+          "description": "Lentille verte au balsamique, potimarron, carotte, oignon et sauce aux câpres, crème au paprika fumé, épinard et cranberry",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
         }
       ]
     },
@@ -159,6 +181,50 @@
             "celeri": "not_declared",
             "moutarde": "present",
             "sesame": "present",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-avocado-toast-pain-avec-gluten",
+          "name": "Avocado Toast (pain avec gluten)",
+          "description": "Pain aux graines, avocat, roquette, pickles, graines de chanvre et courge, sauce cajou",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-avocado-toast-pain-sans-gluten",
+          "name": "Avocado Toast (pain sans gluten)",
+          "description": "Pain aux graines, avocat, roquette, pickles, graines de chanvre et courge, sauce cajou",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "unknown"
@@ -452,6 +518,50 @@
           "id": "wild-tummy-buddy",
           "name": "Tummy Buddy",
           "description": "Poire, vinaigre de cidre, pomme, citron vert, gingembre. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-keep-it-clean",
+          "name": "Keep it Clean",
+          "description": "Céleri, concombre, gingembre, citron, persil",
+          "price": 7.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "unknown",
+            "oeufs": "unknown",
+            "poisson": "unknown",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "unknown",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "unknown"
+          }
+        },
+        {
+          "id": "wild-better-than-botox",
+          "name": "Better than Botox",
+          "description": "Pomme, concombre, betterave, grenade, aloe vera. Le restaurant déclare ce produit sans aucun des allergènes de sa grille.",
           "price": 7.9,
           "allergens": {
             "gluten": "not_declared",

@@ -721,6 +721,27 @@
           ]
         },
         {
+          "id": "paul-la-quiche-lorraine",
+          "name": "La quiche lorraine",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Nos quiches Lorraine sont cuisinées sur une base de pâte feuilletée, garnie avec un mélange de lait, oeufs, lardons et fromage."
+        },
+        {
           "id": "paul-le-bretzel-lardon-gratine",
           "name": "Le bretzel lardon gratiné",
           "allergens": {
@@ -1137,6 +1158,59 @@
             "mollusques": "not_declared"
           },
           "description": "Ce flan est préparé sur un fond de tarte sucré garni de crème pâtissière à la noix de coco.",
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "paul-la-tartelette-feuilletee-aux-pommes",
+          "name": "La tartelette feuilletée aux pommes",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Cette tartelette est composée de pâte feuilletée et compote de pommes.",
+          "tags": [
+            "vegetarien"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "dishes": [
+        {
+          "id": "paul-le-fromage-blanc-framboises",
+          "name": "Le fromage blanc framboises",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Notre fromage blanc aux framboises se compose de fromage blanc sans sucre ajouté, et de framboises.",
           "tags": [
             "vegetarien"
           ]

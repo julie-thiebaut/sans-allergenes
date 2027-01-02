@@ -749,6 +749,27 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-protein-bowl-au-saumon-fume",
+          "name": "Protein Bowl au Saumon fumé",
+          "description": "De savoureuses tranches de saumon fumé servies avec des œufs durs plein air et de l'avocat sur de jeunes pousses d'épinards. (Peut contenir des arêtes)",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -975,6 +996,75 @@
           "id": "pret-hot-baguette-italian-cheesy",
           "name": "Hot Baguette Italian Cheesy",
           "description": "Une baguette aux graines nappée d'une tartinade de poivrons et tomates, garnie de cheddar, de mozzarella, de tomates séchées, de copeaux de fromage italien et de feuilles de basilic frais. Une recette chaude délicieusement cheesy pour un déjeuner végétarien.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-hot-wrap-poulet-piment-chipotle",
+          "name": "Hot Wrap Poulet & Piment Chipotle",
+          "description": "Un wrap chaud garni de filets de poulet, de tomates séchées et de fromage italien, relevé d'une touche de ketchup au piment chipotle.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-tarte-chevre-epinards",
+          "name": "Tarte Chèvre Épinards",
+          "description": "Une tarte chaude végétarienne au fromage de chèvre, épinards et pointe de crème fraîche.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-hot-wrap-falafels-cheddar-poivrons",
+          "name": "Hot Wrap Falafels, Cheddar & Poivrons",
+          "description": "Un wrap aux saveurs orientales mariant poivrons rouges, cheddar affiné, falafels de patate douce et tartinade poivron-tomate avec des oignons croustillants.",
+          "tags": [
+            "vegetarien"
+          ],
           "allergens": {
             "gluten": "present",
             "crustaces": "not_declared",
@@ -2734,6 +2824,30 @@
           "tags": [
             "vegetarien",
             "vegan"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-smoothie-tropical-mint-smoothie-tropical-mint-mangue-ananas-",
+          "name": "Smoothie Tropical Mint - Smoothie Tropical Mint Mangue, Ananas, Noix de Coco, Menthe",
+          "description": "Smoothie mangue, ananas, lait de coco, jus de citron vert et menthe. Mixé minute avec du jus de pomme. Boisson disponible dans une sélection de restaurants.",
+          "tags": [
+            "vegetarien"
           ],
           "allergens": {
             "gluten": "not_declared",

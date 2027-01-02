@@ -1,0 +1,605 @@
+{
+  "menuId": "menu-ali-baba-marseille-13001",
+  "restaurantId": "ali-baba-marseille-13001",
+  "categories": [
+    {
+      "category": "Nos entrées",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-entrees-brick-oeuf-thon",
+          "name": "Brick œuf, thon",
+          "description": "Feuille de brick frite, croustillante : œuf coulant, thon, pomme de terre écrasée, persil",
+          "price": 7.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-entrees-brick-oeuf-viande-hachee",
+          "name": "Brick œuf, viande hachée",
+          "description": "Feuille de brick frite, croustillante : œuf coulant et viande hachée, pomme de terre écrasée, persil",
+          "price": 7.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-entrees-chorba-du-jour",
+          "name": "Chorba du jour",
+          "description": "La soupe tunisienne du jour",
+          "price": 7.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-entrees-salade-mixte",
+          "name": "Salade mixte",
+          "description": "Salade verte, tomates, concombre, maïs, thon, œufs et olives",
+          "price": 7.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos couscous",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-couscous-couscous-agneau",
+          "name": "Couscous agneau",
+          "description": "Semoule, légumes du bouillon, pois chiches et agneau",
+          "price": 15.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-couscous-couscous-poulet",
+          "name": "Couscous poulet",
+          "description": "Semoule, légumes du bouillon et poulet fermier",
+          "price": 13.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-couscous-couscous-merguez-ou-brochettes",
+          "name": "Couscous merguez ou brochettes",
+          "description": "Semoule et légumes du bouillon, avec 3 merguez ou 3 brochettes au choix",
+          "price": 13.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-couscous-couscous-royal",
+          "name": "Couscous royal",
+          "description": "Semoule et légumes du bouillon, avec côtelette, merguez, agneau, kefta et brochette",
+          "price": 22.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-couscous-couscous-ali-baba",
+          "name": "Couscous Ali Baba",
+          "description": "Le couscous de la maison : semoule et légumes du bouillon, avec côtelette, merguez, kefta et brochette",
+          "price": 19.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-couscous-couscous-a-la-daurade",
+          "name": "Couscous à la daurade",
+          "description": "semoule, légumes du bouillon et poisson grillé",
+          "price": 17.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos spécialités tunisiennes",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-specialites-tunisiennes-assiette-tunisienne",
+          "name": "Assiette tunisienne",
+          "description": "Mélange de trois salades tunisiennes, pomme de terre, hrissa arbi, thon, huile d’olive, œuf et variantes d’olives",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-specialites-tunisiennes-mokli-classique",
+          "name": "Mokli classique",
+          "description": "« Mokli », c’est le frit tunisien : sauce tomate fraîche, poivron vert frit, œuf au plat, frites maison",
+          "price": 10.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-specialites-tunisiennes-mokli-merguez-ou-escalope",
+          "name": "Mokli merguez ou escalope",
+          "description": "Le mokli — sauce tomate fraîche, poivron vert frit, œuf au plat, frites maison —, avec merguez ou escalope",
+          "price": 13.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-specialites-tunisiennes-mokli-sardines-grillees",
+          "name": "Mokli sardines grillées",
+          "description": "Le mokli — sauce tomate fraîche, poivron vert frit, œuf au plat, frites maison —, avec des sardines grillées",
+          "price": 14.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos spécialités du chef",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-specialites-du-chef-marka-hlouwa",
+          "name": "Marka hlouwa",
+          "description": "Sauce aux oignons sucré-salé tunisien : agneau, figues, pruneaux, abricots , grains de sésames et amandes torréfiées",
+          "price": 19.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos poissons",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-poissons-daurade-ou-loup-selon-arrivage",
+          "name": "Daurade ou loup (selon arrivage)",
+          "description": "Daurade ou loup selon l’arrivage, grillé entier à la plancha, servi avec frites maison, salade fraîche et mezzés",
+          "price": 17.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-poissons-sardines-grillees",
+          "name": "Sardines grillées",
+          "description": "Sardines grillées à la plancha, avec frites maison et salade",
+          "price": 14.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos ojjas",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-ojjas-ojja-classique",
+          "name": "Ojja classique",
+          "description": "Les œufs pochés dans une sauce de tomate, poivron et oignons",
+          "price": 9.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-ojjas-ojja-escalope-ou-merguez",
+          "name": "Ojja escalope ou merguez",
+          "description": "L’ojja — tomate, poivron, oignons, œufs —, avec escalope ou merguez",
+          "price": 13.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-ojjas-ojja-aux-fruits-de-mer",
+          "name": "Ojja aux fruits de mer",
+          "description": "L’ojja — tomate, poivron, oignons, œufs —, avec fruits de mer",
+          "price": 15.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos pâtes tunisiennes",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-pates-tunisiennes-macarona-bel-salsa-agneau",
+          "name": "Macarona bel salsa agneau",
+          "description": "Les pâtes tunisiennes en sauce tomate relevée, avec l’agneau mijoté",
+          "price": 15.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ali-baba-marseille-13001-nos-pates-tunisiennes-spaghettis-aux-fruits-de-mer",
+          "name": "Spaghettis aux fruits de mer",
+          "description": "Moules, crevettes, calamars, ail, persil",
+          "price": 15.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos boissons",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-boissons-biere-sans-alcool",
+          "name": "Bière sans alcool",
+          "description": "Heineken ou 16/64 ou Tourtel",
+          "price": 4.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos boissons chaudes",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-boissons-chaudes-cafe-au-lait",
+          "name": "Café au lait",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Nos desserts",
+      "dishes": [
+        {
+          "id": "ali-baba-marseille-13001-nos-desserts-patisserie-orientale",
+          "name": "Pâtisserie orientale",
+          "description": "Feuilletés au miel et aux fruits secs, à l’unité",
+          "price": 3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    }
+  ]
+}

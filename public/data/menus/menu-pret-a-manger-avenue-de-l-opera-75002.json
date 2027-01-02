@@ -291,6 +291,69 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-pain-brioche-toastie-pastrami-cheddar",
+          "name": "Pain Brioché Toastie Pastrami & Cheddar",
+          "description": "Un pain brioché garni de tranches de pastrami de bœuf, de cheddar affiné, nappé d'une mayonnaise moutardée, et de cornichons gherkins. Un aller simple pour les rues de New York! Toasté minute au comptoir.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-quiche-lorraine",
+          "name": "Quiche lorraine",
+          "description": "Œufs plein air, poitrine fumée, emmental râpé, crème fraîche et pointe de muscade sur une délicieuse pâte avec de la semoule de maïs.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-toastie-poulet-chutney-d-oignons",
+          "name": "Sandwich Toastie Poulet & Chutney d'oignons",
+          "description": "Notre sandwich grillé aux filets de poulet, tranches de cheddar affiné et chutney d’oignon au vinaigre balsamique. Toasté minute au comptoir.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -579,6 +642,55 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-coco-myrtille-bowl",
+          "name": "Coco & Myrtille Bowl",
+          "description": "Sur un délicieux dessert coco, notre granola gourmand servi avec des copeaux de noix de coco séchés, des tranches de banane et des myrtilles fraîches.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-fromage-blanc-0-miel-granola",
+          "name": "Fromage Blanc 0 % Miel & Granola",
+          "description": "Fromage blanc 0 % au miel et granola.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -1180,6 +1292,30 @@
             "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-carrot-cake",
+          "name": "Carrot Cake",
+          "description": "Une part de gâteau à la carotte préparé avec des œufs plein air, avec des morceaux de noix, des raisins secs et parfumé aux zestes d’agrumes, avec un glaçage gourmand au cream cheese toppé d’éclats de pistaches croquants.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -2548,6 +2684,51 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-losange-breakfast-oeuf-avocat",
+          "name": "Losange Breakfast Œuf & Avocat",
+          "description": "Un pain losange garni d'œuf dur préparé avec un mélange moutarde-mayonnaise, d'avocat et d'une pointe de citron.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-losange-saumon-fume-fromage-frais",
+          "name": "Losange Saumon fumé & Fromage frais",
+          "description": "Un pain losange cuit sur place garni de tranches de saumon fumé et de concombre sur du fromage frais, relevé de jus de citron et d'une pointe de seasoning.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -2890,6 +3071,94 @@
             "moutarde": "not_declared",
             "sesame": "not_declared",
             "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-bowl-filet-de-saumon-riz-noir-sauce-soja-et-gingembre",
+          "name": "Bowl filet de Saumon, Riz Noir & Sauce Soja et Gingembre",
+          "description": "Un filet de saumon cuit basse température servi sur une base de feuilles de salade et carottes râpées avec du riz noir vinaigré, de l'avocat, du chou rouge façon pickles, des edamames, un quartier de citron vert, un filet de jus de citron et du persil, servi avec une sauce au soja & gingembre.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-bowl-falafel-mezze-quinoa",
+          "name": "Bowl Falafel Mezze & Quinoa",
+          "description": "Houmous, mélange gourmand de quinoa et lentilles, falafels de patate douce, concombres, chou pickle et persil frais sur une base de salades et de carottes râpées. Vinaigrette balsamique.",
+          "tags": [
+            "vegetarien",
+            "vegan"
+          ],
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-bowl-poulet-pesto-aux-noix-de-cajou",
+          "name": "Bowl Poulet Pesto aux noix de cajou",
+          "description": "Filets de poulet français enrobés de notre pesto aux noix de cajou, avocat, mélange de salades, roquette, tomates cerises, quartier de citron. Vinaigrette balsamique.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-petit-pot-lentilles-saumon-fume",
+          "name": "Petit Pot Lentilles & Saumon fumé",
+          "description": "Une tranche de saumon fumé, un œuf poché plein air et de la roquette servis sur un mélange de lentilles et de petits pois assaisonné d'une vinaigrette moutardée.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }

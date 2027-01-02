@@ -33,6 +33,12 @@ describe("districtLabel", () => {
     expect(districtLabel({ postalCode: "69009", city: "Lyon" }, "en")).toBe("Lyon 9th");
   });
 
+  it("reads Marseille's arrondissements the same way", () => {
+    expect(districtLabel({ postalCode: "13001", city: "Marseille" }, "fr")).toBe("Marseille 1er");
+    expect(districtLabel({ postalCode: "13016", city: "Marseille" }, "fr")).toBe("Marseille 16e");
+    expect(districtLabel({ postalCode: "13013", city: "Marseille" }, "en")).toBe("Marseille 13th");
+  });
+
   it("falls back to the city where there is no arrondissement", () => {
     expect(districtLabel({ postalCode: "33000", city: "Bordeaux" }, "fr")).toBe("Bordeaux");
     expect(districtLabel({ postalCode: "59160", city: "Lille" }, "en")).toBe("Lille");

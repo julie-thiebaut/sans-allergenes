@@ -1,0 +1,796 @@
+{
+  "menuId": "menu-perlette-toulouse-31000",
+  "restaurantId": "perlette-toulouse-31000",
+  "categories": [
+    {
+      "category": "Pâtisseries",
+      "dishes": [
+        {
+          "id": "perlette-toulouse-31000-patisseries-ananas-coriandre",
+          "name": "Ananas Coriandre",
+          "description": "Sur un sablé breton, une marmelade ananas et coriandre surmontée d'une chantilly coco, d'un gel ananas et coriandre.",
+          "price": 7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-poire-gingembre",
+          "name": "Poire Gingembre",
+          "description": "Biscuit au miel surmonté d'une mousse au fromage blanc, cœur marmelade de poire au gingembre et une ganache montée poire.",
+          "price": 6.7,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-banoffee",
+          "name": "Banoffee",
+          "description": "Pâte sablé garni d'un crémeux au spéculos, croustillant spéculos, bananes fraîches, le tout recouvert d'une merveilleuse ganache montée à la vanille de Madagascar.",
+          "price": 5.8,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-pistache-fleur-d-oranger",
+          "name": "Pistache Fleur d’Oranger",
+          "description": "Croustillant pistache, biscuit roulé au praliné pistache, ganache pistache et une pointe de fleur d'oranger.",
+          "price": 6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-paris-brest",
+          "name": "Paris-Brest",
+          "description": "Pâte à choux, praliné amande et noisette, mousse et ganache noisette, chouchous noisettes croquants.",
+          "price": 5.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-tarte-choco-caramel",
+          "name": "Tarte Choco Caramel",
+          "description": "Pâte sucrée choco, cœur coulant chocolat noir, caramel vanille de Madagascar, crémeux chocolat noir 66%, ganache lactée.",
+          "price": 6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-rocher-pecan",
+          "name": "Rocher Pécan",
+          "description": "Sablé breton au chocolat et à la fleur de sel, brownie pécan, praliné pécan, bavaroise vanille, enrobage chocolat lait et amandes concassées, ganache montée vanille.",
+          "price": 6,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-barre-pecan",
+          "name": "Barre Pécan",
+          "description": "Une expérience ultra-gourmande en barre ! Un praliné 100% pécan, torréfié puis broyé pour une intensité que vous ne trouverez nulle part ailleurs. Pour encore plus de gourmandise, un caramel filant à la vanille de Madagascar et à la fleur de sel est ajouté avant d’être enrobé dans une coque croquante de chocolat au lait. Un combo terriblement régressif … dont vous ne pourrez plus vous passer !",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-barre-framboise-pistache",
+          "name": "Barre Framboise Pistache",
+          "description": "L’indémodable \"pistache framboise\". L’intensité d’un praliné 100% pistache mêlée à la gourmandise et l’acidité d’un gel framboise sur un sablé croquant noisette. Le tout enrobé d'une fine couche de chocolat blanc-pistache. Un duo incontournable et indétrônable pour les amoureux de la pistache et de la framboise !",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-caraibe-sans-gluten",
+          "name": "Caraïbe (sans gluten)",
+          "description": "Biscuit moelleux citron, crémeux vanille de Madagascar, marmelade mangue ananas, aneth, gel fruit de la passion, ganache vanille.",
+          "price": 5.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-mille-feuille-vanille-cacahuete",
+          "name": "Mille-Feuille Vanille-Cacahuète",
+          "description": "Pâte feuilletée, crémeux vanille, praliné cacahuète, ganache montée cacahuète.",
+          "price": 5.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-cheesecake",
+          "name": "Cheesecake",
+          "description": "Sablé croquant aux graines de sésame et de courge, cream-cheese au citron vert, insert fruits rouges, gel de framboise.",
+          "price": 5.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-miss-perlette",
+          "name": "Miss Perlette",
+          "description": "Meringue, crème vanille, framboises fraîches",
+          "price": 5.7,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-citron-meringuee",
+          "name": "Citron Meringuée",
+          "description": "Tartelette, crème et gel aux citrons jaune & vert, meringue italienne.",
+          "price": 5.2,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-ephemere-de-noel",
+          "name": "Éphémère de Noël",
+          "description": "Sur un sablé aux épices, biscuit pain d'épices, mousse au fromage blanc au zestes d'agrumes, cœur marmelade agrumes, appareil a torche au marrons.",
+          "price": 6.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-patisseries-royal",
+          "name": "Royal",
+          "description": "Sur un croustillant praliné amande-noisette, une mousse légère au chocolat noir d'Ethiopie (66%) enrobée dans un velours de chocolat.",
+          "price": 5.9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Bûches de Noël",
+      "dishes": [
+        {
+          "id": "perlette-toulouse-31000-buches-de-noel-melle-clemence",
+          "name": "Melle Clémence",
+          "description": "La Gourmande, Biscuit dacquois, cœur praliné amandes et noisettes, mousse praliné, ganache praliné noisettes.",
+          "price": 30,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-buches-de-noel-melle-rose",
+          "name": "Melle Rose",
+          "description": "L'élégante Biscuit moelleux à la pistache, praliné feuillantine pistache, gel framboise, mousse framboise, et ganache pistache.",
+          "price": 30,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-buches-de-noel-melle-louise",
+          "name": "Melle Louise",
+          "description": "La Royale, chocolatée à souhait Biscuit moelleux chocolat, feuillantine praliné, crémeux chocolat noir 73%, mousse chocolat noir 66%, praliné amandes et noisettes, ganache lactée.",
+          "price": 30,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-buches-de-noel-melle-giulia",
+          "name": "Melle Giulia",
+          "description": "Indécente, tellement elle est gourmande ! Brownie chocolat, Cookie macadamia, caramel vanille de Madagascar, praliné macadamia, bavaroise vanille de Madagascar et une ganache caramel.",
+          "price": 30,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-buches-de-noel-melle-madeleine-sans-gluten",
+          "name": "Melle Madeleine (sans gluten)",
+          "description": "Biscuit mirliton, crémeux passion, gel passion et brunoise de mangue, praliné sarrasin, mousse mangue.",
+          "price": 30,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Cakes",
+      "dishes": [
+        {
+          "id": "perlette-toulouse-31000-cakes-cake-gianduja-pecan",
+          "name": "Cake Gianduja Pécan",
+          "description": "Cake vanille, Gianduja, noix de pécans torréfiées complétement enrobé de chocolat.",
+          "price": 18,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-cakes-cake-marbre",
+          "name": "Cake Marbré",
+          "description": "Cake vanille marbré de chocolat et complétement enrobé de chocolat.",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-cakes-cake-aux-2-citrons",
+          "name": "Cake aux 2 Citrons",
+          "description": "Cake aux citrons jaunes et citrons verts, zest de citron.",
+          "price": 16,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Macarons et gourmandises",
+      "dishes": [
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-mignardises",
+          "name": "Mignardises",
+          "description": "Assortiment de mignardises: Tartelette citron meringuée, Choux Paris-Brest, Tartelette vanille framboise, Choux Vanille, Tartelette Exotique, Royal, Brownie pécan.",
+          "price": 13.3,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-macarons-coffret-de-10",
+          "name": "Macarons – Coffret de 10",
+          "description": "Une coque croquante qui dévoile un cœur aux parfums délicats : caramel, chocolat, vanille, pistache, framboise, citron et violette. Toute une symphonie de saveurs ! Coffret de 10 macarons : 2 macarons vanille, 2 macaron violette, 2 macarons chocolat, 1 macaron framboise, 1 macaron citron, 1 macaron pistache, 1 macaron caramel.",
+          "price": 20,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-macarons-reglette-de-8",
+          "name": "Macarons – Réglette de 8",
+          "description": "Une coque croquante qui dévoile un cœur aux parfums délicats : caramel, chocolat, vanille, pistache, framboise, citron et violette. Toute une symphonie de saveurs ! Réglette de 8 macarons : 2 macarons vanille, 1 macaron violette, 1 macaron framboise, 1 macaron citron, 1 macaron pistache, 1 macaron caramel, 1 macaron chocolat.",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-la-pate-a-tartiner",
+          "name": "La Pâte à tartiner",
+          "description": "Découvrez la pâte à tartiner Perlette, la plus onctueuse des pâtes à tartiner ! Alliant praliné amandes/noisettes, gianduja et pâte de noisette, un vrai délice à savourer à chaque cuillère ! Poids net : 200g.",
+          "price": 8.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-rochers",
+          "name": "Rochers",
+          "description": "Sous la fine coque de chocolat au lait et d’amandes hachées torréfiées se cache un mélange de chocolat et de praliné amande/noisette. Pour une expérience totalement chocolatée ! Réglette de 5 rochers.",
+          "price": 11.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-orangettes",
+          "name": "Orangettes",
+          "description": "L’intemporel mariage entre la douceur de l’orange confite et le chocolat noir offre de la vivacité à chaque bouchée. Sachets de 90g.",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-mendiants",
+          "name": "Mendiants",
+          "description": "Du chocolat noir délicatement garni de différents types de noix torréfiées et de cranberries pour une alliance parfaite de croquant, fondant et d’acidité. La touche finale du repas qui sublime le café ! Sachets de 90g.",
+          "price": 8.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-meringues",
+          "name": "Meringues",
+          "description": "Un tourbillon de gourmandise et de croquant ! Nos meringues aériennes à la framboise, violette, vanille et stracciatella fondent pour laisser place à une saveur irrésistible.",
+          "price": 4.2,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-ourson-chocolat-noir",
+          "name": "Ourson chocolat noir",
+          "description": "Chaque bouchée est un retour en enfance ! Le croquant du chocolat noir 66 % d'Equateur combiné au fondant de la guimauve à la vanille de Madagascar est le parfait mélange réconfortant.",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-ourson-chocolat-au-lait-eclats-d-amandes",
+          "name": "Ourson chocolat au lait & éclats d’amandes",
+          "description": "Chaque bouchée est un retour en enfance ! Le croquant du chocolat au lait avec des éclats d'amandes combiné au fondant de la guimauve vanille est le parfait mélange réconfortant.",
+          "price": 3.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "perlette-toulouse-31000-macarons-et-gourmandises-macarons",
+          "name": "Macarons",
+          "description": "Macaron à choisir parmi les parfums disponibles",
+          "price": 1.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    }
+  ]
+}
