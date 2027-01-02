@@ -5,7 +5,7 @@ import type { Restaurant } from "./types";
 /** The cities whose map has an address of its own (/carte/paris/), for searches naming the city. */
 export type CityPageKey = Extract<
   PageKey,
-  "mapParis" | "mapLyon" | "mapBordeaux" | "mapLille" | "mapToulouse" | "mapMarseille"
+  "mapParis" | "mapLyon" | "mapBordeaux" | "mapLille" | "mapToulouse" | "mapMarseille" | "mapNantes"
 >;
 
 export interface City {
@@ -22,6 +22,7 @@ export const CITIES: Record<CityPageKey, City> = {
   mapLille: { page: "mapLille", name: "Lille", center: { lat: 50.633, lng: 3.059 } },
   mapToulouse: { page: "mapToulouse", name: "Toulouse", center: { lat: 43.603, lng: 1.444 } },
   mapMarseille: { page: "mapMarseille", name: "Marseille", center: { lat: 43.296, lng: 5.385 } },
+  mapNantes: { page: "mapNantes", name: "Nantes", center: { lat: 47.218, lng: -1.553 } },
 };
 
 export const CITY_LIST: readonly City[] = Object.values(CITIES);

@@ -1,0 +1,562 @@
+{
+  "menuId": "menu-malvon-nantes-44000",
+  "restaurantId": "malvon-nantes-44000",
+  "categories": [
+    {
+      "category": "Empanadas",
+      "dishes": [
+        {
+          "id": "malvon-nantes-44000-empanadas-boeuf-argentin",
+          "name": "Bœuf Argentin",
+          "description": "Notre empanada la plus spéciale, élaborée avec du bœuf argentin de la Pampa et mijotée lentement dans le plus pur style criollo.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-4-fromages",
+          "name": "4 Fromages",
+          "description": "Un mélange irrésistible et onctueux de mozzarella, gouda, cheddar et provolone.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-fajitas-pollo",
+          "name": "Fajitas Pollo",
+          "description": "Haut de cuisse de poulet assaisonné, tendre et juteux, accompagné d’un mélange de poivrons sautés et d’un duo irrésistible de fromages mozzarella et provolone fondus.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "present",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "present"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-thon",
+          "name": "Thon",
+          "description": "Notre empanada à la galicienne : thon, poivron rouge et sauce tomate avec oignon à l'huile d'olive vierge extra. Les ingrédients classiques avec une qualité et une saveur comme jamais vous n'en avez goûté. Vous serez surpris !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-caprese",
+          "name": "Caprese",
+          "description": "Empanada garnie de mozzarella artisanale galicienne, tomate fraîche et basilic. La saveur parfaite pour grignoter à toute heure !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-asado-special",
+          "name": "Asado Spécial",
+          "description": "Recette argentine de bavette grillée juteuse avec oignon, poivron et un délicieux mélange de mozzarella et provolone.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-boeuf-epice",
+          "name": "Bœuf Épicé",
+          "description": "Si vous aimez la cuisine avec une touche épicée, c'est votre empanada. Garnie de bœuf, d'olives vertes, d'œuf dur, de poivron rouge, d'oignon et d'épices. Miam !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-boeuf-doux",
+          "name": "Bœuf Doux",
+          "description": "Notre empanada la plus argentine, faite pour illuminer votre journée à chaque bouchée. Garnie de bœuf, d'olives vertes, d'œuf dur, de poivron rouge, d'oignon et d'épices. Un classique qui ne déçoit jamais.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-joue-de-porc-speciale",
+          "name": "Joue de Porc Spéciale",
+          "description": "Joue de porc juteuse cuite lentement avec notre sauce spéciale. Recette traditionnelle.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-oignon-fromage",
+          "name": "Oignon & Fromage",
+          "description": "Notre empanada garnie d'un mélange de mozzarella artisanale, de fromage gouda et d'oignon rôti avec origan et épices. Vous serez époustouflé par sa saveur !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-cheese-bacon",
+          "name": "Cheese Bacon",
+          "description": "La réinvention d'un classique qui ne déçoit jamais. Garnie de bacon fumé en dés avec un mélange de gouda, mozzarella artisanale et cheddar. L'eau à la bouche ?",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-cochinita",
+          "name": "Cochinita",
+          "description": "Notre empanada mexicaine. Porc effiloché mariné à l'achiote, cuit à basse température. La fusion la plus délicieuse que vous ayez jamais goûtée. Pas épicée.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-cotes-bbq",
+          "name": "Côtes BBQ",
+          "description": "Porc tendre et juteux cuit avec une délicieuse sauce barbecue pour un goût qui frôle la perfection.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-humita",
+          "name": "Humita",
+          "description": "Maïs doux, oignon, poivron rouge, fromage et béchamel végétaliens.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-jambon-fromage",
+          "name": "Jambon & Fromage",
+          "description": "Le duo parfait existe bel et bien : jambon de Paris en petits dés et mélange de fromages doux fondus. Attention, c'est addictif !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-oh-my-goat",
+          "name": "Oh My Goat !",
+          "description": "Mélange de fromage de chèvre, mozzarella et oignon caramélisé.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-poulet-special",
+          "name": "Poulet Spécial",
+          "description": "Empanada garnie de poulet rôti à la créole avec oignon, poivron rouge, olives vertes et œuf. L'amour au premier morceau !",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "may_contain",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-provolone-tomate-seche",
+          "name": "Provolone & Tomate Séché",
+          "description": "Amateurs de provolone : cette empanada est pour vous. Garnie d'un mélange de provolone et mozzarella avec des tomates séchées réhydratées dans l'huile d'olive et l'origan.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-smash-burger",
+          "name": "Smash Burger",
+          "description": "Le meilleur burger doit-il être un burger ? Délicieuse sélection de viande, bacon et cheddar, nappée de notre irrésistible sauce secrète.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-empanadas-truffe",
+          "name": "Truffe",
+          "description": "Nouvelle recette gastronomique à la truffe, fromage mascarpone et mozzarella douce dans une pâte croustillante.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "dishes": [
+        {
+          "id": "malvon-nantes-44000-desserts-alfajor-brownie-cacao",
+          "name": "Alfajor Brownie Cacao",
+          "description": "La solution à votre envie de sucré. Une fusion de saveurs associant deux biscuits brownie au chocolat cacao 64 % enlacés par un dulce de leche argentin. Votre palais vous remerciera.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-desserts-alfajor-a-la-noix-de-coco",
+          "name": "Alfajor à la Noix de Coco",
+          "description": "Notre alfajor à la noix de coco, élaboré de façon artisanale, vous invite à savourer l'authentique tradition argentine. Il est composé de deux biscuits moelleux enrobés de noix de coco râpée et liés par un dulce de leche crémeux.",
+          "allergens": {
+            "gluten": "may_contain",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-desserts-alfajor-a-la-maizena",
+          "name": "Alfajor à la Maïzena",
+          "description": "Notre alfajor artisanal à la maïzena vous transportera à chaque bouchée vers la riche tradition gastronomique argentine. Il se compose de deux biscuits moelleux à la maïzena liés par un dulce de leche crémeux.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "may_contain",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-desserts-dulce-de-leche",
+          "name": "Dulce de Leche",
+          "description": "Délicieux bonbon argentin reconnu pour sa texture crémeuse et son goût sucré et caramélisé. Cuit lentement jusqu'à obtenir une saveur douce et délicate qui en fait un ingrédient polyvalent pour une variété de desserts et recettes.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-desserts-franui-chocolat-au-lait",
+          "name": "Franui Chocolat au Lait",
+          "description": "Framboises congelées enrobées de chocolat blanc et chocolat au lait.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "malvon-nantes-44000-desserts-franui-chocolat-noir",
+          "name": "Franui Chocolat Noir",
+          "description": "Framboises congelées enrobées de chocolat blanc et chocolat noir.",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "may_contain",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    }
+  ]
+}
