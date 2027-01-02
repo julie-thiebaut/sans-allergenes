@@ -1,0 +1,270 @@
+{
+  "menuId": "menu-milo-nantes-44100",
+  "restaurantId": "milo-nantes-44100",
+  "categories": [
+    {
+      "category": "Pizzas du Mois",
+      "dishes": [
+        {
+          "id": "milo-nantes-44100-pizzas-du-mois-marguerite",
+          "name": "Marguerite",
+          "description": "Tomates cuisinées, fiore di latte, basilic en pesto, huile d’olive.",
+          "price": 13,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "milo-nantes-44100-pizzas-du-mois-busi",
+          "name": "Busi",
+          "description": "Crème de butternut, Tombée de pleurottes, Champignons de paris, Noix concassées, Romarin, Huile de sésame grillé, Ciboulette ciselée",
+          "price": 14.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegan"
+          ]
+        },
+        {
+          "id": "milo-nantes-44100-pizzas-du-mois-cremeuse",
+          "name": "Crémeuse",
+          "description": "Tomates cuisinées, crème aromatisée à l’ail, fiore di latte, gorgonzola, crème de ricotta, Scammorzza fumée",
+          "price": 16.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "milo-nantes-44100-pizzas-du-mois-rouge",
+          "name": "Rouge",
+          "description": "Crème de poivrons, Fiore di latte, Piments végétariens, Purée de tomates séchées, Chorizo de l'Aveyron, Oignons rouges émincés, Œuf miroir (supp 1€)",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "milo-nantes-44100-pizzas-du-mois-sucuk-ii",
+          "name": "Suçuk II",
+          "description": "Tomates cuisinées, Scamorzza fumée, Sucuk*, puré de tomates séchées, Oignons rouges émincés, Zestes de citrons verts, sumak",
+          "price": 17,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "milo-nantes-44100-pizzas-du-mois-orcat",
+          "name": "Orcat",
+          "description": "Mousseline de carotte, Fiore di latte, Guanciale, Noisette torréfiées concassées, Huile de paprika fumé, Persil plats frais",
+          "price": 16,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "milo-nantes-44100-pizzas-du-mois-basik",
+          "name": "Basik",
+          "description": "Tomates cuisinées ou Crème aromatisée a l’ail ou Crème de poivron ou Crème de butternut ou Crème de champignons",
+          "price": 9,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Pizzas Signatures",
+      "dishes": [
+        {
+          "id": "milo-nantes-44100-pizzas-signatures-ragu",
+          "name": "Ragù",
+          "description": "Tomates cuisinées ou Crème de butternut, Fiore di latte, Scamorza fumée, Bolognaise Al Ragù, Persillades, Oignons rouges émincés, Crème épaisse",
+          "price": 18.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "milo-nantes-44100-pizzas-signatures-saucha",
+          "name": "Saucha",
+          "description": "Crème de champignons, Scamorza fumée, Talegio**, Échalottes ciselées, Grosse saucisse aux herbes, Pancetta, Ciboulette ciselée",
+          "price": 19.8,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Dessert",
+      "dishes": [
+        {
+          "id": "milo-nantes-44100-dessert-tiramisu-chocolat-maison",
+          "name": "Tiramisu Chocolat Maison",
+          "price": 6,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "milo-nantes-44100-dessert-blanc-manger-ananas",
+          "name": "Blanc manger Ananas",
+          "price": 5.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    }
+  ]
+}

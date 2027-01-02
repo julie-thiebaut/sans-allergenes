@@ -18,6 +18,7 @@ export const PAGE_PATHS = {
   mapLille: { fr: "/carte/lille/", en: "/en/map/lille/" },
   mapToulouse: { fr: "/carte/toulouse/", en: "/en/map/toulouse/" },
   mapMarseille: { fr: "/carte/marseille/", en: "/en/map/marseille/" },
+  mapNantes: { fr: "/carte/nantes/", en: "/en/map/nantes/" },
   legal: { fr: "/mentions-legales/", en: "/en/legal-notice/" },
   privacy: { fr: "/confidentialite/", en: "/en/privacy/" },
   allergensOnlineNote: { fr: "/notes/allergenes-en-ligne/", en: "/en/notes/allergens-online/" },

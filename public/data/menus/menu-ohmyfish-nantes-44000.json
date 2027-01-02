@@ -1,0 +1,329 @@
+{
+  "menuId": "menu-ohmyfish-nantes-44000",
+  "restaurantId": "ohmyfish-nantes-44000",
+  "categories": [
+    {
+      "category": "Fish Roll",
+      "dishes": [
+        {
+          "id": "ohmyfish-nantes-44000-fish-roll-le-shrimp",
+          "name": "Le Shrimp",
+          "description": "Pain brioché artisanal toasté au beurre, crevettes snackées, chorizo, guacamole OMF, mayo sriracha, et ciboulette fraîche",
+          "price": 12.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ohmyfish-nantes-44000-fish-roll-le-salmon",
+          "name": "Le Salmon",
+          "description": "Pain brioché artisanal toasté au beurre, saumon d'Écosse Label Rouge, une crème de chèvre sriracha, mâche nantaise et ciboulette fraîche",
+          "price": 13.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ohmyfish-nantes-44000-fish-roll-l-halloucat",
+          "name": "L'Halloucat",
+          "description": "Pain brioché artisanal toasté au beurre, halloumi grillé, guacamole OMF et ciboulette fraîche",
+          "price": 12.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "ohmyfish-nantes-44000-fish-roll-le-british",
+          "name": "Le British",
+          "description": "Pain brioché toasté au beurre, haddock, cheddar anglais, mâche nantaise, crème ciboulette et paprika fumé",
+          "price": 13.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Fish Bowl",
+      "dishes": [
+        {
+          "id": "ohmyfish-nantes-44000-fish-bowl-le-ceviche-de-dorade-pamplemousse",
+          "name": "Le ceviche de dorade pamplemousse",
+          "description": "Ceviche de dorade sébaste, citron vert et gingembre frais, perles savoisiennes, oignons rouges, pamplemousse rose, pistaches grillées et persil frais",
+          "price": 12.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ohmyfish-nantes-44000-fish-bowl-les-spaghettis-aux-crevettes-curry-coco-chaud",
+          "name": "Les spaghettis aux crevettes curry coco (chaud)",
+          "description": "Spaghettis, jeunes pousses d’épinard, crevettes, curry, lait de coco, menthe fraîche et cacahuètes grillées",
+          "price": 12.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "present",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "ohmyfish-nantes-44000-fish-bowl-les-pates-au-pesto-et-au-saumon-chaud",
+          "name": "Les pâtes au pesto et au saumon (chaud)",
+          "description": "Pâtes au pesto maison, pavés de saumon Label Rouge, parmesan, roquette, et noix grillées",
+          "price": 12.95,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
+      "category": "Accompagnements",
+      "dishes": [
+        {
+          "id": "ohmyfish-nantes-44000-accompagnements-portion-de-guacamole-maison-avec-son-petit-pain",
+          "name": "Portion de guacamole maison avec son petit pain",
+          "price": 4.5,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "ohmyfish-nantes-44000-accompagnements-le-coleslaw",
+          "name": "Le Coleslaw",
+          "description": "Chou blanc, chou rouge, carotte, pomme granny smith et mayo gingembre",
+          "price": 4.5,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "present",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        }
+      ]
+    },
+    {
+      "category": "Desserts",
+      "dishes": [
+        {
+          "id": "ohmyfish-nantes-44000-desserts-cookie-chocolat-noir",
+          "name": "Cookie chocolat noir",
+          "price": 4.1,
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "ohmyfish-nantes-44000-desserts-fromage-blanc-lemon-curd-et-kiwi",
+          "name": "Fromage blanc lemon curd et kiwi",
+          "price": 4.9,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "ohmyfish-nantes-44000-desserts-carrot-cake",
+          "name": "Carrot cake",
+          "price": 5.1,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        },
+        {
+          "id": "ohmyfish-nantes-44000-desserts-choco-roll-vincent-guerlais",
+          "name": "Choco'roll Vincent Guerlais",
+          "description": "Pain brioché artisanal et la pâte à tartiner chocolat de Vincent Guerlais",
+          "price": 6,
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "tags": [
+            "vegetarien"
+          ]
+        }
+      ]
+    }
+  ]
+}
