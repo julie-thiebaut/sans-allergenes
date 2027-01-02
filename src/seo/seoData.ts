@@ -160,10 +160,11 @@ const TITLE_MAX_LENGTH = 60;
 /** Au-delà, Google coupe la description d'un résultat. */
 const DESCRIPTION_MAX_LENGTH = 160;
 
-/** Les villes à arrondissements : 75001 à 75020 (et 75116) pour Paris, 69001 à 69009 pour Lyon. */
+/** Les villes à arrondissements : 75001 à 75020 (et 75116) pour Paris, 69001 à 69009 pour Lyon, 13001 à 13016 pour Marseille. */
 const DISTRICT_CITIES = [
   { city: "Paris", prefix: "75", districts: 20 },
   { city: "Lyon", prefix: "69", districts: 9 },
+  { city: "Marseille", prefix: "13", districts: 16 },
 ] as const;
 
 function districtNumber(postalCode: string, prefix: string): number | undefined {

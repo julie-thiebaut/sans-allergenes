@@ -154,6 +154,27 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-baguette-saumon-fume-fromage-nature-aneth",
+          "name": "Baguette Saumon fumé, Fromage nature & Aneth",
+          "description": "Une baguette tartinée de fromage nature, avec des tranches de saumon fumé citronnées juste relevées de brins d'aneth frais.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -1689,6 +1710,48 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-baguette-new-yorker",
+          "name": "Baguette New-Yorker",
+          "description": "Dans une baguette aux graines, des tranches de pastrami de bœuf et de cornichons gherkins, avec une savoureuse sauce mayonnaise moutardée et des pousses d'épinard.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-baguette-jambon-beurre",
+          "name": "Baguette Jambon-Beurre",
+          "description": "Une baguette tartinée de beurre garnie de généreuses tranches de jambon cuit supérieur et de petits cornichons croquants. Notre incontournable.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -1731,6 +1794,51 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-saumon-fume",
+          "name": "Sandwich Saumon fumé",
+          "description": "De belles tranches de saumon fumé relevées de jus de citron, dans un pain aux céréales beurré. (Peut contenir des arêtes)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-pret-cheddar-chutney",
+          "name": "Sandwich PRET Cheddar Chutney",
+          "description": "Notre sandwich végétarien culte aux tranches de cheddar affiné, tomates, mélange de salades, relevé par un chutney d'oignons au vinaigre balsamique et des oignons rouges.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
@@ -1795,6 +1903,30 @@
             "gluten": "present",
             "crustaces": "not_declared",
             "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pain-pita-avocat-falafels",
+          "name": "Pain Pita Avocat & Falafels",
+          "description": "Un pain pita généreusement garni de tranches d'avocat, de tomates, de falafels de patate douce, d'oignons rouges, de jeunes pousses d'épinards, de fromage blanc, de mayonnaise, de jus de citron et de persil.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "not_declared",

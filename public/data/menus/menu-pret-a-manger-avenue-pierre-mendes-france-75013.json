@@ -264,6 +264,51 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "pret-baguette-jambon-beurre",
+          "name": "Baguette Jambon-Beurre",
+          "description": "Une baguette tartinée de beurre garnie de généreuses tranches de jambon cuit supérieur et de petits cornichons croquants. Notre incontournable.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-losange-breakfast-oeuf-avocat",
+          "name": "Losange Breakfast Œuf & Avocat",
+          "description": "Un pain losange garni d'œuf dur préparé avec un mélange moutarde-mayonnaise, d'avocat et d'une pointe de citron.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -302,6 +347,51 @@
             "poisson": "not_declared",
             "arachides": "not_declared",
             "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-wrap-poulet-caesar",
+          "name": "Wrap Poulet Caesar",
+          "description": "Un wrap au poulet et sauce caesar, garni de tomates, concombres, jeunes pousses d'épinard et fromage italien, relevé d'un trait de jus de citron. Disponible dans une sélection de Pret A Manger.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-pain-pita-avocat-falafels",
+          "name": "Pain Pita Avocat & Falafels",
+          "description": "Un pain pita généreusement garni de tranches d'avocat, de tomates, de falafels de patate douce, d'oignons rouges, de jeunes pousses d'épinards, de fromage blanc, de mayonnaise, de jus de citron et de persil.",
+          "tags": [
+            "vegetarien"
+          ],
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
             "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
@@ -449,6 +539,27 @@
             "moutarde": "present",
             "sesame": "not_declared",
             "sulfites": "present",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-bowl-filet-de-saumon-riz-noir-sauce-soja-et-gingembre",
+          "name": "Bowl filet de Saumon, Riz Noir & Sauce Soja et Gingembre",
+          "description": "Un filet de saumon cuit basse température servi sur une base de feuilles de salade et carottes râpées avec du riz noir vinaigré, de l'avocat, du chou rouge façon pickles, des edamames, un quartier de citron vert, un filet de jus de citron et du persil, servi avec une sauce au soja & gingembre.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
@@ -605,6 +716,69 @@
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-breakfast-pain-brioche-omelette-bacon",
+          "name": "Breakfast Pain brioché Omelette & Bacon",
+          "description": "Un pain brioché garni d'une omelette et de bacon, mais aussi du fromage havarti pour encore plus de gourmandise. Servi chaud pour bien commencer la journée.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-croissant-jambon-fromage-tomates-lardons-fumes",
+          "name": "Croissant Jambon, Fromage, Tomates & Lardons fumés",
+          "description": "Notre croissant salé au jambon, emmental, lardons fumés et coulis de tomate.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-toastie-jambon-fromage-moutarde",
+          "name": "Toastie Jambon, Fromage & Moutarde",
+          "description": "Tranches de jambon cuit supérieur et de cheddar affiné relevées d'une pointe de mayonnaise moutardée pour un sandwich grillé moelleux à l'intérieur et croustillant à l'extérieur. Toasté minute au comptoir.",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "present",
             "sesame": "not_declared",
             "sulfites": "not_declared",
             "lupin": "not_declared",
@@ -2939,6 +3113,27 @@
             "arachides": "not_declared",
             "soja": "not_declared",
             "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "pret-sandwich-saumon-fume",
+          "name": "Sandwich Saumon fumé",
+          "description": "De belles tranches de saumon fumé relevées de jus de citron, dans un pain aux céréales beurré. (Peut contenir des arêtes)",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "present",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
             "fruits_a_coque": "not_declared",
             "celeri": "not_declared",
             "moutarde": "not_declared",

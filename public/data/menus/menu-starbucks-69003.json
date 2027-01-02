@@ -383,6 +383,27 @@
           "description": "Biscuit au lait concentré sucré et pépites de chocolat"
         },
         {
+          "id": "starbucks-banana-bread",
+          "name": "Banana Bread",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Cake à la banane"
+        },
+        {
           "id": "starbucks-carrot-cake",
           "name": "Carrot Cake",
           "allergens": {
@@ -397,7 +418,7 @@
             "celeri": "not_declared",
             "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -418,7 +439,7 @@
             "celeri": "not_declared",
             "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -1066,7 +1087,7 @@
             "oeufs": "present",
             "poisson": "may_contain",
             "arachides": "not_declared",
-            "soja": "may_contain",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "present",
             "celeri": "may_contain",
@@ -1107,7 +1128,7 @@
             "oeufs": "present",
             "poisson": "may_contain",
             "arachides": "not_declared",
-            "soja": "may_contain",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "may_contain",
             "celeri": "may_contain",
@@ -1356,9 +1377,9 @@
             "lait": "present",
             "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
-            "moutarde": "not_declared",
+            "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -1380,7 +1401,7 @@
             "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "may_contain",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1389,6 +1410,27 @@
             "mollusques": "not_declared"
           },
           "description": "Biscuit rond aux pépites de chocolat, cuit sur place"
+        },
+        {
+          "id": "starbucks-cookie-blanc-macadamia",
+          "name": "Cookie Blanc & Macadamia",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit rond aux pépites de chocolat blanc avec éclats de noix de macadamia"
         }
       ]
     },
@@ -1409,7 +1451,7 @@
             "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1430,7 +1472,7 @@
             "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1616,6 +1658,26 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "starbucks-very-berry-smoothie",
+          "name": "Very Berry smoothie",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -1665,6 +1727,27 @@
           "description": "Paille en biscuit"
         },
         {
+          "id": "starbucks-biscuit-shortbread-x-2",
+          "name": "Biscuit Shortbread x 2",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit sablé écossais traditionnel, lot de 2"
+        },
+        {
           "id": "starbucks-mermaid-candy",
           "name": "Mermaid Candy",
           "allergens": {
@@ -1704,6 +1787,27 @@
             "mollusques": "not_declared"
           },
           "description": "Gaufres hollandaises au beurre fourrées de caramel onctueux"
+        },
+        {
+          "id": "starbucks-mix-nuts",
+          "name": "Mix nuts",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "amandes, noisettes grillées, cacahuètes, pépites de chocolat"
         }
       ]
     },

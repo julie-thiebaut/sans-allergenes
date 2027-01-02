@@ -715,6 +715,27 @@
             "mollusques": "may_contain"
           },
           "description": "Façon \"croque-monsieur\" gratiné au fromage, avec béchamel, fromages et jambon de dinde"
+        },
+        {
+          "id": "starbucks-toastie-jambon-fromage",
+          "name": "Toastie Jambon Fromage",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          },
+          "description": "Façon \"croque-monsieur\" gratiné au fromage, avec moutarde américaine et jambon"
         }
       ]
     },
@@ -860,6 +881,71 @@
       ]
     },
     {
+      "category": "Muffins",
+      "dishes": [
+        {
+          "id": "starbucks-blueberry-muffin",
+          "name": "Blueberry Muffin",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "starbucks-vanilla-choco-muffin",
+          "name": "Vanilla Choco Muffin",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "starbucks-double-choco-muffin",
+          "name": "Double Choco Muffin",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        }
+      ]
+    },
+    {
       "category": "Cookies",
       "dishes": [
         {
@@ -873,7 +959,7 @@
             "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "may_contain",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -908,6 +994,27 @@
       "category": "Loaf Cakes",
       "dishes": [
         {
+          "id": "starbucks-banana-bread",
+          "name": "Banana Bread",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "present",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "may_contain",
+            "sesame": "not_declared",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Cake à la banane"
+        },
+        {
           "id": "starbucks-carrot-cake",
           "name": "Carrot Cake",
           "allergens": {
@@ -922,7 +1029,7 @@
             "celeri": "not_declared",
             "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -943,7 +1050,7 @@
             "celeri": "not_declared",
             "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -1030,6 +1137,26 @@
         {
           "id": "starbucks-apple-juice-33cl",
           "name": "Apple Juice 33Cl",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
+        },
+        {
+          "id": "starbucks-very-berry-smoothie",
+          "name": "Very Berry smoothie",
           "allergens": {
             "gluten": "not_declared",
             "crustaces": "not_declared",

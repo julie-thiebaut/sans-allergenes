@@ -314,7 +314,7 @@
             "celeri": "not_declared",
             "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -335,7 +335,7 @@
             "celeri": "not_declared",
             "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -942,7 +942,7 @@
             "oeufs": "present",
             "poisson": "may_contain",
             "arachides": "not_declared",
-            "soja": "may_contain",
+            "soja": "present",
             "lait": "present",
             "fruits_a_coque": "present",
             "celeri": "may_contain",
@@ -960,7 +960,7 @@
           "allergens": {
             "gluten": "present",
             "crustaces": "may_contain",
-            "oeufs": "may_contain",
+            "oeufs": "present",
             "poisson": "may_contain",
             "arachides": "not_declared",
             "soja": "may_contain",
@@ -1018,6 +1018,27 @@
             "mollusques": "may_contain"
           },
           "description": "Façon \"croque-monsieur\" gratiné au fromage, avec moutarde américaine"
+        },
+        {
+          "id": "starbucks-toastie-jambon-fromage",
+          "name": "Toastie Jambon Fromage",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "may_contain",
+            "oeufs": "may_contain",
+            "poisson": "may_contain",
+            "arachides": "not_declared",
+            "soja": "may_contain",
+            "lait": "present",
+            "fruits_a_coque": "may_contain",
+            "celeri": "may_contain",
+            "moutarde": "present",
+            "sesame": "may_contain",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "may_contain"
+          },
+          "description": "Façon \"croque-monsieur\" gratiné au fromage, avec moutarde américaine et jambon"
         }
       ]
     },
@@ -1172,9 +1193,9 @@
             "lait": "present",
             "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
-            "moutarde": "not_declared",
+            "moutarde": "may_contain",
             "sesame": "not_declared",
-            "sulfites": "not_declared",
+            "sulfites": "may_contain",
             "lupin": "not_declared",
             "mollusques": "not_declared"
           },
@@ -1196,7 +1217,7 @@
             "arachides": "not_declared",
             "soja": "present",
             "lait": "present",
-            "fruits_a_coque": "may_contain",
+            "fruits_a_coque": "present",
             "celeri": "not_declared",
             "moutarde": "not_declared",
             "sesame": "not_declared",
@@ -1225,7 +1246,7 @@
             "fruits_a_coque": "may_contain",
             "celeri": "not_declared",
             "moutarde": "not_declared",
-            "sesame": "not_declared",
+            "sesame": "may_contain",
             "sulfites": "not_declared",
             "lupin": "not_declared",
             "mollusques": "not_declared"
@@ -1370,6 +1391,26 @@
             "lupin": "not_declared",
             "mollusques": "not_declared"
           }
+        },
+        {
+          "id": "starbucks-very-berry-smoothie",
+          "name": "Very Berry smoothie",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "not_declared",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          }
         }
       ]
     },
@@ -1396,6 +1437,27 @@
             "mollusques": "not_declared"
           },
           "description": "Paille en biscuit"
+        },
+        {
+          "id": "starbucks-biscuit-shortbread-x-2",
+          "name": "Biscuit Shortbread x 2",
+          "allergens": {
+            "gluten": "present",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "not_declared",
+            "soja": "not_declared",
+            "lait": "present",
+            "fruits_a_coque": "not_declared",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "not_declared",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "Biscuit sablé écossais traditionnel, lot de 2"
         },
         {
           "id": "starbucks-mermaid-candy",
@@ -1437,6 +1499,27 @@
             "mollusques": "not_declared"
           },
           "description": "Chocolat au lait"
+        },
+        {
+          "id": "starbucks-mix-nuts",
+          "name": "Mix nuts",
+          "allergens": {
+            "gluten": "not_declared",
+            "crustaces": "not_declared",
+            "oeufs": "not_declared",
+            "poisson": "not_declared",
+            "arachides": "present",
+            "soja": "present",
+            "lait": "present",
+            "fruits_a_coque": "present",
+            "celeri": "not_declared",
+            "moutarde": "not_declared",
+            "sesame": "not_declared",
+            "sulfites": "may_contain",
+            "lupin": "not_declared",
+            "mollusques": "not_declared"
+          },
+          "description": "amandes, noisettes grillées, cacahuètes, pépites de chocolat"
         }
       ]
     }
